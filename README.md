@@ -120,3 +120,9 @@ images/YYYY/MM/    图片实体，按月分目录，永不覆盖
 本仓按内容哈希命名，PicGo 默认的「时间戳命名」会破坏这个约定（同名不同内容、缓存不刷新）。
 如果用 PicGo，请配置自定义文件名格式为 `<slug>-<sha12>` 的等价实现，或直接用 `bin/add-image.sh`。
 仓库 token 不要写进任何配置文件 —— 本仓 `.gitignore` 已排除 `.env*` 与密钥文件。
+
+## 索引文件
+
+- `README.md`：本仓说明（本文件）
+- `INDEX.tsv`：全仓文件路径索引（列：路径、类型、字节、一级目录）
+- 非书籍仓，`OUTLINE.tsv` 不适用；书目类资源仓（fiction-* / fiction-md-*）才带 `OUTLINE.tsv`（书名→章节大纲映射）
