@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">双触发器同步器：第一级可能亚稳态，第二级在下一拍取稳定值</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">异步信号进入同步时钟域；两级 DFF 共用同一 CLK，中间留出完整一拍让亚稳态衰减</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="660" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两级同步链</text>
+<text x="66" y="236" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">async_in</text>
+<text x="66" y="252" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="1" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0"></text>
+<line x1="138" y1="242" x2="180" y2="242" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="180.0,242.0 169.0,247.2 169.0,236.8" fill="#0f172a"/>
+<rect x="180" y="205" width="120" height="86" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="240.0" y="238.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DFF1</text>
+<text x="240.0" y="261.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">采样异步输入</text>
+<line x1="300" y1="242" x2="360" y2="242" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="360.0,242.0 349.0,247.2 349.0,236.8" fill="#0f172a"/>
+<text x="330" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可能亚稳态</text>
+<rect x="360" y="205" width="120" height="86" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="420.0" y="238.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DFF2</text>
+<text x="420.0" y="261.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">取稳定结果</text>
+<line x1="480" y1="242" x2="540" y2="242" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="540.0,242.0 529.0,247.2 529.0,236.8" fill="#0f172a"/>
+<text x="550" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">sync_out</text>
+<line x1="150" y1="360" x2="520" y2="360" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<text x="144" y="360" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#059669" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<polyline points="240.0,360.0 240.0,291.0" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="240.0,291.0 245.2,302.0 234.8,302.0" fill="#059669"/>
+<polyline points="420.0,360.0 420.0,291.0" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420.0,291.0 425.2,302.0 414.8,302.0" fill="#059669"/>
+<rect x="150" y="388" width="390" height="42" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="345" y="409" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.6" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一个完整时钟周期 = 亚稳态恢复窗口</text>
+<text x="66" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.7" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第一级采样后可能卡在中间电平，但第二级要等下一个时钟沿才采样</text>
+<text x="66" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.7" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">中间这一拍让 DFF1 有时间恢复到 0 或 1，DFF2 大概率拿到稳定值</text>
+<text x="66" y="524" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可靠性要求极高时可再串第三级；代价是同步延迟增加约 2 个周期</text>
+<rect x="724" y="118" width="432" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="738" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="754" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时序：多给一拍</text>
+<line x1="750" y1="202" x2="1126" y2="202" stroke="#e6ebf1" stroke-width="1" stroke-linecap="round"/>
+<polyline points="750.0,202.0 750.0,202.0 750.0,172.0 796.0,172.0 796.0,202.0 842.0,202.0 842.0,172.0 888.0,172.0 888.0,202.0 934.0,202.0 934.0,172.0 980.0,172.0 980.0,202.0 1026.0,202.0 1026.0,172.0 1072.0,172.0 1072.0,202.0 1126.0,202.0 1126.0,172.0" fill="none" stroke="#059669" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="742" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<polyline points="842.0,172.0 842.0,518.0" fill="none" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="934.0,172.0 934.0,518.0" fill="none" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1026.0,172.0 1026.0,518.0" fill="none" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="750" y1="262" x2="1126" y2="262" stroke="#e6ebf1" stroke-width="1" stroke-linecap="round"/>
+<polyline points="750.0,262.0 818.0,262.0 818.0,232.0 1126.0,232.0" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="742" y="248" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">async</text>
+<text x="818" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">边沿靠近采样沿</text>
+<line x1="750" y1="342" x2="1126" y2="342" stroke="#e6ebf1" stroke-width="1" stroke-linecap="round"/>
+<polyline points="750.0,342.0 842.0,342.0 848.0,322.0 870.0,312.0 900.0,314.0 920.0,304.0 934.0,302.0 1126.0,302.0" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="742" y="326" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q1</text>
+<text x="872" y="288" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可能抖动/悬空</text>
+<line x1="750" y1="422" x2="1126" y2="422" stroke="#e6ebf1" stroke-width="1" stroke-linecap="round"/>
+<polyline points="750.0,422.0 934.0,422.0 934.0,372.0 1126.0,372.0" fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="742" y="406" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q2</text>
+<text x="978" y="356" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第二拍才采用</text>
+<text x="752" y="466" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q1 不稳定时 Q2 不动</text>
+<text x="752" y="496" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.3" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">到 934 沿时 Q1 已稳定 → Q2 拿到干净值</text>
+<text x="752" y="526" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价：同步延迟约 2 个周期</text>
+<rect x="44" y="580" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="594" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：双触发器不是消灭亚稳态，而是让它在两级之间衰减掉</text>
+</svg>
