@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect x="0" y="0" width="1200" height="610" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="586" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关键路径：最长的那条组合逻辑路径决定系统最高频率</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">把每个门看成相同 1ns 延迟，最慢路径就是限制时钟周期的瓶颈</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="700" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">组合逻辑网络中的路径</text>
+<text x="74" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">节点=逻辑门，箭头=信号依赖；红色为关键路径</text>
+<line x1="144" y1="220" x2="214" y2="220" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="214.0,220.0 203.0,225.2 203.0,214.8" fill="#94a3b8"/>
+<line x1="144" y1="330" x2="214" y2="330" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="214.0,330.0 203.0,335.2 203.0,324.8" fill="#94a3b8"/>
+<line x1="144" y1="450" x2="214" y2="450" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="214.0,450.0 203.0,455.2 203.0,444.8" fill="#94a3b8"/>
+<line x1="284" y1="220" x2="354" y2="220" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="354.0,220.0 343.0,225.2 343.0,214.8" fill="#94a3b8"/>
+<line x1="284" y1="330" x2="354" y2="330" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="354.0,330.0 343.0,335.2 343.0,324.8" fill="#94a3b8"/>
+<line x1="424" y1="220" x2="504" y2="220" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="504.0,220.0 493.0,225.2 493.0,214.8" fill="#94a3b8"/>
+<line x1="424" y1="330" x2="504" y2="330" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="504.0,330.0 493.0,335.2 493.0,324.8" fill="#94a3b8"/>
+<line x1="284" y1="450" x2="354" y2="450" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="354.0,450.0 343.0,455.2 343.0,444.8" fill="#94a3b8"/>
+<line x1="574" y1="220" x2="644" y2="240" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="644.0,240.0 632.0,242.0 634.9,232.0" fill="#94a3b8"/>
+<line x1="574" y1="330" x2="644" y2="240" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="644.0,240.0 641.4,251.9 633.1,245.5" fill="#94a3b8"/>
+<line x1="574" y1="330" x2="644" y2="390" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="644.0,390.0 632.3,386.8 639.0,378.9" fill="#94a3b8"/>
+<line x1="424" y1="450" x2="644" y2="390" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="644.0,390.0 634.8,397.9 632.0,387.9" fill="#94a3b8"/>
+<line x1="144" y1="220" x2="214" y2="220" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="214.0,220.0 203.0,225.2 203.0,214.8" fill="#dc2626"/>
+<line x1="284" y1="220" x2="354" y2="220" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="354.0,220.0 343.0,225.2 343.0,214.8" fill="#dc2626"/>
+<line x1="424" y1="220" x2="504" y2="220" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="504.0,220.0 493.0,225.2 493.0,214.8" fill="#dc2626"/>
+<line x1="574" y1="220" x2="644" y2="240" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/>
+<polygon points="644.0,240.0 632.0,242.0 634.9,232.0" fill="#dc2626"/>
+<circle cx="110" cy="220" r="20" fill="#eff6ff" stroke="#93c5fd" stroke-width="2.2"/>
+<text x="110" y="221" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">I1</text>
+<circle cx="110" cy="330" r="20" fill="#eff6ff" stroke="#93c5fd" stroke-width="2.2"/>
+<text x="110" y="331" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">I2</text>
+<circle cx="110" cy="450" r="20" fill="#eff6ff" stroke="#93c5fd" stroke-width="2.2"/>
+<text x="110" y="451" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">I3</text>
+<rect x="216" y="196" width="68" height="48" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+<text x="250" y="221" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G1</text>
+<rect x="216" y="306" width="68" height="48" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<text x="250" y="331" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G2</text>
+<rect x="216" y="426" width="68" height="48" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<text x="250" y="451" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G7</text>
+<rect x="356" y="196" width="68" height="48" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+<text x="390" y="221" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G3</text>
+<rect x="356" y="306" width="68" height="48" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<text x="390" y="331" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G4</text>
+<rect x="356" y="426" width="68" height="48" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<text x="390" y="451" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G8</text>
+<rect x="506" y="196" width="68" height="48" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+<text x="540" y="221" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G5</text>
+<rect x="506" y="306" width="68" height="48" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<text x="540" y="331" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G6</text>
+<circle cx="680" cy="240" r="22" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2.2"/>
+<text x="680" y="241" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">O1</text>
+<circle cx="680" cy="390" r="22" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2.2"/>
+<text x="680" y="391" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">O2</text>
+<rect x="76" y="503.0" width="372.25" height="26" rx="13.0" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="262.125" y="516.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">红路径：I1 → G1 → G3 → G5 → O1 = 3 个门 = 3ns</text>
+<rect x="768" y="118" width="388" height="220" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="782" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="798" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">各路径延迟</text>
+<text x="792" y="178" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路径1：G1→G3→G5</text>
+<text x="1128" y="178" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="750" fill="#dc2626" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3 ns</text>
+<text x="792" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路径2：G2→G4→G6</text>
+<text x="1128" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="750" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3 ns</text>
+<text x="792" y="270" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路径3：G7→G8</text>
+<text x="1128" y="270" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="750" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2 ns</text>
+<text x="792" y="312" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关键路径 = max(3, 3, 2) = 3ns</text>
+<rect x="768" y="356" width="388" height="214" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="782" y="374" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="798" y="386" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">最高时钟频率</text>
+<rect x="792" y="398" width="340" height="58" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="962" y="427" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">f_max = 1 / (t_crit + t_setup + t_skew)</text>
+<text x="792" y="478" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">优化：减级数、增驱动、重定时、平衡时钟</text>
+<text x="792" y="510" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关键路径越短，时钟才能越快</text>
+<rect x="44" y="586" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：系统不是被平均延迟限制，而是被最慢那条路径限制</text>
+</svg>
