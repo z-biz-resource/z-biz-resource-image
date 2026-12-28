@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590">
+<rect x="0" y="0" width="1200" height="590" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="566" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位奇偶检测器：用异或树统计 1 的个数奇偶</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">偶数个 1 异或得 0，奇数个 1 异或得 1；P_even 再取反</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="680" height="424" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">XOR 树检测电路</text>
+<rect x="190" y="200" width="80" height="60" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="230.0" y="230.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">XOR1</text>
+<rect x="190" y="340" width="80" height="60" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="230.0" y="370.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">XOR2</text>
+<line x1="94" y1="218" x2="190" y2="218" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="80" y="218" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D0</text>
+<line x1="94" y1="242" x2="190" y2="242" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="80" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D1</text>
+<line x1="94" y1="358" x2="190" y2="358" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="80" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D2</text>
+<line x1="94" y1="382" x2="190" y2="382" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="80" y="382" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D3</text>
+<rect x="390" y="215" width="90" height="85" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="435.0" y="257.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">XOR3</text>
+<polyline points="270.0,230.0 330.0,230.0 330.0,245.0 390.0,245.0" fill="none" stroke="#0f172a" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390.0,245.0 379.0,250.2 379.0,239.8" fill="#0f172a"/>
+<polyline points="270.0,370.0 330.0,370.0 330.0,270.0 390.0,270.0" fill="none" stroke="#0f172a" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390.0,270.0 379.0,275.2 379.0,264.8" fill="#0f172a"/>
+<line x1="480" y1="258" x2="620" y2="258" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="620.0,258.0 609.0,263.2 609.0,252.8" fill="#0f172a"/>
+<text x="634" y="258" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P_odd</text>
+<circle cx="520" cy="258" r="4.5" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<polyline points="520.0,258.0 520.0,380.0 540.0,380.0" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="540.0,380.0 529.0,385.2 529.0,374.8" fill="#0f172a"/>
+<rect x="540" y="360" width="60" height="40" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="570.0" y="380.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOT</text>
+<line x1="600" y1="380" x2="660" y2="380" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="660.0,380.0 649.0,385.2 649.0,374.8" fill="#0f172a"/>
+<text x="672" y="380" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P_even</text>
+<text x="74" y="498" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P_odd = D3⊕D2⊕D1⊕D0（异或树）</text>
+<text x="74" y="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">例：1011 有 3 个 1 → P_odd=1（奇数）；P_even=0</text>
+<rect x="744" y="118" width="412" height="424" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="758" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="774" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">奇偶校验规则</text>
+<circle cx="772" cy="178" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<text x="784" y="178" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">奇校验：数据+校验位中 1 的总数为奇数</text>
+<circle cx="772" cy="216" r="3.3" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="784" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">偶校验：数据+校验位中 1 的总数为偶数</text>
+<text x="768" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位数据对应的校验位</text>
+<rect x="768" y="280" width="364" height="38" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="784" y="299" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">数据中 1 的个数</text>
+<text x="1010" y="299" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P_odd</text>
+<text x="1090" y="299" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P_even</text>
+<rect x="768" y="326" width="364" height="38" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="784" y="345" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">偶数个 1</text>
+<text x="1010" y="345" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<text x="1090" y="345" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="768" y="372" width="364" height="38" rx="8" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="784" y="391" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">奇数个 1</text>
+<text x="1010" y="391" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<text x="1090" y="391" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<text x="768" y="470" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Verilog：assign p_odd = ^data;</text>
+<text x="768" y="502" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">只能检测奇数个位翻转，不能纠错</text>
+<rect x="44" y="552" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="566" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：异或天然适合做奇偶检测——相同得 0，不同得 1</text>
+</svg>
