@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<rect x="0" y="0" width="1200" height="600" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="576" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">TTL 电平标准：5V 供电，逻辑摆幅约 2V，噪声容限约 0.4V</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">74 系列 TTL：VOH≥2.4V，VIH≥2.0V，VIL≤0.8V，VOL≤0.4V</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="600" height="436" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电平分区（以 5V 系统为例）</text>
+<text x="74" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">横轴为电压；绿色=可靠逻辑区，黄色=不确定过渡区</text>
+<rect x="120.0" y="288" width="37.599999999999994" height="84" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="157.6" y="288" width="37.599999999999994" height="84" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<rect x="195.2" y="288" width="112.80000000000001" height="84" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<rect x="308.0" y="288" width="37.60000000000002" height="84" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<rect x="345.6" y="288" width="244.39999999999998" height="84" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<line x1="120" y1="394" x2="590" y2="394" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="120.0" y1="394" x2="120.0" y2="402" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<text x="120.0" y="418" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0V</text>
+<line x1="590.0" y1="394" x2="590.0" y2="402" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<text x="590.0" y="418" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">5V</text>
+<line x1="157.6" y1="272" x2="157.6" y2="388" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="157.6" cy="288" r="3.5" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="157.6" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VOL</text>
+<text x="157.6" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">≤0.4V</text>
+<line x1="195.2" y1="272" x2="195.2" y2="388" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="195.2" cy="288" r="3.5" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="195.2" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VIL</text>
+<text x="195.2" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">≤0.8V</text>
+<line x1="308.0" y1="272" x2="308.0" y2="388" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="308.0" cy="288" r="3.5" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="308.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VIH</text>
+<text x="308.0" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">≥2.0V</text>
+<line x1="345.6" y1="272" x2="345.6" y2="388" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="345.6" cy="288" r="3.5" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="345.6" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VOH</text>
+<text x="345.6" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">≥2.4V</text>
+<text x="176.39999999999998" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NM_L</text>
+<text x="251.6" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">不确定</text>
+<text x="326.8" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NM_H</text>
+<text x="140.68" y="312" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出 0 区</text>
+<text x="514.8" y="312" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出 1 区</text>
+<text x="120" y="515" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">噪声容限 = 输入门仍能正确识别的“余量”</text>
+<text x="120" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">干扰超过容限 → 可能把 1 认成 0，或把 0 认成 1</text>
+<rect x="668" y="118" width="488" height="212" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="682" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="698" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">噪声容限公式</text>
+<rect x="684" y="164" width="456" height="54" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="912" y="191" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NM_H = VOH − VIH = 2.4 − 2.0 = 0.4V</text>
+<rect x="684" y="230" width="456" height="54" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="912" y="257" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NM_L = VIL − VOL = 0.8 − 0.4 = 0.4V</text>
+<rect x="668" y="346" width="488" height="208" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="682" y="364" width="5" height="22" rx="2.5" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="698" y="376" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关键特点</text>
+<circle cx="696" cy="402" r="3.3" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="708" y="402" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.2" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">单 +5V 电源，输出摆幅 0.4V ~ 2.4V</text>
+<circle cx="696" cy="444" r="3.3" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="708" y="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.2" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">高、低噪声容限各约 0.4V</text>
+<circle cx="696" cy="486" r="3.3" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="708" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.2" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">双极型 TTL 静态功耗较大</text>
+<rect x="44" y="566" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="580" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：容限来自“输出保证电平”和“输入识别门限”之间的间隔</text>
+</svg>
