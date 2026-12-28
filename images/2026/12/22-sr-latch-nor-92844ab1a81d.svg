@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1000" height="540" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">RS 锁存器：两个或非门交叉耦合，形成双稳态</text>
+<path d="M 440,145 Q 480.32,180.0 440,215 Q 499.52,215 536,180.0 Q 499.52,145 440,145 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="543" cy="180.0" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<path d="M 440,305 Q 480.32,340.0 440,375 Q 499.52,375 536,340.0 Q 499.52,305 440,305 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="543" cy="340.0" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<polyline points="550,180.0 690,180.0" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550,340.0 690,340.0" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="630" cy="180.0" r="4.2" fill="#334155"/>
+<polyline points="630,180.0 630,400 415,400 415,353 457,353" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="670" cy="340.0" r="4.2" fill="#334155"/>
+<polyline points="670,340.0 670,435 390,435 390,193 457,193" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="167" x2="457" y2="167" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="130" y="173" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">R</text>
+<line x1="150" y1="327" x2="457" y2="327" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="130" y="333" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S</text>
+<text x="770" y="184" font-size="20" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Q</text>
+<text x="770" y="374" font-size="20" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Q&#x27;</text>
+<text x="500" y="492" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S=1,R=0 → 置位 Q=1；S=0,R=1 → 复位 Q=0</text>
+<text x="500" y="520" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S=R=0 → 保持；S=R=1 → Q、Q&#x27; 同时为 0（禁用）</text>
+</svg>
