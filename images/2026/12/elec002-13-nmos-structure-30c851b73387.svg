@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560">
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="34" y="38" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">NMOS 晶体管：栅极电场感应出反型导电沟道</text>
+<text x="34" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">以 P 型硅为衬底，源/漏为 N⁺ 重掺杂；V_GS &gt; V_TH 时衬底表面形成 N 型反型层</text>
+<rect x="40" y="95" width="570" height="430" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="325" y="125" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">器件剖面示意</text>
+<rect x="85" y="260" width="480" height="210" rx="10" fill="#fce7f3" stroke="#334155" stroke-width="2"/>
+<text x="325" y="445" font-size="15" font-weight="700" fill="#9d174d" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">P 型衬底（B）</text>
+<rect x="100" y="260" width="115" height="85" rx="8" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="157" y="308" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">N⁺ 源区</text>
+<rect x="435" y="260" width="115" height="85" rx="8" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="493" y="308" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">N⁺ 漏区</text>
+<rect x="225" y="244" width="200" height="18" rx="3" fill="#ccfbf1" stroke="#334155" stroke-width="1.8"/>
+<text x="325.0" y="261" font-size="12" font-weight="700" fill="#0d9488" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">SiO₂ 栅氧化层</text>
+<rect x="235" y="198" width="180" height="42" rx="8" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="325.0" y="224" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">金属栅极（G）</text>
+<line x1="325.0" y1="198" x2="325.0" y2="165" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<text x="325.0" y="155" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">G</text>
+<line x1="157" y1="260" x2="157" y2="202" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<text x="157" y="190" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">S</text>
+<line x1="493" y1="260" x2="493" y2="202" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<text x="493" y="190" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">D</text>
+<line x1="215" y1="266" x2="435" y2="266" stroke="#2563eb" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="8 5"/>
+<text x="325.0" y="370" font-size="13" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">反型层：电子导电沟道（V_GS &gt; V_TH）</text>
+<line x1="325.0" y1="470" x2="325.0" y2="502" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<text x="325.0" y="520" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">B（衬底）</text>
+<rect x="630" y="95" width="330" height="430" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="795" y="125" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">器件符号与工作条件</text>
+<circle cx="735" cy="235" r="31.5" fill="#fff" stroke="#334155" stroke-width="2.2"/>
+<line x1="718.2" y1="218.2" x2="718.2" y2="251.8" stroke="#334155" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<line x1="703.5" y1="235" x2="718.2" y2="235" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="730.8" y1="216.1" x2="730.8" y2="253.9" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="730.8" y1="222.4" x2="751.8" y2="222.4" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="751.8" y1="222.4" x2="751.8" y2="190.9" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="730.8" y1="247.6" x2="751.8" y2="247.6" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="751.8" y1="247.6" x2="751.8" y2="279.1" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="730.8" y1="237.1" x2="741.3" y2="237.1" stroke="#334155" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#ad)"/>
+<text x="690" y="240" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">G</text>
+<text x="775" y="195" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">D</text>
+<text x="775" y="290" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">S</text>
+<text x="650" y="360" font-size="13.5" font-weight="700" fill="#dc2626" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">截止：V_GS &lt; V_TH</text>
+<text x="650" y="385" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">→ 无沟道，I_D ≈ 0</text>
+<text x="650" y="420" font-size="13.5" font-weight="700" fill="#16a34a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">导通：V_GS &gt; V_TH</text>
+<text x="650" y="445" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">→ 形成 N 型反型层</text>
+<text x="650" y="470" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">→ 电子从源流向漏（电流 D→S）</text>
+</svg>
