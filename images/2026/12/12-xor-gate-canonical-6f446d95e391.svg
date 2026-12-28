@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570" width="1200" height="570">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1200" height="570" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">异或门标准与或式实现：Y = A&#x27;B + AB&#x27;</text>
+<line x1="70" y1="220" x2="300" y2="220" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="60" y="202" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A</text>
+<line x1="70" y1="500" x2="300" y2="500" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="60" y="482" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">B</text>
+<circle cx="180" cy="220" r="4.2" fill="#2563eb"/>
+<path d="M 300,196 L 300,244 L 364,220.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="372" cy="220.0" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<text x="335" y="182" font-size="14" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A&#x27;</text>
+<polyline points="379,220.0 590,220.0 590,258 640,258" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 300,476 L 300,524 L 364,500.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="372" cy="500.0" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<text x="335" y="462" font-size="14" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">B&#x27;</text>
+<polyline points="379,500.0 580,500.0 580,394 640,394" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="180,220 180,368 640,368" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="220" r="4.2" fill="#2563eb"/>
+<circle cx="230" cy="500" r="4.2" fill="#2563eb"/>
+<polyline points="230,500 230,282 640,282" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 640,240 L 705.0,240 A 31.0,31.0 0 0 1 705.0,302 L 640,302 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="760" y="262" font-size="15" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A&#x27; · B</text>
+<path d="M 640,350 L 705.0,350 A 31.0,31.0 0 0 1 705.0,412 L 640,412 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="760" y="372" font-size="15" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A · B&#x27;</text>
+<path d="M 900,300 Q 940.32,335.0 900,370 Q 959.52,370 996,335.0 Q 959.52,300 900,300 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="736,271.0 850,271.0 850,318 920,318" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="736,381.0 850,381.0 850,348 920,348" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="996" y1="335.0" x2="1085" y2="335.0" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="1095" y="341.0" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y</text>
+<text x="600" y="535" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">注意：斜跨线无黑点处不相连</text>
+</svg>
