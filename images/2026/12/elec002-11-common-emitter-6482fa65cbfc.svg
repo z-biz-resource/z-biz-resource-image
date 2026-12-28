@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580">
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1000" height="580" fill="#ffffff"/>
+<text x="34" y="38" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">典型共射放大电路：电压放大与静态工作点</text>
+<text x="34" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_C 把集电极电流变化转成输出电压变化；R_E 稳定静态工作点</text>
+<rect x="40" y="95" width="560" height="445" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="320" y="125" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">电路原理图</text>
+<line x1="150" y1="180" x2="480" y2="180" stroke="#dc2626" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<text x="150" y="166" font-size="14" font-weight="700" fill="#dc2626" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">+VCC（12V）</text>
+<polygon points="400,180 410,191.42857142857142 390,202.85714285714286 410,214.28571428571428 390,225.71428571428572 410,237.14285714285714 390,248.57142857142856 400,260" fill="#fff" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="428" y="225.0" font-size="14" font-weight="600" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_C</text>
+<line x1="400" y1="260" x2="400" y2="293" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="379" cy="340" r="35.7" fill="#fff" stroke="#334155" stroke-width="2.2"/>
+<line x1="364.3" y1="319.0" x2="364.3" y2="361.0" stroke="#334155" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<line x1="341.2" y1="340" x2="364.3" y2="340" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="364.3" y1="329.5" x2="400.0" y2="310.6" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="400.0" y1="310.6" x2="400.0" y2="293.8" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="364.3" y1="350.5" x2="400.0" y2="369.4" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="400.0" y1="369.4" x2="400.0" y2="386.2" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<polygon points="398.95000000000005,358.90000000000003 405.25,371.5 391.6,370.45" fill="#334155" stroke="#334155" stroke-width="1" stroke-linejoin="round"/>
+<line x1="300" y1="340" x2="341" y2="340" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<text x="332" y="330" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">B</text>
+<text x="410" y="302" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">C</text>
+<text x="410" y="392" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">E</text>
+<line x1="400" y1="386" x2="400" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<polygon points="400,425 410,432.14285714285717 390,439.2857142857143 410,446.42857142857144 390,453.57142857142856 410,460.7142857142857 390,467.8571428571429 400,475" fill="#fff" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="428" y="455.0" font-size="14" font-weight="600" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_E</text>
+<line x1="400" y1="475" x2="400" y2="500" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="400" y1="500" x2="400" y2="512" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="386" y1="512" x2="414" y2="512" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="391" y1="519" x2="409" y2="519" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="396" y1="526" x2="404" y2="526" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="105" cy="340" r="28" fill="#fff" stroke="#334155" stroke-width="2.2"/>
+<path d="M 91 340 Q 98 326 105 340 T 119 340" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="105" y1="368" x2="105" y2="400" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="105" y1="400" x2="105" y2="412" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="91" y1="412" x2="119" y2="412" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="96" y1="419" x2="114" y2="419" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="101" y1="426" x2="109" y2="426" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<text x="105" y="298" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">v_in</text>
+<line x1="133" y1="340" x2="160" y2="340" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<polygon points="160,340 180.0,331 200.0,349 220.0,331 240.0,349 260.0,331 280.0,349 300,340" fill="#fff" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="230.0" y="322" font-size="14" font-weight="600" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_B</text>
+<circle cx="400" cy="280" r="4" fill="#334155" stroke="#334155" stroke-width="1"/>
+<line x1="400" y1="280" x2="465" y2="280" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="465" y1="265" x2="465" y2="295" stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round"/>
+<line x1="482" y1="265" x2="482" y2="295" stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round"/>
+<line x1="482" y1="280" x2="550" y2="280" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="550" cy="280" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="555" y="272" font-size="12.5" font-weight="700" fill="#16a34a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">v_out</text>
+<text x="473" y="250" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">C 耦合</text>
+<rect x="620" y="95" width="340" height="445" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="636" y="127" font-size="14.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">关键关系</text>
+<text x="636" y="156" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">静态工作点 Q</text>
+<text x="636" y="181" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">I_B = (V_CC − V_BE) / [R_B + (1+β)R_E]</text>
+<text x="636" y="206" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">I_C = β · I_B</text>
+<text x="636" y="231" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">V_CE = V_CC − I_C(R_C + R_E)</text>
+<text x="636" y="256" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif"></text>
+<text x="636" y="281" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">小信号电压增益</text>
+<text x="636" y="306" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">A_v ≈ − R_C / r_e</text>
+<text x="636" y="331" font-size="13.2" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">负号：共射输出反相</text>
+<text x="636" y="356" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif"></text>
+<text x="636" y="381" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">各元件作用</text>
+<text x="636" y="406" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_B：提供基极偏置电流</text>
+<text x="636" y="431" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_C：电流→电压转换</text>
+<text x="636" y="456" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_E：直流负反馈稳定 Q 点</text>
+<text x="636" y="481" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">C：隔直通交耦合输出</text>
+</svg>
