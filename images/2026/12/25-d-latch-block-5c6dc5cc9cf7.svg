@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="880" height="430" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D 锁存器方框符号</text>
+<rect x="300" y="130" width="280" height="160" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.4"/>
+<text x="440.0" y="206.0" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D 锁存器</text>
+<text x="440.0" y="230.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Latch</text>
+<line x1="120" y1="210" x2="300" y2="210" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="105" y="216" font-size="17" font-weight="600" fill="#0f172a" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D_in</text>
+<polyline points="330,130 330,88" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="74" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">L（锁存/使能）</text>
+<line x1="580" y1="210" x2="760" y2="210" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="775" y="216" font-size="17" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D_out</text>
+<text x="440" y="365" font-size="15" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">L=1 时透明：D_out = D_in；L=0 时锁存保持</text>
+</svg>
