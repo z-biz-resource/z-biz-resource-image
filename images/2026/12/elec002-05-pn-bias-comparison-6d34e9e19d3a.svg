@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1000" height="620" fill="#ffffff"/>
+<text x="34" y="38" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">正偏与反偏：耗尽区宽度如何变化</text>
+<text x="34" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">正偏削弱内建电场 → 耗尽区变窄、正向导通；反偏增强内建电场 → 耗尽区变宽、反向截止</text>
+<rect x="40" y="95" width="440" height="500" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="260" y="128" font-size="17" font-weight="700" fill="#16a34a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">正偏（P 接正，N 接负）</text>
+<rect x="105" y="175" width="310" height="115" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<rect x="107" y="177" width="128" height="111" rx="10" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="285" y="177" width="128" height="111" rx="10" fill="#fee2e2" stroke="none" stroke-width="0"/>
+<rect x="235" y="177" width="50" height="111" rx="0" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+<text x="155" y="205" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">N</text>
+<text x="365" y="205" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">P</text>
+<text x="260.0" y="165" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">耗尽区</text>
+<line x1="205" y1="318" x2="315" y2="318" stroke="#dc2626" stroke-width="2.2" fill="none" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="260.0" y="338" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">内建电场 E₀：N → P</text>
+<line x1="315" y1="366" x2="205" y2="366" stroke="#2563eb" stroke-width="2.2" fill="none" stroke-linecap="round" marker-end="url(#ab)"/>
+<text x="260.0" y="386" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">外电场：P → N（与 E₀ 反向）</text>
+<line x1="125" y1="290" x2="125" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="395" y1="290" x2="395" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="125" y1="425" x2="235" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="285" y1="425" x2="395" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="235" y1="425" x2="278" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="302" y1="425" x2="285" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="290" y1="405" x2="290" y2="445" stroke="#334155" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<line x1="280" y1="415" x2="280" y2="435" stroke="#334155" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="301" y="430" font-size="16" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">+</text>
+<text x="265" y="430" font-size="16" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">−</text>
+<text x="145" y="455" font-size="12" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">接 N</text>
+<text x="375" y="455" font-size="12" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">接 P</text>
+<line x1="315" y1="258" x2="265" y2="258" stroke="#16a34a" stroke-width="3" fill="none" stroke-linecap="round" marker-end="url(#ag)"/>
+<text x="292.0" y="253" font-size="12.5" font-weight="700" fill="#16a34a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">正向电流大</text>
+<text x="260" y="565" font-size="13.5" font-weight="600" fill="#16a34a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">耗尽区变窄 → 多数载流子扩散占主导</text>
+<rect x="520" y="95" width="440" height="500" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="740" y="128" font-size="17" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">反偏（P 接负，N 接正）</text>
+<rect x="585" y="175" width="310" height="115" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<rect x="587" y="177" width="102" height="111" rx="10" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="791" y="177" width="102" height="111" rx="10" fill="#fee2e2" stroke="none" stroke-width="0"/>
+<rect x="689" y="177" width="104" height="111" rx="0" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+<text x="635" y="205" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">N</text>
+<text x="845" y="205" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">P</text>
+<text x="741.0" y="165" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">耗尽区</text>
+<line x1="685" y1="318" x2="795" y2="318" stroke="#dc2626" stroke-width="2.2" fill="none" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="740.0" y="338" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">内建电场 E₀：N → P</text>
+<line x1="685" y1="366" x2="795" y2="366" stroke="#2563eb" stroke-width="2.2" fill="none" stroke-linecap="round" marker-end="url(#ab)"/>
+<text x="740.0" y="386" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">外电场：N → P（与 E₀ 同向）</text>
+<line x1="605" y1="290" x2="605" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="875" y1="290" x2="875" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="605" y1="425" x2="715" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="765" y1="425" x2="875" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="715" y1="425" x2="758" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="782" y1="425" x2="765" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="760" y1="405" x2="760" y2="445" stroke="#334155" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<line x1="770" y1="415" x2="770" y2="435" stroke="#334155" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="747" y="430" font-size="16" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">+</text>
+<text x="783" y="430" font-size="16" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">−</text>
+<text x="625" y="455" font-size="12" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">接 N</text>
+<text x="855" y="455" font-size="12" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">接 P</text>
+<line x1="635" y1="258" x2="665" y2="258" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#ab)"/>
+<text x="725.0" y="253" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">仅微小反向电流 I_S</text>
+<text x="740" y="565" font-size="13.5" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">耗尽区变宽 → 漂移占主导，几乎不导通</text>
+</svg>
