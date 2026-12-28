@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">单周期 CPU 数据通路：取指、译码、执行、访存、写回在一拍内串完</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PC → 指令存储器 → 寄存器堆 → ALU → 数据存储器 → 写回；控制单元给整条通路发使能和选择信号</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">五段部件与连接</text>
+<rect x="60" y="206" width="96" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="108.0" y="224.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PC</text>
+<text x="108.0" y="247.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">程序计数器</text>
+<rect x="186" y="206" width="112" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="242.0" y="224.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IMEM</text>
+<text x="242.0" y="247.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">指令存储器</text>
+<rect x="338" y="196" width="126" height="72" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="401.0" y="222.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">寄存器堆 RF</text>
+<text x="401.0" y="245.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">2R1W</text>
+<rect x="520" y="206" width="150" height="56" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="595.0" y="224.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ALU</text>
+<text x="595.0" y="247.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">运算 + 条件判断</text>
+<rect x="726" y="206" width="118" height="56" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="785.0" y="224.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DMEM</text>
+<text x="785.0" y="247.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">数据存储器</text>
+<polygon points="900.0,232.0 940.0,220.0 940.0,278.0 900.0,266.0" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="920" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MUX</text>
+<text x="906" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.8" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MemToReg</text>
+<line x1="156" y1="234" x2="186" y2="234" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="186.0,234.0 175.0,239.2 175.0,228.8" fill="#0f172a"/>
+<text x="171" y="220" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PC</text>
+<line x1="298" y1="234" x2="338" y2="234" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="338.0,234.0 327.0,239.2 327.0,228.8" fill="#0f172a"/>
+<text x="318" y="218" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">指令</text>
+<line x1="464" y1="232" x2="520" y2="232" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="520.0,232.0 509.0,237.2 509.0,226.8" fill="#0f172a"/>
+<text x="492" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A/B</text>
+<line x1="670" y1="234" x2="726" y2="234" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="726.0,234.0 715.0,239.2 715.0,228.8" fill="#0f172a"/>
+<text x="698" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">地址/结果</text>
+<line x1="844" y1="234" x2="900" y2="234" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="900.0,234.0 889.0,239.2 889.0,228.8" fill="#0f172a"/>
+<text x="872" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">读数据</text>
+<line x1="610" y1="206" x2="610" y2="170" stroke="#d97706" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="610" y1="170" x2="1010" y2="170" stroke="#d97706" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1010" y1="170" x2="1010" y2="212" stroke="#d97706" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="1010" y1="212" x2="940" y2="230" stroke="#d97706" stroke-width="1.6" stroke-linecap="round"/>
+<text x="800" y="158" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ALU 结果直接旁路</text>
+<line x1="940" y1="250" x2="1064" y2="250" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1064" y1="250" x2="1064" y2="320" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1064" y1="320" x2="392" y2="320" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="392" y1="320" x2="392" y2="270" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="392.0,270.0 397.2,281.0 386.8,281.0" fill="#7c3aed"/>
+<text x="855" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="650" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">写回 W[31:0] → RF（同步写）</text>
+<polygon points="486.0,196.0 516.0,204.0 516.0,232.0 486.0,240.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="218" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.6" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MUX</text>
+<text x="448" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">rs1 / rs2</text>
+<line x1="400" y1="286" x2="400" y2="256" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="446" y="340" width="72" height="30" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="482" y="355" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">立即数</text>
+<line x1="482" y1="340" x2="482" y2="262" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="300" y="386" width="520" height="62" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="560.0" y="407.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">控制单元（组合逻辑 / 译码）</text>
+<text x="560.0" y="430.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">opcode + funct → 使能与选择</text>
+<polygon points="94.0,372.0 132.0,360.0 132.0,418.0 94.0,406.0" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="114" y="390" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MUX</text>
+<text x="114" y="438" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PC+4 / 分支 / 跳转</text>
+<line x1="114" y1="360" x2="114" y2="264" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="114.0,264.0 119.2,275.0 108.8,275.0" fill="#2563eb"/>
+<text x="690" y="474" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">控制信号（示意）：RegWr / MemWr / ALUop / MemToReg / PCSrc</text>
+<rect x="520" y="286" width="150" height="30" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.1"/>
+<text x="595" y="301" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FLAGS: Z / N / C / V</text>
+<line x1="595" y1="286" x2="595" y2="262" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+<text x="595" y="330" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">条件跳转看标志</text>
+<text x="88" y="520" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">单周期：所有事情在一拍内串行完成 → T_clk 由最长路径（取指→译码→ALU→访存→写回）决定，频率上不去</text>
+<text x="88" y="566" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：PC→IMEM→RF→ALU→DMEM→WB MUX→RF；控制单元发使能，FLAGS 决定分支；单周期慢在“全部串在一拍”</text>
+</svg>
