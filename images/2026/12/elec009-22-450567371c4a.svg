@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Xilinx（AMD）FPGA 产品线：从低成本到超大容量</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">按性能/容量分层：Spartan 入门、Artix 低功耗、Kintex 中端、Virtex 高端、UltraScale+ 大容量、Versal 自适应计算</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Xilinx / AMD 主流产品定位</text>
+<rect x="70" y="168" width="330" height="150" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="70" y="168" width="330" height="42" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="188" width="330" height="22" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="86" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Spartan-7</text>
+<text x="384" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">低成本入门</text>
+<text x="86" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">逻辑容量小、价格低</text>
+<text x="86" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：接口桥接、简单控制、教学</text>
+<rect x="430" y="168" width="330" height="150" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<rect x="430" y="168" width="330" height="42" rx="14" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<rect x="430" y="188" width="330" height="22" rx="0" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="446" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Artix-7</text>
+<text x="744" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">低功耗中低端</text>
+<text x="446" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">低静态功耗、性价比好</text>
+<text x="446" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：便携设备、软件定义无线电</text>
+<rect x="790" y="168" width="330" height="150" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<rect x="790" y="168" width="330" height="42" rx="14" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<rect x="790" y="188" width="330" height="22" rx="0" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="806" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Kintex-7</text>
+<text x="1104" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">中高端性价比</text>
+<text x="806" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DSP/BRAM 资源丰富</text>
+<text x="806" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：通信、视频处理、工业控制</text>
+<rect x="70" y="340" width="330" height="150" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="70" y="340" width="330" height="42" rx="14" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<rect x="70" y="360" width="330" height="22" rx="0" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="86" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Virtex-7</text>
+<text x="384" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">高端大容量</text>
+<text x="86" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">最多逻辑/高速收发器</text>
+<text x="86" y="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：高端测试、网络、数据中心原型</text>
+<rect x="430" y="340" width="330" height="150" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="430" y="340" width="330" height="42" rx="14" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="430" y="360" width="330" height="22" rx="0" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="446" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">UltraScale+</text>
+<text x="744" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">大规模先进平台</text>
+<text x="446" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">16nm FinFET，高带宽存储</text>
+<text x="446" y="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：400G 网络、数据中心加速</text>
+<rect x="790" y="340" width="330" height="150" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="790" y="340" width="330" height="42" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="790" y="360" width="330" height="22" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="806" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Versal</text>
+<text x="1104" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">自适应计算平台</text>
+<text x="806" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">AI Engine + FPGA + ARM</text>
+<text x="806" y="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：AI 推理、边缘计算、雷达</text>
+<text x="88" y="530" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.9" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">选型顺序：先看容量/收发器速率/DSP 数量是否够用，再考虑功耗、封装与成本；不必为用不到的资源买单</text>
+<text x="88" y="556" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注：产品线在持续更新（如 UltraScale+、Versal 逐步替代旧 7 系列），以官方最新数据手册为准</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：Spartan 入门 / Artix 低功耗 / Kintex 中端 / Virtex 高端 / UltraScale+ 大容量 / Versal 自适应</text>
+</svg>
