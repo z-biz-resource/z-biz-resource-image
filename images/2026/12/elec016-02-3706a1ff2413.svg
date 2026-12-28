@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SR 锁存器：两个 NOR 交叉耦合，给双稳态加两个“把手”</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S 置位、R 复位，都不按时保持；S=R=1 时两个输出都被压成 0，违反互补，同时撤销会竞态</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">交叉耦合 NOR：置位 / 复位 / 保持 / 禁止</text>
+<rect x="70" y="160" width="620" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="94" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SR 锁存器（NOR 版，高有效）</text>
+<rect x="240" y="228" width="150" height="58" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="315.0" y="247.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOR1</text>
+<text x="315.0" y="270.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">R 与 Q̄ 输入</text>
+<rect x="240" y="352" width="150" height="58" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="315.0" y="371.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOR2</text>
+<text x="315.0" y="394.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">S 与 Q 输入</text>
+<line x1="100" y1="257" x2="240" y2="257" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="86" y="263" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R</text>
+<line x1="100" y1="381" x2="240" y2="381" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="86" y="387" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S</text>
+<line x1="390" y1="257" x2="520" y2="257" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="520" y1="257" x2="520" y2="395" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="520" y1="395" x2="390" y2="395" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="520" y1="395" x2="520" y2="418" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="520" cy="330" r="4" fill="#2563eb" stroke="#0f172a" stroke-width="2.2"/>
+<text x="534" y="336" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<line x1="390" y1="381" x2="470" y2="381" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="470" y1="381" x2="470" y2="300" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="470" y1="300" x2="390" y2="300" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="470" y1="330" x2="470" y2="300" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="470" cy="330" r="4" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<text x="454" y="336" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q̄</text>
+<text x="240" y="450" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">交叉反馈：一个 NOR 的输出是另一个的输入</text>
+<rect x="730" y="160" width="440" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="754" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">状态表（Q 是“保持”时看上一态）</text>
+<rect x="760" y="210" width="82" height="40" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="801.0" y="237.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S</text>
+<rect x="842" y="210" width="82" height="40" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="883.0" y="237.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R</text>
+<rect x="924" y="210" width="82" height="40" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="965.0" y="237.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<rect x="1006" y="210" width="82" height="40" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1047.0" y="237.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">状态</text>
+<rect x="760" y="250" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="801.0" y="277.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="842" y="250" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="883.0" y="277.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="924" y="250" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="965.0" y="277.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">不变</text>
+<rect x="1006" y="250" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1047.0" y="277.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">保持</text>
+<rect x="760" y="290" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="801.0" y="317.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="842" y="290" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="883.0" y="317.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="924" y="290" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="965.0" y="317.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="1006" y="290" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1047.0" y="317.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">置位</text>
+<rect x="760" y="330" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="801.0" y="357.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="842" y="330" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="883.0" y="357.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="924" y="330" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="965.0" y="357.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="1006" y="330" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1047.0" y="357.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">复位</text>
+<rect x="760" y="370" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="801.0" y="397.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="842" y="370" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="883.0" y="397.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="924" y="370" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="965.0" y="397.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">—</text>
+<rect x="1006" y="370" width="82" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1047.0" y="397.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">禁止!</text>
+<text x="754" y="430" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">禁止态：Q=Q̄=0；同时撤 S/R 时谁先翻转取决于延迟 → 竞态、结果随机</text>
+<text x="88" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S=1：NOR2 出 0（Q̄=0）→ NOR1 两输入全 0 → Q=1（置位）；R=1 对称地把 Q 清 0</text>
+<text x="88" y="512" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">规范结论：S 置位、R 复位、00 保持、11 禁止；NOR 版高有效，NAND 版低有效、全 1 保持</text>
+<text x="88" y="546" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：SR = 有把手的井；S 置 1，R 清 0，都不动就保持，同时按是禁止态</text>
+</svg>
