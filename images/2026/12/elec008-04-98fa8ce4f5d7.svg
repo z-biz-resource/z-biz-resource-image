@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电荷缩放 DAC：用二进制加权电容分电荷，再靠电荷守恒合成电压</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电容阵列 C、2C、4C… 下极板接 Vref 或地；上极板共节点，按电容权重分压</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3 位电容阵列 DAC</text>
+<line x1="220" y1="260" x2="220" y2="282" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="186" y1="282" x2="254" y2="282" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="186" y1="298" x2="254" y2="298" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="220" y1="298" x2="220" y2="330" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="268" y="290" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C</text>
+<line x1="220" y1="260" x2="220" y2="230" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="194" y="330" width="52" height="38" rx="7" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.4"/>
+<text x="220" y="349" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S0 D0</text>
+<line x1="208" y1="368" x2="182" y2="412" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="182.0,412.0 183.1,399.9 192.1,405.2" fill="#059669"/>
+<text x="168" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vref</text>
+<line x1="232" y1="368" x2="258" y2="412" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="258.0,412.0 247.9,405.2 256.9,399.9" fill="#64748b"/>
+<text x="268" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">GND</text>
+<line x1="420" y1="260" x2="420" y2="282" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="386" y1="282" x2="454" y2="282" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="386" y1="298" x2="454" y2="298" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="420" y1="298" x2="420" y2="330" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="468" y="290" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2C</text>
+<line x1="420" y1="260" x2="420" y2="230" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="394" y="330" width="52" height="38" rx="7" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.4"/>
+<text x="420" y="349" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S1 D1</text>
+<line x1="408" y1="368" x2="382" y2="412" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="382.0,412.0 383.1,399.9 392.1,405.2" fill="#059669"/>
+<text x="368" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vref</text>
+<line x1="432" y1="368" x2="458" y2="412" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="458.0,412.0 447.9,405.2 456.9,399.9" fill="#64748b"/>
+<text x="468" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">GND</text>
+<line x1="620" y1="260" x2="620" y2="282" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="586" y1="282" x2="654" y2="282" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="586" y1="298" x2="654" y2="298" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="620" y1="298" x2="620" y2="330" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="668" y="290" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4C</text>
+<line x1="620" y1="260" x2="620" y2="230" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="594" y="330" width="52" height="38" rx="7" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.4"/>
+<text x="620" y="349" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S2 D2</text>
+<line x1="608" y1="368" x2="582" y2="412" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="582.0,412.0 583.1,399.9 592.1,405.2" fill="#059669"/>
+<text x="568" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vref</text>
+<line x1="632" y1="368" x2="658" y2="412" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="658.0,412.0 647.9,405.2 656.9,399.9" fill="#64748b"/>
+<text x="668" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">GND</text>
+<line x1="220" y1="230" x2="620" y2="230" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="620" cy="230" r="4.5" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<line x1="620" y1="230" x2="700" y2="230" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<rect x="700" y="188" width="140" height="86" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="770.0" y="221.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">运放 / 缓冲</text>
+<text x="770.0" y="244.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">上极板共节点</text>
+<line x1="840" y1="231" x2="920" y2="231" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="920.0,231.0 909.0,236.2 909.0,225.8" fill="#0f172a"/>
+<text x="934" y="231" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vout</text>
+<rect x="760" y="392" width="380" height="64" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="950" y="414" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="800" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vout = (Vref / 2³) · (4D2 + 2D1 + D0)</text>
+<text x="950" y="438" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">总电容 = 8C，按 D 的权重分得电荷</text>
+<text x="88" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.6" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">采样：所有下极板接地（或接 Vref），上极板预充电</text>
+<text x="88" y="494" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">保持/转换：Di=1 的下极板接 Vref，Di=0 接地；上极板电荷重新分配</text>
+<text x="88" y="526" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">由于电荷守恒，上极板电压 = Vref · D / 2^N（CMOS 工艺易做高匹配电容阵列）</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：采样决定“能不能还原”，量化决定“有多精细”，架构决定“速度/精度/功耗”的平衡</text>
+</svg>
