@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">环形振荡器：奇数个反相器首尾相连，用门延迟丈量工艺</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3 级反相器闭环，没有稳定静态点，信号每绕一圈反相一次；振荡周期 T=2·n·t_pd，频率 f=1/(2·n·t_pd)</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">三级环形振荡器与输出波形</text>
+<polygon points="248.0,196.0 352.0,240.0 248.0,284.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="360" cy="240" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="292" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<polygon points="648.0,196.0 752.0,240.0 648.0,284.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="760" cy="240" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="692" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2</text>
+<polygon points="552.0,356.0 448.0,400.0 552.0,444.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="440" cy="400" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="508" y="406" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3</text>
+<line x1="360" y1="240" x2="648" y2="240" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="630" y1="240" x2="648" y2="240" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="648.0,240.0 637.0,245.2 637.0,234.8" fill="#0f172a"/>
+<text x="500" y="222" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">节点 A</text>
+<line x1="760" y1="240" x2="800" y2="240" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="800" y1="240" x2="800" y2="400" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="800" y1="400" x2="552" y2="400" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="552.0,400.0 563.0,394.8 563.0,405.2" fill="#0f172a"/>
+<text x="680" y="384" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">节点 B</text>
+<line x1="440" y1="400" x2="180" y2="400" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="180" y1="400" x2="180" y2="240" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="180" y1="240" x2="248" y2="240" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="248.0,240.0 237.0,245.2 237.0,234.8" fill="#0f172a"/>
+<text x="290" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">反馈：输出反相后送回输入</text>
+<rect x="860" y="162" width="300" height="300" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="1010" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">节点 A 波形（每 3 级反相一次）</text>
+<line x1="880" y1="240" x2="880" y2="320" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="880" y1="320" x2="942" y2="320" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="942" y1="320" x2="942" y2="240" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="942" y1="240" x2="1004" y2="240" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1004" y1="240" x2="1004" y2="320" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1004" y1="320" x2="1066" y2="320" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1066" y1="320" x2="1066" y2="240" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="1066" y1="240" x2="1128" y2="240" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="880" y1="240" x2="880" y2="320" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<text x="911" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">t_pd</text>
+<line x1="942" y1="340" x2="1066" y2="340" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1004" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">半周期=3·t_pd</text>
+<text x="1010" y="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">周期 T = 2·n·t_pd = 6·t_pd</text>
+<text x="1010" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">f = 1/(2·n·t_pd)</text>
+<text x="1010" y="446" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">n=3, t_pd=20ps → f≈8.3GHz</text>
+<rect x="70" y="482" width="1060" height="70" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="94" y="508" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.7" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">奇数级反相保证没有稳定状态（偶数级会锁死在某个电平）；级数越多振荡越慢，可用于测量每级平均延迟</text>
+<text x="94" y="534" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用途：工艺监控（快角/慢角）、锁相环 PLL / 时钟源、真随机数种子、片上延迟标尺</text>
+</svg>
