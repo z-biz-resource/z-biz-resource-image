@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOR vs NAND Flash：并联随机访问，还是串联高密度</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOR 每个单元直接连位线，可随机读、可 XIP 执行代码；NAND 单元串联，按页读写、按块擦除，密度和成本优势明显</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="542" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOR Flash：并联结构</text>
+<rect x="614" y="118" width="542" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="628" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="644" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND Flash：串联结构</text>
+<line x1="110" y1="180" x2="110" y2="410" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<text x="110" y="166" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">BL</text>
+<rect x="170" y="200" width="120" height="46" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="230.0" y="213.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">单元 0</text>
+<text x="230.0" y="236.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">浮栅 MOS</text>
+<line x1="110" y1="223" x2="170" y2="223" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="290" y1="223" x2="340" y2="223" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<rect x="170" y="270" width="120" height="46" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="230.0" y="283.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">单元 1</text>
+<text x="230.0" y="306.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">浮栅 MOS</text>
+<line x1="110" y1="293" x2="170" y2="293" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="290" y1="293" x2="340" y2="293" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<rect x="170" y="340" width="120" height="46" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="230.0" y="353.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">单元 2</text>
+<text x="230.0" y="376.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">浮栅 MOS</text>
+<line x1="110" y1="363" x2="170" y2="363" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="290" y1="363" x2="340" y2="363" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="340" y1="190" x2="340" y2="390" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<text x="352" y="390" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">源线</text>
+<text x="402" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">字线 WL0</text>
+<text x="402" y="294" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">字线 WL1</text>
+<text x="402" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">字线 WL2</text>
+<text x="80" y="438" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">· 任意单元可独立寻址 → 随机读快</text>
+<text x="80" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">· 支持 XIP：CPU 可直接执行代码（BIOS/固件）</text>
+<text x="80" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">· 缺点：面积大、容量小、写入慢、成本高</text>
+<line x1="650" y1="180" x2="650" y2="370" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<text x="650" y="166" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">BL</text>
+<rect x="700" y="250" width="74" height="48" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="737.0" y="274.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C0</text>
+<line x1="650" y1="274" x2="700" y2="274" stroke="#059669" stroke-width="1.7" stroke-linecap="round"/>
+<rect x="790" y="250" width="74" height="48" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="827.0" y="274.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C1</text>
+<line x1="774" y1="274" x2="790" y2="274" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<rect x="880" y="250" width="74" height="48" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="917.0" y="274.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C2</text>
+<line x1="864" y1="274" x2="880" y2="274" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<rect x="970" y="250" width="74" height="48" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="1007.0" y="274.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C3</text>
+<line x1="954" y1="274" x2="970" y2="274" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="1044" y1="274" x2="1090" y2="274" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="1090" y1="274" x2="1090" y2="390" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1098" y="390" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">源线</text>
+<text x="737" y="320" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL0</text>
+<text x="827" y="320" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL1</text>
+<text x="917" y="320" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL2</text>
+<text x="1007" y="320" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL3</text>
+<text x="640" y="438" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">· 单元串联 → 密度高、每 bit 成本低</text>
+<text x="640" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">· 读写以页为单位，擦除以块为单位</text>
+<text x="640" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">· 不能随机改写单字节 → 需要 FTL/GC/磨损均衡</text>
+<text x="88" y="504" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">结论：需要“直接跑代码/小容量固件”选 NOR；需要“大容量、便宜存储”选 NAND（SSD/U 盘/SD 卡）</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：NOR=并联可随机读可 XIP；NAND=串联高密度，页读写/块擦除</text>
+</svg>
