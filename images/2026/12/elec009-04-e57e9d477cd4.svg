@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SRAM 阵列：行选字线、列选位线，外围电路负责译码与放大</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">存储阵列是网格；地址拆成行/列，灵敏放大器把每一列的微小压差转成数字输出</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SRAM 芯片结构（4×4 阵列示意）</text>
+<rect x="74" y="210" width="100" height="270" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="124.0" y="335.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">行译码器</text>
+<text x="124.0" y="358.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">地址高位</text>
+<text x="64" y="498" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">行地址</text>
+<line x1="200" y1="241.0" x2="682" y2="241.0" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<text x="192" y="241.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9" font-weight="400" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL0</text>
+<rect x="234" y="214" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="284.0" y="241.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="342" y="214" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="392.0" y="241.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="450" y="214" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="500.0" y="241.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="558" y="214" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="608.0" y="241.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<line x1="200" y1="303.0" x2="682" y2="303.0" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<text x="192" y="303.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9" font-weight="400" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL1</text>
+<rect x="234" y="276" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="284.0" y="303.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="342" y="276" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="392.0" y="303.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="450" y="276" width="100" height="54" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="500.0" y="303.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#6ee7b7" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="558" y="276" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="608.0" y="303.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<line x1="200" y1="365.0" x2="682" y2="365.0" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<text x="192" y="365.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9" font-weight="400" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL2</text>
+<rect x="234" y="338" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="284.0" y="365.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="342" y="338" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="392.0" y="365.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="450" y="338" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="500.0" y="365.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="558" y="338" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="608.0" y="365.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<line x1="200" y1="427.0" x2="682" y2="427.0" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<text x="192" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9" font-weight="400" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL3</text>
+<rect x="234" y="400" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="284.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="342" y="400" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="392.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="450" y="400" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="500.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<rect x="558" y="400" width="100" height="54" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="608.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T</text>
+<line x1="284.0" y1="194" x2="284.0" y2="468" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="392.0" y1="194" x2="392.0" y2="468" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="500.0" y1="194" x2="500.0" y2="468" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="608.0" y1="194" x2="608.0" y2="468" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<text x="682" y="196" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">位线 BL / BLB（每列一对）</text>
+<rect x="230" y="462" width="432" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="446.0" y="484.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">列多路选择 + 灵敏放大器阵列</text>
+<text x="446.0" y="507.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">选中的列 → 放大 → 数据输出</text>
+<line x1="284.0" y1="466" x2="284.0" y2="462" stroke="#2563eb" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="284.0,462.0 289.2,473.0 278.8,473.0" fill="#2563eb"/>
+<line x1="392.0" y1="466" x2="392.0" y2="462" stroke="#2563eb" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="392.0,462.0 397.2,473.0 386.8,473.0" fill="#2563eb"/>
+<line x1="500.0" y1="466" x2="500.0" y2="462" stroke="#2563eb" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="500.0,462.0 505.2,473.0 494.8,473.0" fill="#2563eb"/>
+<line x1="608.0" y1="466" x2="608.0" y2="462" stroke="#2563eb" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="608.0,462.0 613.2,473.0 602.8,473.0" fill="#2563eb"/>
+<rect x="720" y="240" width="150" height="150" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="795.0" y="305.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">列译码器</text>
+<text x="795.0" y="328.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">地址低位</text>
+<line x1="720" y1="315" x2="662" y2="494" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="662.0,494.0 660.4,481.9 670.3,485.1" fill="#d97706"/>
+<rect x="920" y="240" width="200" height="70" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="1020.0" y="265.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">控制逻辑</text>
+<text x="1020.0" y="288.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">片选/读写/刷新</text>
+<line x1="920" y1="275" x2="830" y2="275" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="830.0,275.0 841.0,269.8 841.0,280.2" fill="#0f172a"/>
+<line x1="680" y1="494" x2="1020" y2="494" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="1020.0,494.0 1009.0,499.2 1009.0,488.8" fill="#059669"/>
+<text x="1020" y="474" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#059669" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Dout</text>
+<text x="890" y="474" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">读出的 1 位（多列并行则得到一个字）</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.1" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">地址 = 行地址 + 列地址；行选通一条 WL，列选通一列 BL，灵敏放大器负责把 mV 级压差放大</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：SRAM 阵列=行列译码 + 6T 阵列 + 灵敏放大器；容量越大，位线和字线越长，速度会变慢</text>
+</svg>
