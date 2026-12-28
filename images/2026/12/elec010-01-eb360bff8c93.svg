@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">香农的桥（1937）：开关的串联=与，并联=或</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">把继电器触点看成布尔变量：通=1、断=0；整个网络通不通，就是布尔表达式的真/假</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">串并联开关网络 ↔ 布尔代数</text>
+<rect x="70" y="170" width="510" height="270" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.7"/>
+<text x="325" y="198" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">串联：两个都通，灯才亮</text>
+<line x1="110" y1="300" x2="110" y2="260" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="110" y1="340" x2="110" y2="380" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<rect x="100" y="300" width="20" height="40" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="86" y="324" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">V</text>
+<line x1="110" y1="260" x2="170" y2="260" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="170" y1="260" x2="210" y2="240" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210" y1="240" x2="210" y2="280" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="170" cy="260" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="210" cy="260" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<text x="190" y="232" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<line x1="210" y1="260" x2="300" y2="260" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="300" y1="260" x2="340" y2="240" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="340" y1="240" x2="340" y2="280" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="300" cy="260" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="340" cy="260" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<text x="320" y="232" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<line x1="340" y1="260" x2="440" y2="260" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="470" cy="260" r="30" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<line x1="456" y1="246" x2="484" y2="274" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+<line x1="484" y1="246" x2="456" y2="274" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+<text x="470" y="314" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">灯 L</text>
+<line x1="500" y1="260" x2="530" y2="260" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="530" y1="260" x2="530" y2="380" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="110" y1="380" x2="530" y2="380" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<text x="140" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">只有 A=1 且 B=1 才导通</text>
+<rect x="150" y="364" width="340" height="44" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="320.0" y="376.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">L = A · B（与）</text>
+<text x="320.0" y="399.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">0·0=0  0·1=0  1·0=0  1·1=1</text>
+<rect x="620" y="170" width="510" height="270" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.7"/>
+<text x="875" y="198" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">并联：任一通，灯就亮</text>
+<rect x="650" y="300" width="20" height="40" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="636" y="324" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">V</text>
+<line x1="660" y1="300" x2="660" y2="240" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="340" x2="660" y2="400" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="240" x2="800" y2="240" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="800" y1="240" x2="840" y2="220" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="840" y1="220" x2="840" y2="260" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="800" cy="240" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="840" cy="240" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<text x="820" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<line x1="840" y1="240" x2="900" y2="240" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="800" y1="240" x2="800" y2="320" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="800" y1="320" x2="840" y2="300" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="840" y1="300" x2="840" y2="340" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="800" cy="320" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="840" cy="320" r="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<text x="820" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<line x1="840" y1="320" x2="900" y2="320" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="900" y1="240" x2="900" y2="320" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="900" y1="280" x2="970" y2="280" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1000" cy="280" r="30" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<line x1="986" y1="266" x2="1014" y2="294" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+<line x1="1014" y1="266" x2="986" y2="294" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+<text x="1000" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">灯 L</text>
+<line x1="1030" y1="280" x2="1070" y2="280" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="1070" y1="280" x2="1070" y2="400" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="400" x2="1070" y2="400" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<text x="690" y="365" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A 或 B 任一闭合即可</text>
+<rect x="700" y="368" width="340" height="44" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="870.0" y="380.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">L = A + B（或）</text>
+<text x="870.0" y="403.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">0+0=0  0+1=1  1+0=1  1+1=1</text>
+<rect x="70" y="462" width="1060" height="90" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="94" y="490" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">同构：开关“通/断” ↔ 命题“真/假”；串联 ↔ 与（AND），并联 ↔ 或（OR），反相触点 ↔ 非（NOT）</text>
+<text x="94" y="518" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">意义：复杂继电器网络 → 布尔表达式 → 代数化简 → 更少继电器；逻辑设计第一次和物理接线分离</text>
+<text x="94" y="542" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">局限：只保证稳态逻辑；延迟、毛刺、反馈时序不能只用真值表判断</text>
+</svg>
