@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位全加器链：统一用 4 个 FA，最低位 CI 接 0</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">另一种拼法：四位全用全加器，最低位把 Cin 固定接 0；模块统一，更容易扩展成 32/64 位</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 个全加器串联（CI0 = 0）</text>
+<rect x="96" y="214" width="180" height="112" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="186.0" y="260.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FA0</text>
+<text x="186.0" y="283.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">A0 B0 CI0</text>
+<text x="126" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A0</text>
+<text x="176" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B0</text>
+<line x1="136" y1="196" x2="136" y2="214" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="186" y1="196" x2="186" y2="214" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="186" y1="326" x2="186" y2="354" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="186.0,354.0 180.8,343.0 191.2,343.0" fill="#0f172a"/>
+<text x="186" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S0</text>
+<rect x="348" y="214" width="180" height="112" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="438.0" y="260.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FA1</text>
+<text x="438.0" y="283.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">A1 B1 CI1</text>
+<text x="378" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A1</text>
+<text x="428" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B1</text>
+<line x1="388" y1="196" x2="388" y2="214" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="438" y1="196" x2="438" y2="214" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="438" y1="326" x2="438" y2="354" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="438.0,354.0 432.8,343.0 443.2,343.0" fill="#0f172a"/>
+<text x="438" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S1</text>
+<rect x="600" y="214" width="180" height="112" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="690.0" y="260.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FA2</text>
+<text x="690.0" y="283.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">A2 B2 CI2</text>
+<text x="630" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A2</text>
+<text x="680" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B2</text>
+<line x1="640" y1="196" x2="640" y2="214" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="690" y1="196" x2="690" y2="214" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="690" y1="326" x2="690" y2="354" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="690.0,354.0 684.8,343.0 695.2,343.0" fill="#0f172a"/>
+<text x="690" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S2</text>
+<rect x="852" y="214" width="180" height="112" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="942.0" y="260.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FA3</text>
+<text x="942.0" y="283.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">A3 B3 CI3</text>
+<text x="882" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A3</text>
+<text x="932" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B3</text>
+<line x1="892" y1="196" x2="892" y2="214" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="942" y1="196" x2="942" y2="214" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="942" y1="326" x2="942" y2="354" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="942.0,354.0 936.8,343.0 947.2,343.0" fill="#0f172a"/>
+<text x="942" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S3</text>
+<text x="70" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<line x1="82" y1="326" x2="96" y2="326" stroke="#7c3aed" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="276" y1="286" x2="348" y2="286" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="348.0,286.0 337.0,291.2 337.0,280.8" fill="#dc2626"/>
+<line x1="528" y1="286" x2="600" y2="286" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="600.0,286.0 589.0,291.2 589.0,280.8" fill="#dc2626"/>
+<line x1="780" y1="286" x2="852" y2="286" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="852.0,286.0 841.0,291.2 841.0,280.8" fill="#dc2626"/>
+<line x1="1032" y1="286" x2="1044" y2="286" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="1044.0,286.0 1033.0,291.2 1033.0,280.8" fill="#dc2626"/>
+<text x="1050" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C4</text>
+<text x="88" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">统一模块的好处：不用为最低位特制 HA；所有位都由同一种 FA 拼成</text>
+<text x="88" y="440" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价：最低位多用了半个全加器，但换来了整齐与可扩展性</text>
+<text x="88" y="470" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">把 4 个 FA 首尾相连 → 4 位；再连更多 FA → 32 位、64 位</text>
+<text x="88" y="512" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：全 FA 链把 CI0 接 0 就是加法器；进位仍然串行传播</text>
+</svg>
