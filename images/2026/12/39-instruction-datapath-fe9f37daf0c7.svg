@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 700" width="1260" height="700">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1260" height="700" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">从人工选通到自动执行：控制器按指令发出 MUX/DEMUX 选通与 ALU 控制信号</text>
+<rect x="430" y="70" width="380" height="80" rx="12" fill="#ffedd5" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="8 5"/>
+<text x="620" y="104" font-size="19" font-weight="700" fill="#b91c1c" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">控制器（人 → 自动执行单元）</text>
+<text x="620" y="130" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">根据操作码生成控制信号</text>
+<rect x="50" y="230" width="190" height="150" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.4"/>
+<text x="145.0" y="301.0" font-size="19" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">指令表 / 显示</text>
+<text x="145.0" y="325.0" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">由人去按步骤切换</text>
+<rect x="300" y="230" width="180" height="130" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2.4"/>
+<text x="390.0" y="291.0" font-size="19" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">存储器</text>
+<text x="390.0" y="315.0" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">数据 / 指令行</text>
+<rect x="550" y="235" width="150" height="120" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2.4"/>
+<text x="625.0" y="291.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">MUX 1</text>
+<text x="625.0" y="315.0" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">选通操作数</text>
+<rect x="780" y="225" width="160" height="140" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2.4"/>
+<text x="860.0" y="291.0" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">ALU</text>
+<text x="860.0" y="315.0" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">算术/逻辑运算</text>
+<rect x="1010" y="235" width="190" height="120" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2.4"/>
+<text x="1105.0" y="291.0" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">结果寄存器 / DEMUX</text>
+<text x="1105.0" y="315.0" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">选通输出目标</text>
+<line x1="240" y1="295" x2="300" y2="295" stroke="#334155" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="270" y="278" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">指令</text>
+<line x1="480" y1="295" x2="550" y2="295" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="515" y="278" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">操作数</text>
+<line x1="700" y1="295" x2="780" y2="295" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="740" y="278" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A / B</text>
+<line x1="940" y1="295" x2="1010" y2="295" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="975" y="278" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">运算结果</text>
+<polyline points="1105,355 1105,475 395,475 395,360" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="395" y1="400" x2="395" y2="360" stroke="#334155" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="750" y="462" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">回写通路：由 DEMUX 选通写回哪一行/哪个存储单元</text>
+<line x1="480" y1="150" x2="625" y2="235" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-red)" stroke-dasharray="6 4"/>
+<text x="560.5" y="184.5" font-size="12" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S1</text>
+<line x1="620" y1="150" x2="820" y2="225" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-red)" stroke-dasharray="6 4"/>
+<text x="728.0" y="179.5" font-size="12" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">ALU 操作</text>
+<line x1="760" y1="150" x2="1105" y2="235" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-red)" stroke-dasharray="6 4"/>
+<text x="940.5" y="184.5" font-size="12" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S2 / 写使能</text>
+<line x1="145" y1="230" x2="145" y2="110" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-gray)" stroke-dasharray="5 4"/>
+<line x1="145" y1="110" x2="430" y2="110" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-gray)" stroke-dasharray="5 4"/>
+<text x="300" y="98" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">人按指令表给出的顺序 / 规则</text>
+<text x="620" y="545" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">指令 #1：选通某行数据 → 送入 ALU 运算 → 选通结果写回目标</text>
+<text x="620" y="578" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">原来每一步都由人拨开关；把规则固化到控制器后，机器就能自动按指令执行</text>
+</svg>
