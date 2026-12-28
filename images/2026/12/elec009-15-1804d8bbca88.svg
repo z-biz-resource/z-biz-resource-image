@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">存储器层次结构：越往上越快越小越贵，越往下越大越便宜</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每一层都是下一层的缓存：用少量高速 SRAM 缓存常用数据，让 CPU 大多数访问停在金字塔上层</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">经典存储层次（寄存器 → 磁带）</text>
+<rect x="320.0" y="180" width="220" height="44" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="320.0" y="180" width="220" height="8" rx="2" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="430" y="207" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">寄存器   &lt;1 ns   几十~几百 B</text>
+<text x="306.0" y="202" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CPU 内部</text>
+<rect x="280.0" y="230" width="300" height="44" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="280.0" y="230" width="300" height="8" rx="2" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="430" y="257" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">L1 Cache   1~2 ns   32~64 KB</text>
+<text x="266.0" y="252" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SRAM，每核私有</text>
+<rect x="240.0" y="280" width="380" height="44" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<rect x="240.0" y="280" width="380" height="8" rx="2" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="430" y="307" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">L2 Cache   3~10 ns   256KB~1MB</text>
+<text x="226.0" y="302" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SRAM，每核私有</text>
+<rect x="200.0" y="330" width="460" height="44" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<rect x="200.0" y="330" width="460" height="8" rx="2" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="430" y="357" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">L3 Cache   10~30 ns   数 MB~数十 MB</text>
+<text x="186.0" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SRAM，多核共享</text>
+<rect x="160.0" y="380" width="540" height="44" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<rect x="160.0" y="380" width="540" height="8" rx="2" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="430" y="407" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主存 DRAM   ~50~100 ns   16~256 GB</text>
+<text x="146.0" y="402" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DDR/LPDDR</text>
+<rect x="120.0" y="430" width="620" height="44" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="120.0" y="430" width="620" height="8" rx="2" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="430" y="457" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SSD（NAND）   几十~几百 µs   TB 级</text>
+<text x="106.0" y="452" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND Flash</text>
+<rect x="80.0" y="480" width="700" height="44" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="80.0" y="480" width="700" height="8" rx="2" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<text x="430" y="507" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">HDD / 磁带   毫秒~秒   数十 TB 起</text>
+<text x="66.0" y="502" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">机械/磁带</text>
+<polyline points="880.0,200.0 880.0,500.0" fill="none" stroke="#059669" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="880.0,500.0 874.8,489.0 885.2,489.0" fill="#059669"/>
+<text x="896" y="220" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">容量 ↑</text>
+<text x="896" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">成本/bit ↓</text>
+<text x="896" y="280" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">速度 ↓</text>
+<text x="896" y="310" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">延迟 ↑</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">命中率决定性能：L1 命中只需数个周期，L3 未命中要去 DRAM（慢 ~50 倍），再未命中就落到 SSD（慢 ~百万倍）</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：寄存器→L1→L2→L3→DRAM→SSD→HDD；每层都是下层的缓存</text>
+</svg>
