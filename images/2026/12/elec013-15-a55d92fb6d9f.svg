@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">四种门符号并列：非、与、或、异或</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">把这四个符号记牢，后面所有组合逻辑（半加器、MUX、译码器）都由它们拼成</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">基本门符号速查</text>
+<rect x="70" y="180" width="252" height="230" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="196" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="800" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">非门 NOT</text>
+<polygon points="150.0,258.0 220.0,290.0 150.0,322.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="228" cy="290" r="7" fill="#ffffff" stroke="#2563eb" stroke-width="2.2"/>
+<line x1="105" y1="290" x2="150" y2="290" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="235" y1="290" x2="275" y2="290" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="196" y="366" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y=A&#x27;</text>
+<rect x="342" y="180" width="252" height="230" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<text x="468" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="800" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与门 AND</text>
+<path d="M 412 252 L 457 252 A 38 38 0 0 1 457 328 L 412 328 Z" fill="#ffffff" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="372" y1="270" x2="412" y2="270" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="372" y1="310" x2="412" y2="310" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="495" y1="290" x2="542" y2="290" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="468" y="366" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y=A·B</text>
+<rect x="614" y="180" width="252" height="230" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<text x="740" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="800" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">或门 OR</text>
+<path d="M 681 252 Q 724 256 769 290 Q 724 324 681 328 Q 699 290 681 252 Z" fill="#ffffff" stroke="#d97706" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="644" y1="270" x2="694" y2="270" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="644" y1="310" x2="694" y2="310" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="757" y1="290" x2="814" y2="290" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="740" y="366" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y=A+B</text>
+<rect x="886" y="180" width="252" height="230" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="1012" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="800" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">异或门 XOR</text>
+<path d="M 953 252 Q 996 256 1041 290 Q 996 324 953 328 Q 971 290 953 252 Z" fill="#ffffff" stroke="#7c3aed" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 935 252 Q 953 290 935 328" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="906" y1="270" x2="943" y2="270" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="906" y1="310" x2="943" y2="310" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="1029" y1="290" x2="1086" y2="290" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="1012" y="366" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y=A⊕B</text>
+<text x="88" y="448" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆口诀：小圆圈=取反；与门平头、或门尖头、异或多一条弧线</text>
+<text x="88" y="484" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">四种门的真值表各有 2^n 行；把它们看作函数，可以用布尔代数/卡诺图化简与组合</text>
+<text x="88" y="518" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">下一步：半加器（XOR + AND）、全加器、MUX、译码器，所有组合电路都是这些门的组合</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">提示：CMOS 底层原生门是 NAND/NOR，AND/OR/XOR 都可由它们搭出</text>
+</svg>
