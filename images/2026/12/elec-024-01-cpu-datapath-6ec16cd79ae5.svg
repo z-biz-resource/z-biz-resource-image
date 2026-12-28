@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ALU：1 位位片怎么拼成 N 位，进位链为什么决定频率</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">左：1 位 ALU 位片；中：N 位级联（行波进位）；右：超前进位把 O(N) 延迟压成 O(log N)</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">从 1 位位片到 64 位 ALU</text>
+<rect x="60" y="156" width="390" height="392" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="255" y="182" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A. 1 位位片（bit-slice）</text>
+<text x="74" y="236" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A_i</text>
+<line x1="112" y1="236" x2="152" y2="236" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="74" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B_i</text>
+<line x1="112" y1="262" x2="152" y2="262" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="74" y="288" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C_in</text>
+<line x1="112" y1="288" x2="152" y2="288" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="152" y="214" width="104" height="90" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="204.0" y="249.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">全加器 FA</text>
+<text x="204.0" y="272.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">和 S / 进位 C</text>
+<text x="74" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A_i, B_i</text>
+<line x1="126" y1="352" x2="152" y2="352" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="152" y="326" width="104" height="54" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="204.0" y="343.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">逻辑单元</text>
+<text x="204.0" y="366.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">与/或/异或/非</text>
+<line x1="256" y1="246" x2="292" y2="246" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="256" y1="352" x2="292" y2="352" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="292" y1="246" x2="292" y2="282" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="292" y1="352" x2="292" y2="320" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="292.0,272.0 360.0,286.0 360.0,322.0 292.0,336.0" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="326" y="304" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MUX</text>
+<line x1="360" y1="304" x2="392" y2="304" stroke="#7c3aed" stroke-width="2.0" stroke-linecap="round"/>
+<text x="402" y="304" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">F_i</text>
+<text x="300" y="376" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ALUop 选择</text>
+<line x1="326" y1="352" x2="326" y2="336" stroke="#d97706" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="256" y1="228" x2="420" y2="228" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="420" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C_out</text>
+<line x1="256" y1="288" x2="270" y2="288" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<text x="76" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">减法：B_i 取反 + C_in=1</text>
+<text x="76" y="442" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">→ A − B = A + ~B + 1</text>
+<text x="76" y="478" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每个位片结构完全相同，</text>
+<text x="76" y="498" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">只是进位从低到高串过去。</text>
+<rect x="468" y="156" width="400" height="392" rx="12" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="668" y="182" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B. N 位级联：行波进位</text>
+<rect x="486" y="230" width="66" height="70" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="519" y="252" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">位 0</text>
+<text x="519" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ALU</text>
+<text x="519" y="288" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FA+逻辑</text>
+<line x1="552" y1="282" x2="574" y2="282" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="574.0,282.0 563.0,287.2 563.0,276.8" fill="#dc2626"/>
+<rect x="574" y="230" width="66" height="70" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="607" y="252" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">位 1</text>
+<text x="607" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ALU</text>
+<text x="607" y="288" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FA+逻辑</text>
+<line x1="640" y1="282" x2="662" y2="282" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="662.0,282.0 651.0,287.2 651.0,276.8" fill="#dc2626"/>
+<rect x="662" y="230" width="66" height="70" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="695" y="252" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">位 2</text>
+<text x="695" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ALU</text>
+<text x="695" y="288" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FA+逻辑</text>
+<line x1="728" y1="282" x2="750" y2="282" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="750.0,282.0 739.0,287.2 739.0,276.8" fill="#dc2626"/>
+<rect x="750" y="230" width="66" height="70" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="783" y="252" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">位 3</text>
+<text x="783" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ALU</text>
+<text x="783" y="288" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FA+逻辑</text>
+<text x="486" y="210" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C_in</text>
+<line x1="460" y1="262" x2="486" y2="262" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="486.0,262.0 475.0,267.2 475.0,256.8" fill="#dc2626"/>
+<text x="836" y="282" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C_out</text>
+<line x1="820" y1="282" x2="846" y2="282" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="846.0,282.0 835.0,287.2 835.0,276.8" fill="#dc2626"/>
+<text x="668" y="348" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">最坏延迟 ≈ N × T_carry</text>
+<rect x="486" y="374" width="364" height="54" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.1"/>
+<text x="668" y="392" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">64 位 × 40 ps/位 = 2.56 ns</text>
+<text x="668" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">单这一项就把频率压到 &lt; 390 MHz</text>
+<text x="668" y="464" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">进位必须等低位算完，高位才能算</text>
+<text x="668" y="488" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">位数越多，关键路径线性变长</text>
+<rect x="884" y="156" width="252" height="392" rx="12" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="1010" y="182" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C. 超前进位 CLA</text>
+<rect x="904" y="204" width="212" height="46" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="1010.0" y="227.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G_i = A_i·B_i   （生成）</text>
+<rect x="904" y="260" width="212" height="46" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="1010.0" y="283.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P_i = A_i ⊕ B_i （传播）</text>
+<text x="1010" y="332" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C(i+1) = G(i) + P(i)·C(i)</text>
+<text x="1010" y="356" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">展开后每位进位只依赖</text>
+<text x="1010" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">G/P 和 C_0，可并行算</text>
+<rect x="904" y="400" width="212" height="62" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+<text x="1010" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.3" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">延迟 O(log N)</text>
+<text x="1010" y="442" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">64 位 ≈ 0.4 ns 量级</text>
+<text x="1010" y="494" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价：更多门 + 更大面积</text>
+<text x="1010" y="514" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">现代用并行前缀加法器</text>
+<text x="88" y="566" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：ALU 位片 = FA + 逻辑单元 + 结果 MUX；进位链是频率瓶颈，行波 O(N) → 超前进位 O(log N)</text>
+</svg>
