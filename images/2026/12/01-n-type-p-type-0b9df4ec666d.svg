@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1000" height="470" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">N 型与 P 型半导体：掺杂改变载流子</text>
+<rect x="80" y="82" width="380" height="300" rx="14" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="270" y="116" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">N 型半导体（掺磷 P）</text>
+<circle cx="180" cy="185" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+<text x="180" y="192" font-size="25" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<text x="180" y="239" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="360" cy="185" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+<text x="360" y="192" font-size="25" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<text x="360" y="239" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="180" cy="305" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+<text x="180" y="312" font-size="25" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<text x="180" y="359" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="360" cy="305" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+<text x="360" y="312" font-size="25" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<text x="360" y="359" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="270" cy="172" r="8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="292" y="177" font-size="13" font-weight="400" fill="#2563eb" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">e⁻</text>
+<circle cx="270" cy="322" r="8" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="292" y="327" font-size="13" font-weight="400" fill="#2563eb" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">e⁻</text>
+<text x="270" y="366" font-size="14" font-weight="400" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">多余电子 → 自由电子</text>
+<rect x="540" y="82" width="380" height="300" rx="14" fill="#fee2e2" stroke="#334155" stroke-width="2.2"/>
+<text x="730" y="116" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">P 型半导体（掺硼 B）</text>
+<circle cx="640" cy="185" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+<text x="640" y="192" font-size="25" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<text x="640" y="239" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="820" cy="185" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+<text x="820" y="192" font-size="25" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<text x="820" y="239" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="640" cy="305" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+<text x="640" y="312" font-size="25" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<text x="640" y="359" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="820" cy="305" r="34" fill="#ffffff" stroke="#334155" stroke-width="2.2"/>
+<text x="820" y="312" font-size="25" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<text x="820" y="359" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="730" cy="172" r="8" fill="#fff" stroke="#dc2626" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="752" y="177" font-size="13" font-weight="400" fill="#dc2626" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">h⁺</text>
+<circle cx="730" cy="322" r="8" fill="#fff" stroke="#dc2626" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="752" y="327" font-size="13" font-weight="400" fill="#dc2626" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">h⁺</text>
+<text x="730" y="366" font-size="14" font-weight="400" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">缺少电子 → 空穴</text>
+<text x="500" y="430" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">圆圈：硅原子实；蓝点：自由电子；红色虚圈：空穴</text>
+</svg>
