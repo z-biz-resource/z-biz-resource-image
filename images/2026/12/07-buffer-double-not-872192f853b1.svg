@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1000" height="410" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">缓冲器：两级反相，逻辑值不变</text>
+<rect x="190" y="140" width="140" height="110" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.4"/>
+<text x="260.0" y="201.0" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">反相器</text>
+<text x="260" y="205" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y = A&#x27;</text>
+<text x="260" y="95" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A</text>
+<rect x="420" y="140" width="140" height="110" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.4"/>
+<text x="490.0" y="201.0" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">反相器</text>
+<text x="490" y="205" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y = D&#x27;</text>
+<text x="490" y="95" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D</text>
+<polyline points="100,195 190,195" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="172" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输入 A</text>
+<line x1="330" y1="195" x2="420" y2="195" stroke="#334155" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr)"/>
+<polyline points="560,195 690,195" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="665" y1="195" x2="700" y2="195" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="710" y="201" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输出 Y</text>
+<rect x="720" y="362" width="280" height="46" rx="0" fill="#fef9c3" stroke="none" stroke-width="0"/>
+<rect x="720" y="270" width="280" height="46" rx="0" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
+<line x1="720" y1="270" x2="720" y2="408" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="790.0" y="299.0" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输入 A</text>
+<line x1="860" y1="270" x2="860" y2="408" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="930.0" y="299.0" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输出 Y</text>
+<line x1="1000" y1="270" x2="1000" y2="408" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="720" y="316" width="280" height="46" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="790.0" y="345.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="930.0" y="345.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<rect x="720" y="362" width="280" height="46" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="790.0" y="391.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="930.0" y="391.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="500" y="355" font-size="15" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">两次取反相互抵消：Y = (A&#x27;)&#x27; = A</text>
+</svg>
