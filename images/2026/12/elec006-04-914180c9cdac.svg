@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位 D 寄存器：四个触发器并联，共享时钟同时锁存</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">同一组时钟沿把 D0~D3 一起写入，Q0~Q3 一起更新</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位并行寄存器结构</text>
+<rect x="105" y="206" width="140" height="96" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="175.0" y="244.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DFF0</text>
+<text x="175.0" y="267.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">第 0 位</text>
+<line x1="147" y1="180" x2="147" y2="206" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="147.0,206.0 141.8,195.0 152.2,195.0" fill="#0f172a"/>
+<text x="147" y="164" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D0</text>
+<line x1="200" y1="302" x2="200" y2="368" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="200.0,368.0 194.8,357.0 205.2,357.0" fill="#0f172a"/>
+<text x="200" y="388" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q0</text>
+<rect x="353" y="206" width="140" height="96" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="423.0" y="244.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DFF1</text>
+<text x="423.0" y="267.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">第 1 位</text>
+<line x1="395" y1="180" x2="395" y2="206" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="395.0,206.0 389.8,195.0 400.2,195.0" fill="#0f172a"/>
+<text x="395" y="164" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D1</text>
+<line x1="448" y1="302" x2="448" y2="368" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="448.0,368.0 442.8,357.0 453.2,357.0" fill="#0f172a"/>
+<text x="448" y="388" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q1</text>
+<rect x="601" y="206" width="140" height="96" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="671.0" y="244.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DFF2</text>
+<text x="671.0" y="267.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">第 2 位</text>
+<line x1="643" y1="180" x2="643" y2="206" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="643.0,206.0 637.8,195.0 648.2,195.0" fill="#0f172a"/>
+<text x="643" y="164" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D2</text>
+<line x1="696" y1="302" x2="696" y2="368" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="696.0,368.0 690.8,357.0 701.2,357.0" fill="#0f172a"/>
+<text x="696" y="388" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q2</text>
+<rect x="849" y="206" width="140" height="96" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="919.0" y="244.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DFF3</text>
+<text x="919.0" y="267.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">第 3 位</text>
+<line x1="891" y1="180" x2="891" y2="206" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="891.0,206.0 885.8,195.0 896.2,195.0" fill="#0f172a"/>
+<text x="891" y="164" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D3</text>
+<line x1="944" y1="302" x2="944" y2="368" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="944.0,368.0 938.8,357.0 949.2,357.0" fill="#0f172a"/>
+<text x="944" y="388" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q3</text>
+<line x1="96" y1="418" x2="1070" y2="418" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+<text x="90" y="418" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#059669" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<polyline points="135.0,418.0 135.0,302.0" fill="none" stroke="#059669" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="135.0,302.0 140.2,313.0 129.8,313.0" fill="#059669"/>
+<polyline points="383.0,418.0 383.0,302.0" fill="none" stroke="#059669" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="383.0,302.0 388.2,313.0 377.8,313.0" fill="#059669"/>
+<polyline points="631.0,418.0 631.0,302.0" fill="none" stroke="#059669" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="631.0,302.0 636.2,313.0 625.8,313.0" fill="#059669"/>
+<polyline points="879.0,418.0 879.0,302.0" fill="none" stroke="#059669" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="879.0,302.0 884.2,313.0 873.8,313.0" fill="#059669"/>
+<text x="100" y="440" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.0" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">所有 DFF 共用 CLK：一个上升沿同时采样 D[3:0]，输出 Q[3:0] 同时变化</text>
+<rect x="100" y="456" width="480" height="82" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="120" y="482" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">74HC373（电平锁存）</text>
+<text x="120" y="510" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LE 高时透明跟随，LE 低时保持</text>
+<text x="120" y="530" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型用途：总线暂存</text>
+<rect x="604" y="456" width="480" height="82" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="624" y="482" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">74HC374（上升沿触发）</text>
+<text x="624" y="510" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK 上升沿采样，无透明直通</text>
+<text x="624" y="530" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型用途：同步寄存器</text>
+<text x="100" y="558" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">N 位寄存器 = N 个 DFF 并联；两者都有三态输出，OE 有效才驱动总线</text>
+<rect x="44" y="580" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="594" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：寄存器 = 一排 DFF 共用时钟；一次沿写入整组数据</text>
+</svg>
