@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB 与 LUT：用 16 位真值表实现任意 4 输入逻辑</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">查找表 LUT = 16 个 SRAM 位 + 16:1 多路选择器；输入 ABCD 就是地址，输出就是真值表中的那一位</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 输入 LUT（4-LUT）与触发器</text>
+<text x="78" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<line x1="92" y1="190" x2="150" y2="190" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<text x="78" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<line x1="92" y1="240" x2="150" y2="240" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<text x="78" y="290" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C</text>
+<line x1="92" y1="290" x2="150" y2="290" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<text x="78" y="340" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<line x1="92" y1="340" x2="150" y2="340" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="150" y1="190" x2="150" y2="340" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="150" y1="190" x2="200" y2="190" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="200.0,190.0 189.0,195.2 189.0,184.8" fill="#2563eb"/>
+<text x="180" y="174" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位地址</text>
+<text x="320" y="172" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">配置 SRAM：16 位真值表</text>
+<rect x="214" y="188" width="48" height="32" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="238" y="204" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="270" y="188" width="48" height="32" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="294" y="204" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="326" y="188" width="48" height="32" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="350" y="204" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="382" y="188" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="406" y="204" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="214" y="228" width="48" height="32" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="238" y="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="270" y="228" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="294" y="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="326" y="228" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="350" y="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="382" y="228" width="48" height="32" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="406" y="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="214" y="268" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="238" y="284" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="270" y="268" width="48" height="32" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="294" y="284" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="326" y="268" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="350" y="284" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="382" y="268" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="406" y="284" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="214" y="308" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="238" y="324" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="270" y="308" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="294" y="324" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="326" y="308" width="48" height="32" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="350" y="324" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="382" y="308" width="48" height="32" rx="5" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="406" y="324" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<line x1="330" y1="360" x2="330" y2="392" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="330.0,392.0 324.8,381.0 335.2,381.0" fill="#0f172a"/>
+<rect x="200" y="392" width="260" height="64" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="330.0" y="414.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">16:1 多路选择器 MUX</text>
+<text x="330.0" y="437.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">按输入 ABCD 选择 1 位</text>
+<line x1="460" y1="424" x2="540" y2="424" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="540.0,424.0 529.0,429.2 529.0,418.8" fill="#0f172a"/>
+<rect x="540" y="392" width="180" height="64" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="630.0" y="414.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D 触发器</text>
+<text x="630.0" y="437.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">可选：打一拍输出</text>
+<line x1="720" y1="424" x2="820" y2="424" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="820.0,424.0 809.0,429.2 809.0,418.8" fill="#059669"/>
+<text x="834" y="424" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出 Y</text>
+<line x1="630" y1="470" x2="630" y2="456" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/>
+<text x="630" y="488" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="650" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<rect x="850" y="176" width="270" height="192" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="985" y="200" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">真值表（16 行）示例</text>
+<text x="870" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A B C D   Y</text>
+<text x="870" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0000      0</text>
+<text x="870" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0001      0</text>
+<text x="870" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0010      0</text>
+<text x="870" y="304" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0011      1</text>
+<text x="870" y="322" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0100      0</text>
+<text x="870" y="340" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0101      1</text>
+<text x="1030" y="274" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">… 共 16 行</text>
+<text x="985" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">改真值表就改逻辑</text>
+<text x="88" y="466" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4-LUT 能实现任意 4 输入布尔函数；更宽函数用多个 LUT + 进位/专用链拼接</text>
+<text x="88" y="496" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一个 CLB 通常含多个 LUT、多个触发器、进位链和多路选择器；输出可选组合或寄存</text>
+<text x="88" y="526" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">相比门电路：不用改连线，只需重写 SRAM 配置 → 硬件功能“可编程”</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：LUT=16×1 SRAM 真值表 + 16:1 MUX；4 输入逻辑查表即得，后可接 FF</text>
+</svg>
