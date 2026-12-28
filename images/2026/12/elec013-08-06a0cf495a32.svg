@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两级非门缓冲器：两次反相抵消，只增强驱动不改变逻辑</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一个非门会把信号反相；两个非门串起来，输出与输入同相，同时提高带负载能力（整形/驱动）</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">双反相器缓冲器</text>
+<rect x="70" y="160" width="600" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="120" y1="300" x2="210" y2="300" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="106" y="306" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN</text>
+<polygon points="218.0,270.0 302.0,300.0 218.0,330.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="310" cy="300" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="248" y="305" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0"></text>
+<line x1="310" y1="300" x2="370" y2="300" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="378.0,270.0 462.0,300.0 378.0,330.0" fill="#ffffff" stroke="#059669" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="470" cy="300" r="6" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+<text x="408" y="305" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0"></text>
+<line x1="470" y1="300" x2="540" y2="300" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="556" y="306" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<text x="290" y="356" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第一级：IN&#x27;</text>
+<text x="420" y="356" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第二级：IN&#x27;&#x27;=IN</text>
+<text x="300" y="400" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入电容小、输出驱动强（逐级放大）</text>
+<rect x="700" y="160" width="460" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="724" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">真值表（整体）</text>
+<rect x="730" y="206" width="110" height="40" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="785.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN</text>
+<rect x="840" y="206" width="110" height="40" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="895.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<rect x="730" y="246" width="110" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="785.0" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="840" y="246" width="110" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="895.0" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="730" y="286" width="110" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="785.0" y="294" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="840" y="286" width="110" height="40" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="895.0" y="294" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<text x="724" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">逻辑：OUT = (IN&#x27;)&#x27; = IN</text>
+<text x="724" y="382" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">作用：缓冲/整形、增强扇出、隔离负载</text>
+<text x="724" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价：延迟增加 2 个门延迟；奇数级反相，偶数级同相</text>
+<text x="88" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">为什么需要缓冲：大扇出（如时钟/复位）负载电容很大，单门驱动会变慢、边沿变缓</text>
+<text x="88" y="522" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">做法：把大负载拆成几级逐渐放大的缓冲链（反相器树），总延迟最小</text>
+<text x="88" y="552" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：两个反相=同相；缓冲器不改变逻辑，只改变驱动能力与延迟</text>
+</svg>
