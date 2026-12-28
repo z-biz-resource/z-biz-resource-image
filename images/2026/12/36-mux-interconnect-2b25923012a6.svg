@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 690" width="1180" height="690">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1180" height="690" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">用 MUX 互连 4 个部件：每个目的端口前放一个多路选择器</text>
+<rect x="60" y="150" width="170" height="90" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2.4"/>
+<text x="145.0" y="201.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 1</text>
+<rect x="60" y="410" width="170" height="90" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2.4"/>
+<text x="145.0" y="461.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 2</text>
+<rect x="950" y="165" width="170" height="90" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2.4"/>
+<text x="1035.0" y="216.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 3</text>
+<rect x="950" y="425" width="170" height="90" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2.4"/>
+<text x="1035.0" y="476.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 4</text>
+<rect x="430" y="150" width="180" height="90" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2.4"/>
+<text x="520.0" y="191.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">MUX 3</text>
+<text x="520.0" y="215.0" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">选择送入部件 3</text>
+<rect x="430" y="410" width="180" height="90" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2.4"/>
+<text x="520.0" y="451.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">MUX 4</text>
+<text x="520.0" y="475.0" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">选择送入部件 4</text>
+<polyline points="230,195 310,195" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="310" cy="195" r="4.2" fill="#2563eb"/>
+<polyline points="310,195 310,175 430,175" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="310,195 310,435 430,435" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230,455 360,455" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360" cy="455" r="4.2" fill="#334155"/>
+<polyline points="360,455 360,215 430,215" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="360,455 360,475 430,475" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="610" y1="195" x2="950" y2="195" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<line x1="610" y1="455" x2="950" y2="455" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="780" y="180" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">选中部件1 或 2</text>
+<text x="780" y="440" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">选中部件1 或 2</text>
+<line x1="500" y1="345" x2="500" y2="242" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-red)"/>
+<text x="500" y="365" font-size="14" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S3</text>
+<line x1="540" y1="545" x2="540" y2="502" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-red)"/>
+<text x="540" y="565" font-size="14" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S4</text>
+<text x="590" y="640" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">MUX3：S3=0 选部件1，S3=1 选部件2；MUX4 同理 → 单向共享，半双工</text>
+</svg>
