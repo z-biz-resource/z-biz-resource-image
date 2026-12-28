@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 660" width="1160" height="660">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1160" height="660" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">全双工 Crossbar：4×4 交叉点开关，任意两部件可同时建立双向通道</text>
+<rect x="50" y="142" width="160" height="76" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="130" y="186" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 1</text>
+<line x1="210" y1="164" x2="350" y2="164" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="350" y1="198" x2="210" y2="198" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<rect x="50" y="252" width="160" height="76" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="130" y="296" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 2</text>
+<line x1="210" y1="274" x2="350" y2="274" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="350" y1="308" x2="210" y2="308" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<rect x="50" y="362" width="160" height="76" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="130" y="406" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 3</text>
+<line x1="210" y1="384" x2="350" y2="384" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="350" y1="418" x2="210" y2="418" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<rect x="50" y="472" width="160" height="76" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="130" y="516" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 4</text>
+<line x1="210" y1="494" x2="350" y2="494" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="350" y1="528" x2="210" y2="528" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<line x1="350" y1="180" x2="740" y2="180" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="350" y1="290" x2="740" y2="290" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="350" y1="400" x2="740" y2="400" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="350" y1="510" x2="740" y2="510" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="350" y1="160" x2="350" y2="532" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="350" y="128" font-size="13" font-weight="600" fill="#16a34a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">接收列</text>
+<line x1="480" y1="160" x2="480" y2="532" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="480" y="128" font-size="13" font-weight="600" fill="#16a34a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">接收列</text>
+<line x1="610" y1="160" x2="610" y2="532" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="610" y="128" font-size="13" font-weight="600" fill="#16a34a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">接收列</text>
+<line x1="740" y1="160" x2="740" y2="532" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="740" y="128" font-size="13" font-weight="600" fill="#16a34a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">接收列</text>
+<circle cx="350" cy="180" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="355" y1="175" x2="366" y2="165" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="480" cy="180" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="485" y1="175" x2="496" y2="165" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="610" cy="180" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="615" y1="175" x2="626" y2="165" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="740" cy="180" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="745" y1="175" x2="756" y2="165" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="350" cy="290" r="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="355" y1="285" x2="366" y2="275" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="480" cy="290" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="485" y1="285" x2="496" y2="275" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="610" cy="290" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="615" y1="285" x2="626" y2="275" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="740" cy="290" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="745" y1="285" x2="756" y2="275" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="350" cy="400" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="355" y1="395" x2="366" y2="385" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="480" cy="400" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="485" y1="395" x2="496" y2="385" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="610" cy="400" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="615" y1="395" x2="626" y2="385" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="740" cy="400" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="745" y1="395" x2="756" y2="385" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="350" cy="510" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="355" y1="505" x2="366" y2="495" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="480" cy="510" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="485" y1="505" x2="496" y2="495" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="610" cy="510" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="615" y1="505" x2="626" y2="495" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="740" cy="510" r="7" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<line x1="745" y1="505" x2="756" y2="495" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
+<text x="860" y="155" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">行：部件发送输出</text>
+<text x="860" y="185" font-size="13" font-weight="600" fill="#16a34a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">列：选通后送到各部件输入</text>
+<rect x="880" y="250" width="230" height="210" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="995" y="282" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">工作原理</text>
+<text x="995" y="314" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">行表示发送方，列表示接收方</text>
+<text x="995" y="340" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">交叉点闭合 = 该路导通</text>
+<text x="995" y="366" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">不同行、不同列可并行</text>
+<text x="995" y="392" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">同一时刻可多对双向通信</text>
+<text x="995" y="426" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">全双工：收发通道独立</text>
+<text x="580" y="615" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">相比共享单总线：Crossbar 用更多开关换取并行带宽；代价是开关数量随端口数平方增长</text>
+</svg>
