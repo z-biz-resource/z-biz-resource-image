@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主从 D 触发器两拍：第一拍采样锁住，第二拍搬给输出</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK=1 主级透明采 D、从级关闭保持；CLK=0 主级关闭锁值、从级透明把 M 送到 Q</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">先采样、再输出：主从两级分工</text>
+<rect x="64" y="156" width="540" height="212" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="86" y="184" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① CLK=1：主级开、从级关（采样）</text>
+<text x="86" y="232" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<line x1="104" y1="228" x2="176" y2="228" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="176" y="200" width="132" height="70" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="242" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主级</text>
+<text x="242" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">透明：M=D</text>
+<line x1="308" y1="235" x2="380" y2="235" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="344" y="223" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">M</text>
+<rect x="380" y="200" width="132" height="70" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="446" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">从级</text>
+<text x="446" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关闭：Q保持</text>
+<line x1="512" y1="235" x2="564" y2="235" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="574" y="239" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<text x="86" y="306" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D 任意变化：从级关着，Q 不受影响</text>
+<text x="86" y="330" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">M 跟着变，但被关在两级之间</text>
+<rect x="626" y="156" width="540" height="212" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="648" y="184" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② CLK=0：主级关、从级开（输出）</text>
+<text x="648" y="232" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<line x1="666" y1="228" x2="738" y2="228" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="738" y="200" width="132" height="70" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="804" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主级</text>
+<text x="804" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关闭：M保持</text>
+<line x1="870" y1="235" x2="942" y2="235" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="906" y="223" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">M</text>
+<rect x="942" y="200" width="132" height="70" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="1008" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">从级</text>
+<text x="1008" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">透明：Q=M</text>
+<line x1="1074" y1="235" x2="1126" y2="235" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1136" y="239" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<text x="648" y="306" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D 任意变化：主级关着，M 锁住</text>
+<text x="648" y="330" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q 只在 CLK↓ 后更新一次</text>
+<rect x="64" y="380" width="1092" height="178" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="86" y="404" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两拍时序：CLK↑ 把 D 锁进 M；CLK↓ 把 M 送到 Q</text>
+<text x="78" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="700" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<text x="78" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<text x="78" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="700" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">M</text>
+<text x="78" y="522" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="700" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<line x1="96" y1="418" x2="156" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="156" y1="432" x2="216" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="156" y1="418" x2="156" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="216" y1="418" x2="276" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="216" y1="432" x2="216" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="276" y1="432" x2="336" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="276" y1="418" x2="276" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="336" y1="418" x2="396" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="336" y1="432" x2="336" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="396" y1="432" x2="456" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="396" y1="418" x2="396" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="456" y1="418" x2="516" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="456" y1="432" x2="456" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="516" y1="432" x2="576" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="516" y1="418" x2="516" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="576" y1="418" x2="636" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="576" y1="432" x2="576" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="636" y1="432" x2="696" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="636" y1="418" x2="636" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="696" y1="418" x2="756" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="696" y1="432" x2="696" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="756" y1="432" x2="816" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="756" y1="418" x2="756" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="816" y1="418" x2="876" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="816" y1="432" x2="816" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="876" y1="432" x2="936" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="876" y1="418" x2="876" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="936" y1="418" x2="996" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="936" y1="432" x2="936" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="996" y1="432" x2="1056" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="996" y1="418" x2="996" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1056" y1="418" x2="1116" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1056" y1="432" x2="1056" y2="418" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1116" y1="432" x2="1120" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1116" y1="418" x2="1116" y2="432" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="96" y1="462" x2="180" y2="462" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="180" y1="448" x2="360" y2="448" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="180" y1="462" x2="180" y2="448" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="360" y1="462" x2="540" y2="462" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="360" y1="448" x2="360" y2="462" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="540" y1="448" x2="720" y2="448" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="540" y1="462" x2="540" y2="448" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="720" y1="462" x2="900" y2="462" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="720" y1="448" x2="720" y2="462" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="900" y1="448" x2="1120" y2="448" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="900" y1="462" x2="900" y2="448" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="96" y1="492" x2="216" y2="492" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="216" y1="478" x2="456" y2="478" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="216" y1="492" x2="216" y2="478" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="456" y1="492" x2="696" y2="492" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="456" y1="478" x2="456" y2="492" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="696" y1="478" x2="936" y2="478" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="696" y1="492" x2="696" y2="478" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="936" y1="492" x2="1120" y2="492" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="936" y1="478" x2="936" y2="492" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="96" y1="522" x2="276" y2="522" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="276" y1="508" x2="516" y2="508" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="276" y1="522" x2="276" y2="508" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="516" y1="522" x2="756" y2="522" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="516" y1="508" x2="516" y2="522" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="756" y1="508" x2="996" y2="508" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="756" y1="522" x2="756" y2="508" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="996" y1="522" x2="1120" y2="522" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="996" y1="508" x2="996" y2="522" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="276" y1="410" x2="276" y2="536" stroke="#2563eb" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="276" y="550" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q 在 CLK↓ 后更新（T_cq）</text>
+<text x="88" y="580" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：主从两拍隔离——主级采样时从级关门，从级输出时主级已锁住</text>
+</svg>
