@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">存储晶体管：在 MOSFET 栅极里加一块“浮栅”存电荷</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">浮栅被绝缘层包围、不与外部连线；写入电子抬高阈值电压 Vth，擦除后 Vth 降低，读电压判断通断</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">浮栅 MOSFET 截面与阈值窗口</text>
+<rect x="70" y="160" width="620" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="94" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">经典浮栅（Floating Gate）结构</text>
+<rect x="110" y="388" width="540" height="36" rx="4" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.4"/>
+<text x="380" y="411" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P 型衬底（沟道在栅下）</text>
+<rect x="150" y="366" width="110" height="22" rx="3" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="205" y="382" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">n+ 源极</text>
+<rect x="500" y="366" width="110" height="22" rx="3" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="555" y="382" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">n+ 漏极</text>
+<rect x="230" y="350" width="300" height="16" rx="0" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.0"/>
+<text x="380" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">隧穿氧化层（薄）</text>
+<rect x="250" y="300" width="260" height="50" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="380" y="322" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">浮栅（导电，被绝缘包围）</text>
+<text x="380" y="338" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">存电子 → Vth 升高</text>
+<rect x="230" y="288" width="300" height="12" rx="0" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.0"/>
+<rect x="250" y="244" width="260" height="44" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="380" y="271" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">控制栅 Control Gate</text>
+<line x1="380" y1="214" x2="380" y2="244" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="380" y="208" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">栅压 Vg</text>
+<line x1="490" y1="392" x2="490" y2="320" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="490.0,320.0 495.2,331.0 484.8,331.0" fill="#dc2626"/>
+<text x="482" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="650" fill="#dc2626" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">热电子/隧穿</text>
+<text x="110" y="442" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">源极、漏极、沟道在衬底表面；控制栅与浮栅间还有绝缘层</text>
+<rect x="730" y="160" width="440" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="754" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vth 窗口（SLC 示意）</text>
+<line x1="770" y1="350" x2="1130" y2="350" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1122" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vth</text>
+<rect x="800" y="270" width="95" height="80" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="847" y="302" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">擦除态</text>
+<text x="847" y="324" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">编码 1</text>
+<rect x="960" y="220" width="95" height="130" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="1007" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">编程态</text>
+<text x="1007" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">编码 0</text>
+<line x1="900" y1="200" x2="900" y2="362" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="900" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="650" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">读参考 ≈2.5V</text>
+<text x="780" y="442" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">低 Vth 导通 → 读 1；高 Vth 截止 → 读 0</text>
+<text x="88" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">浮栅被绝缘层包围，电子进去后断电也能留存 → 非易失；真正判决的是阈值电压分布窗口</text>
+<text x="88" y="522" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">写入抬 Vth（编程态 0），擦除降 Vth（擦除态 1）；读电压夹在两个分布之间判通断</text>
+<text x="88" y="552" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注意：许多 3D NAND 用氮化硅电荷捕获层，不做整块导电浮栅，但同样靠储荷改 Vth</text>
+</svg>
