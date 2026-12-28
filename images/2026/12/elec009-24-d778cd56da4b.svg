@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FPGA 配置方式：基于 SRAM 的 FPGA 上电要“重新加载程序”</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SRAM 掉电丢失配置，所以每次上电都要从外部存储器（QSPI Flash 等）或调试接口加载比特流</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">配置来源与上电加载流程</text>
+<rect x="74" y="170" width="330" height="56" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="239.0" y="188.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">JTAG</text>
+<text x="239.0" y="211.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">调试/开发阶段最常用，直接下载到 SRAM</text>
+<rect x="74" y="242" width="330" height="56" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="239.0" y="260.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SPI / QSPI Flash</text>
+<text x="239.0" y="283.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">板级最常用：上电自动读取配置</text>
+<rect x="74" y="314" width="330" height="56" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<text x="239.0" y="332.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">并行 NOR Flash</text>
+<text x="239.0" y="355.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">大容量快速加载（较少见）</text>
+<rect x="74" y="386" width="330" height="56" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="239.0" y="404.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CPU / CPLD / 主控</text>
+<text x="239.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">由系统主控把比特流写入 FPGA</text>
+<line x1="404" y1="198" x2="480" y2="238" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="480.0,238.0 467.8,237.5 472.7,228.3" fill="#64748b"/>
+<line x1="404" y1="270" x2="480" y2="256" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="480.0,256.0 470.1,263.1 468.2,252.9" fill="#64748b"/>
+<line x1="404" y1="342" x2="480" y2="300" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="480.0,300.0 472.9,309.9 467.9,300.8" fill="#64748b"/>
+<line x1="404" y1="414" x2="480" y2="318" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="480.0,318.0 477.2,329.9 469.1,323.4" fill="#64748b"/>
+<rect x="480" y="210" width="220" height="130" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="590.0" y="265.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FPGA 配置 SRAM</text>
+<text x="590.0" y="288.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">掉电即丢失</text>
+<line x1="700" y1="275" x2="770" y2="275" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="770.0,275.0 759.0,280.2 759.0,269.8" fill="#0f172a"/>
+<rect x="770" y="210" width="190" height="130" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="865.0" y="265.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用户逻辑</text>
+<text x="865.0" y="288.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">开始工作</text>
+<rect x="770" y="378" width="230" height="60" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="885" y="402" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DONE=1 配置完成</text>
+<text x="885" y="424" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ILA 在线抓内部波形</text>
+<rect x="74" y="474" width="196" height="46" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="172" y="497" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① 上电</text>
+<line x1="270" y1="497" x2="286" y2="497" stroke="#64748b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="286.0,497.0 275.0,502.2 275.0,491.8" fill="#64748b"/>
+<rect x="286" y="474" width="196" height="46" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="384" y="497" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② 内部初始化</text>
+<line x1="482" y1="497" x2="498" y2="497" stroke="#64748b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="498.0,497.0 487.0,502.2 487.0,491.8" fill="#64748b"/>
+<rect x="498" y="474" width="196" height="46" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="596" y="497" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">③ 读取比特流</text>
+<line x1="694" y1="497" x2="710" y2="497" stroke="#64748b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="710.0,497.0 699.0,502.2 699.0,491.8" fill="#64748b"/>
+<rect x="710" y="474" width="196" height="46" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="808" y="497" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">④ 写入配置 SRAM</text>
+<line x1="906" y1="497" x2="922" y2="497" stroke="#64748b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="922.0,497.0 911.0,502.2 911.0,491.8" fill="#64748b"/>
+<rect x="922" y="474" width="196" height="46" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="1020" y="497" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">⑤ DONE=1 → 运行</text>
+<text x="88" y="550" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关键区别：SRAM FPGA 可反复重配置；MAX 10 等片上 Flash 器件上电即用，但配置灵活性/容量有限</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：SRAM FPGA 掉电丢配置；上电从 QSPI Flash/JTAG 等加载比特流，DONE 后运行</text>
+</svg>
