@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500">
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1000" height="500" fill="#ffffff"/>
+<text x="34" y="38" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">能带结构：禁带宽度决定导电能力</text>
+<text x="34" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">导体没有禁带，半导体禁带较窄，绝缘体禁带很宽</text>
+<rect x="40" y="95" width="290" height="330" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="185" y="124" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">导体（金属）</text>
+<text x="185" y="146" font-size="13.5" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">导带与价带重叠</text>
+<line x1="68" y1="385" x2="68" y2="170" stroke="#94a3b8" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#ad)"/>
+<text x="55" y="280" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">E</text>
+<rect x="98" y="230" width="205" height="90" rx="4" fill="#f8fafc" stroke="#64748b" stroke-width="1.6"/>
+<rect x="98" y="285" width="205" height="72" rx="4" fill="#dbeafe" stroke="#64748b" stroke-width="1.6"/>
+<text x="200" y="270" font-size="14" font-weight="600" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">部分填充</text>
+<text x="200" y="310" font-size="14" font-weight="600" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">价带与导带重叠</text>
+<circle cx="88" cy="250" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="108" cy="238" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="90" cy="312" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="110" cy="326" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="252" cy="248" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<circle cx="252" cy="314" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="200" y="385" font-size="13.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">电子可自由移动</text>
+<rect x="355" y="95" width="290" height="330" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="500" y="124" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">半导体（硅）</text>
+<text x="500" y="146" font-size="13.5" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">E_g ≈ 1.12 eV</text>
+<line x1="383" y1="385" x2="383" y2="170" stroke="#94a3b8" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#ad)"/>
+<text x="370" y="280" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">E</text>
+<rect x="413" y="170" width="205" height="72" rx="4" fill="#fef3c7" stroke="#64748b" stroke-width="1.6"/>
+<rect x="413" y="300" width="205" height="78" rx="4" fill="#dbeafe" stroke="#64748b" stroke-width="1.6"/>
+<text x="515" y="211.0" font-size="14" font-weight="600" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">导带（空态）</text>
+<text x="515" y="340" font-size="14" font-weight="600" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">价带（满态）</text>
+<line x1="480" y1="246" x2="480" y2="296" stroke="#dc2626" stroke-width="2.2" fill="none" stroke-linecap="round" marker-end="url(#ar)"/>
+<line x1="480" y1="296" x2="480" y2="246" stroke="#dc2626" stroke-width="2.2" fill="none" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="500" y="276.0" font-size="13.5" font-weight="700" fill="#dc2626" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">禁带 E_g = 1.12 eV</text>
+<circle cx="570" cy="258" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="583" y="263" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">e⁻</text>
+<circle cx="570" cy="312" r="5" fill="#fff" stroke="#dc2626" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="583" y="317" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">h⁺</text>
+<text x="515" y="408" font-size="13.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">少量热激发即可导电</text>
+<rect x="670" y="95" width="290" height="330" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="815" y="124" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">绝缘体（石英）</text>
+<text x="815" y="146" font-size="13.5" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">E_g ≈ 9 eV</text>
+<line x1="698" y1="385" x2="698" y2="170" stroke="#94a3b8" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#ad)"/>
+<text x="685" y="280" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">E</text>
+<rect x="728" y="170" width="205" height="62" rx="4" fill="#fef3c7" stroke="#64748b" stroke-width="1.6"/>
+<rect x="728" y="330" width="205" height="78" rx="4" fill="#dbeafe" stroke="#64748b" stroke-width="1.6"/>
+<text x="830" y="206.0" font-size="14" font-weight="600" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">导带（空态）</text>
+<text x="830" y="370" font-size="14" font-weight="600" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">价带（满态）</text>
+<line x1="795" y1="236" x2="795" y2="326" stroke="#dc2626" stroke-width="2.2" fill="none" stroke-linecap="round" marker-end="url(#ar)"/>
+<line x1="795" y1="326" x2="795" y2="236" stroke="#dc2626" stroke-width="2.2" fill="none" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="815" y="286.0" font-size="13.5" font-weight="700" fill="#dc2626" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">禁带 E_g = 9 eV</text>
+<text x="830" y="408" font-size="13.5" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">电子难以越过禁带</text>
+</svg>
