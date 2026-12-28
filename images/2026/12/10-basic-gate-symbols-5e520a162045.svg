@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" width="1120" height="360">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1120" height="360" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">三种基本逻辑门符号</text>
+<line x1="60" y1="200" x2="128" y2="200" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="60" y="178" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A</text>
+<path d="M 128,174 L 128,226 L 192,200.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200" cy="200.0" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<line x1="207" y1="200.0" x2="260" y2="200.0" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="275" y="206" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y</text>
+<text x="170" y="285" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">非门 NOT</text>
+<text x="170" y="312" font-size="15" font-weight="400" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y = A&#x27;</text>
+<line x1="370" y1="188" x2="470" y2="188" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="370" y1="218" x2="470" y2="218" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="350" y="193" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A</text>
+<text x="350" y="223" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">B</text>
+<path d="M 470,174 L 531.0,174 A 31.0,31.0 0 0 1 531.0,236 L 470,236 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="562" y1="205.0" x2="620" y2="205.0" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="635" y="211.0" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y</text>
+<text x="530" y="285" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">与门 AND</text>
+<text x="530" y="312" font-size="15" font-weight="400" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y = A · B</text>
+<path d="M 780,174 Q 819.48,206.0 780,238 Q 838.28,238 874,206.0 Q 838.28,174 780,174 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="700" y1="190" x2="798" y2="190" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="700" y1="216" x2="798" y2="216" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="680" y="195" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A</text>
+<text x="680" y="221" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">B</text>
+<line x1="874" y1="206.0" x2="950" y2="206.0" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="965" y="212.0" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y</text>
+<text x="845" y="285" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">或门 OR</text>
+<text x="845" y="312" font-size="15" font-weight="400" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y = A + B</text>
+</svg>
