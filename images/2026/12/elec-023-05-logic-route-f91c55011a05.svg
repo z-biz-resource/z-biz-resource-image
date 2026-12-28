@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Crossbar 交叉开关矩阵：每个交叉点都是一个可控开关</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 个寄存器 × 4 条列线：闭合某个交叉点，就把那一行寄存器的字线接到那一列上</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4×4 Crossbar：寄存器 ↔ 列线</text>
+<line x1="300" y1="180" x2="300" y2="468" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round"/>
+<text x="300" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">列线 C0</text>
+<line x1="410" y1="180" x2="410" y2="468" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round"/>
+<text x="410" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">列线 C1</text>
+<line x1="520" y1="180" x2="520" y2="468" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round"/>
+<text x="520" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">列线 C2</text>
+<line x1="630" y1="180" x2="630" y2="468" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round"/>
+<text x="630" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">列线 C3</text>
+<line x1="230" y1="230" x2="690" y2="230" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<text x="186" y="230" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R0</text>
+<rect x="154" y="214" width="64" height="32" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="186" y="230" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">寄存器</text>
+<line x1="230" y1="300" x2="690" y2="300" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<text x="186" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R1</text>
+<rect x="154" y="284" width="64" height="32" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="186" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">寄存器</text>
+<line x1="230" y1="370" x2="690" y2="370" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<text x="186" y="370" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R2</text>
+<rect x="154" y="354" width="64" height="32" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="186" y="370" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">寄存器</text>
+<line x1="230" y1="440" x2="690" y2="440" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<text x="186" y="440" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R3</text>
+<rect x="154" y="424" width="64" height="32" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="186" y="440" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">寄存器</text>
+<circle cx="300" cy="230" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="410" cy="230" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="520" cy="230" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="630" cy="230" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="300" cy="300" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="410" cy="300" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="520" cy="300" r="6.0" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<line x1="516" y1="300" x2="524" y2="300" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="630" cy="300" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="300" cy="370" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="410" cy="370" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="520" cy="370" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="630" cy="370" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="300" cy="440" r="6.0" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<line x1="296" y1="440" x2="304" y2="440" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="410" cy="440" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="520" cy="440" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="630" cy="440" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<text x="440" y="164" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R1 → C2 导通</text>
+<text x="640" y="164" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R3 → C0 导通</text>
+<rect x="70" y="190" width="62" height="150" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<circle cx="92" cy="216" r="5.0" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<text x="106" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">断开</text>
+<circle cx="92" cy="250" r="6.0" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="106" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">导通</text>
+<text x="100" y="288" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4×4 = 16</text>
+<text x="100" y="308" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">个开关</text>
+<rect x="740" y="156" width="390" height="360" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="762" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">怎么控制？</text>
+<circle cx="766" cy="222" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<text x="780" y="222" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">列译码器</text>
+<text x="780" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">根据地址/控制字决定哪几个交叉点闭合</text>
+<circle cx="766" cy="290" r="3.2" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<text x="780" y="290" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">任意连接</text>
+<text x="780" y="310" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">同一时刻可闭合多个不同行、不同列的开关</text>
+<circle cx="766" cy="358" r="3.2" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="780" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">并行路由</text>
+<text x="780" y="378" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R1→C2 与 R3→C0 互不干扰，同时传</text>
+<circle cx="766" cy="426" r="3.2" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="780" y="426" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="750" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关数</text>
+<text x="780" y="446" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">N 个部件 = N² 个开关，代价随通道数平方涨</text>
+<rect x="754" y="480" width="362" height="26" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="935" y="494" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">交叉点矩阵 = 硬件版的“任意连”交换台</text>
+<text x="88" y="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一个交叉点 = 一个 MOS 开关；同一行可接多个列（广播），同一列同时只能接一行（否则冲突）</text>
+<text x="88" y="566" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：Crossbar = 行线 × 列线 + 交叉点开关；闭合哪个点，行就连到列；N 个端口需要 N² 个开关</text>
+</svg>
