@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1 路转 2 路 DEMUX：把一路数据分时送到两个出口</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与 MUX 方向相反：D 同时送到两个 AND，S 与其反相各放行一个——S=0 时 Y0=D，S=1 时 Y1=D</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1→2 DEMUX 门级电路与符号</text>
+<text x="66" y="168" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">门级实现</text>
+<text x="70" y="222" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<line x1="88" y1="222" x2="140" y2="222" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="140" y1="222" x2="140" y2="202" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="140" y1="202" x2="220" y2="202" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="140" y1="222" x2="140" y2="306" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="140" y1="306" x2="220" y2="306" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="140" cy="222" r="3.2" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<path d="M 220 172 L 254 172 A 28 28 0 0 1 254 228 L 220 228 Z" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="246" y="200" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">AND</text>
+<path d="M 220 282 L 254 282 A 28 28 0 0 1 254 338 L 220 338 Z" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="246" y="310" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">AND</text>
+<text x="70" y="430" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S</text>
+<line x1="88" y1="430" x2="120" y2="430" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="120.0,418.0 148.0,418.0 148.0,442.0 120.0,442.0" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="154" cy="430" r="5" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<text x="134" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOT</text>
+<line x1="159" y1="430" x2="186" y2="430" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="186" y1="430" x2="186" y2="184" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="186" y1="184" x2="236" y2="184" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<text x="196" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S&#x27;</text>
+<line x1="106" y1="430" x2="106" y2="460" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="106" y1="460" x2="236" y2="460" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="236" y1="460" x2="236" y2="294" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<text x="198" y="476" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S</text>
+<line x1="292" y1="200" x2="420" y2="200" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+<text x="432" y="200" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y0 = D·S&#x27;</text>
+<line x1="292" y1="310" x2="420" y2="310" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+<text x="432" y="310" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y1 = D·S</text>
+<text x="270" y="392" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S=0：S&#x27;=1 → 上 AND 放行，Y0 = D，Y1 = 0</text>
+<text x="270" y="416" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S=1：下 AND 放行，Y1 = D，Y0 = 0</text>
+<rect x="270" y="438" width="270" height="40" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="405" y="458" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y0 = D·S&#x27;    Y1 = D·S</text>
+<rect x="560" y="156" width="250" height="310" rx="12" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="685" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">符号</text>
+<polygon points="760.0,220.0 600.0,244.0 600.0,356.0 760.0,380.0" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="680" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.6" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DEMUX</text>
+<line x1="566" y1="300" x2="600" y2="300" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="600.0,300.0 589.0,305.2 589.0,294.8" fill="#0f172a"/>
+<text x="572" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<line x1="760" y1="246" x2="806" y2="246" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<text x="816" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y0</text>
+<line x1="760" y1="354" x2="806" y2="354" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<text x="816" y="354" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y1</text>
+<line x1="680" y1="420" x2="680" y2="380" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<text x="700" y="406" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S</text>
+<text x="685" y="458" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一个入口，按 S 分流到两个出口</text>
+<rect x="836" y="156" width="290" height="310" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="980" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">选择规则</text>
+<rect x="858" y="210" width="246" height="46" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="904" y="232" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S=0</text>
+<text x="1016" y="232" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y0=D，Y1=0</text>
+<rect x="858" y="276" width="246" height="46" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="904" y="298" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S=1</text>
+<text x="1016" y="298" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y0=0，Y1=D</text>
+<text x="980" y="386" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用途：</text>
+<text x="980" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1 根线分时写两个目标（写使能分流）</text>
+<text x="980" y="434" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与 MUX 互为逆操作：一个并→串，一个串→并</text>
+<text x="88" y="566" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：DEMUX 一路进、多路出，由 S 放行其中一路；MUX 多路进、一路出，由 S 选中一路，方向相反</text>
+</svg>
