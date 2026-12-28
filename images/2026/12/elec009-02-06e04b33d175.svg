@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6T SRAM 单元：两个反相器交叉耦合，靠双稳态记住 1 位</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">只要不断电，Q 与 QB 互相锁住；WL=1 时 T5/T6 导通，把存储节点接到 BL/BLB 读写</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6 晶体管 SRAM 单元（4T 锁存 + 2T 访问）</text>
+<line x1="170" y1="190" x2="170" y2="392" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="170" y="176" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">BL</text>
+<line x1="790" y1="190" x2="790" y2="392" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<text x="790" y="176" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">BLB</text>
+<line x1="210" y1="222" x2="750" y2="222" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/>
+<text x="650" y="208" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">WL（字线）</text>
+<rect x="212" y="206" width="64" height="44" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="244.0" y="228.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T5</text>
+<rect x="684" y="300" width="64" height="44" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="716.0" y="322.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T6</text>
+<line x1="170" y1="228" x2="212" y2="228" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="276" y1="228" x2="320" y2="228" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="748" y1="322" x2="790" y2="322" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="600" y1="322" x2="684" y2="322" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="330" y="194" width="240" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="450.0" y="216.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">反相器 1  →</text>
+<text x="450.0" y="239.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">Q 反相成 QB</text>
+<line x1="320" y1="228" x2="330" y2="228" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="320" cy="228" r="4" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<line x1="570" y1="226" x2="600" y2="226" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="600.0,226.0 589.0,231.2 589.0,220.8" fill="#0f172a"/>
+<line x1="600" y1="226" x2="600" y2="322" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="600" cy="322" r="4" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<rect x="330" y="300" width="240" height="64" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="450.0" y="322.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">←  反相器 2</text>
+<text x="450.0" y="345.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">把 QB 反相回 Q</text>
+<line x1="600" y1="322" x2="570" y2="322" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="330" y1="330" x2="300" y2="330" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="300.0,330.0 311.0,324.8 311.0,335.2" fill="#0f172a"/>
+<line x1="300" y1="330" x2="300" y2="228" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="300" cy="228" r="4" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<line x1="300" y1="228" x2="320" y2="228" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="300" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="800" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<text x="620" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="800" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">QB</text>
+<text x="282" y="180" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<text x="612" y="276" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<text x="252" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T5：WL=1 导通</text>
+<text x="720" y="378" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T6：WL=1 导通</text>
+<text x="88" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">交叉耦合 = 首尾相接的两个反相器：Q=1 → 反相器 1 输出 QB=0 → 反相器 2 输出 Q=1</text>
+<text x="88" y="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">状态 1：Q=1、QB=0；状态 0：Q=0、QB=1 —— 两个稳定状态互相锁定</text>
+<text x="88" y="476" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.3" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">读：WL=1，T5/T6 导通，BL/BLB 出现微小压差 → 灵敏放大器放大</text>
+<text x="88" y="508" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.3" font-weight="650" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">写：外部驱动把 BL/BLB 拉成强 1/0，强行翻转 Q/QB，WL 关断后锁存</text>
+<text x="88" y="540" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">特点：速度快、无需刷新；代价是 6 个晶体管占面积（8T/10T 用于低电压高稳定场景）</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：SRAM=4T 交叉耦合锁存 + 2T 访问；静态保持、读非破坏、写入靠外部强行驱动</text>
+</svg>
