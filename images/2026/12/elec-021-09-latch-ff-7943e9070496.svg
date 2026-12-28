@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">分频与翻转触发器：把 Q&#x27; 接回 D，每个时钟沿翻一次</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每来一个有效沿，Q 翻转一次 → 输出周期是时钟两倍，频率是一半（二分频）；这就是 T 触发器的本质</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">二分频：从波形到连接</text>
+<rect x="64" y="158" width="620" height="344" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="86" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">二分频波形：Q 在每个采样沿翻转</text>
+<line x1="110" y1="214" x2="110" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="170" y1="214" x2="170" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="230" y1="214" x2="230" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="290" y1="214" x2="290" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="350" y1="214" x2="350" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="410" y1="214" x2="410" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="470" y1="214" x2="470" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="530" y1="214" x2="530" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="590" y1="214" x2="590" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="650" y1="214" x2="650" y2="430" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="100" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<text x="100" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="750" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<line x1="110" y1="246" x2="170" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="170" y1="276" x2="230" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="170" y1="246" x2="170" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="230" y1="246" x2="290" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="230" y1="276" x2="230" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="290" y1="276" x2="350" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="290" y1="246" x2="290" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="350" y1="246" x2="410" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="350" y1="276" x2="350" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="410" y1="276" x2="470" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="410" y1="246" x2="410" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="470" y1="246" x2="530" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="470" y1="276" x2="470" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="530" y1="276" x2="590" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="530" y1="246" x2="530" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="590" y1="246" x2="650" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="590" y1="276" x2="590" y2="246" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="650" y1="276" x2="710" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="650" y1="246" x2="650" y2="276" stroke="#d97706" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="110" y1="384" x2="170" y2="384" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="170" y1="354" x2="290" y2="354" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="170" y1="384" x2="170" y2="354" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="290" y1="384" x2="410" y2="384" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="290" y1="354" x2="290" y2="384" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="410" y1="354" x2="530" y2="354" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="410" y1="384" x2="410" y2="354" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="530" y1="384" x2="650" y2="384" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="530" y1="354" x2="530" y2="384" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="110" y1="278" x2="110" y2="292" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="106.0,292.0 114.0,292.0 110.0,300.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="230" y1="278" x2="230" y2="292" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="226.0,292.0 234.0,292.0 230.0,300.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="350" y1="278" x2="350" y2="292" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="346.0,292.0 354.0,292.0 350.0,300.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="470" y1="278" x2="470" y2="292" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="466.0,292.0 474.0,292.0 470.0,300.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK 每 2 个周期，Q 完成 1 个周期 → f_Q = f_CLK / 2</text>
+<text x="380" y="426" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q 从 0 开始：第 1 个沿变 1，第 2 个沿变 0，周而复始</text>
+<rect x="700" y="158" width="456" height="344" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="722" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">连接：Q̄ 反馈到 D（T 触发器）</text>
+<rect x="820" y="256" width="140" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="890" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DFF</text>
+<text x="890" y="326" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D 触发器</text>
+<text x="812" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<polygon points="820.0,330.0 832.0,338.0 820.0,346.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="772" y1="330" x2="820" y2="330" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<text x="764" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="700" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<line x1="960" y1="282" x2="1030" y2="282" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1038" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<line x1="960" y1="344" x2="1000" y2="344" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1008" y="348" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q̄</text>
+<line x1="1000" y1="344" x2="1060" y2="344" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1060" y1="344" x2="1060" y2="282" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1060" y1="282" x2="1060" y2="230" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1060" y1="230" x2="760" y2="230" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="760" y1="230" x2="760" y2="282" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="760" y1="282" x2="812" y2="282" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<text x="910" y="218" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q̄ 接回 D：D = Q̄</text>
+<text x="722" y="436" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每个有效沿：Q_new = Q̄_old → 必然翻转</text>
+<text x="722" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">若加一个 T 使能：T=1 翻转，T=0 保持</text>
+<text x="88" y="540" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">分频器：把高频时钟逐级 ÷2；CPU 里常用来生成慢速节拍</text>
+<text x="88" y="572" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：Q̄ 接回 D = T 触发器；每个采样沿翻转一次，Q 频率 = CLK/2</text>
+</svg>
