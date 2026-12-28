@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" width="1180" height="560">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1180" height="560" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D 锁存器：把 D 分成正反两路，消除 R=S=1 的禁用状态</text>
+<line x1="70" y1="240" x2="140" y2="240" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="55" y="246" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D</text>
+<circle cx="140" cy="240" r="4.2" fill="#2563eb"/>
+<polyline points="140,240 140,150 250,150" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="140,240 140,340 430,340" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 250,125 L 250,175 L 312,150.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="320" cy="150.0" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<text x="296" y="112" font-size="14" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D&#x27;</text>
+<line x1="327" y1="150.0" x2="430" y2="150" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<text x="475" y="110" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D&#x27; 路</text>
+<path d="M 430,125 L 492.0,125 A 32.0,32.0 0 0 1 492.0,189 L 430,189 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="475" y="300" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D 路</text>
+<path d="M 430,320 L 492.0,320 A 32.0,32.0 0 0 1 492.0,384 L 430,384 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="90" y1="490" x2="360" y2="490" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="75" y="496" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">EN / L</text>
+<circle cx="360" cy="490" r="4.2" fill="#2563eb"/>
+<polyline points="360,490 360,172 430,172" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="360,490 360,360 430,360" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="610" y="140" width="250" height="230" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.4"/>
+<text x="735.0" y="251.0" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">RS 锁存器</text>
+<text x="735.0" y="275.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">交叉耦合 NOR</text>
+<line x1="524" y1="157" x2="610" y2="157" stroke="#334155" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="566" y="143" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">R&#x27;</text>
+<line x1="524" y1="352" x2="610" y2="352" stroke="#334155" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="566" y="338" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S&#x27;</text>
+<line x1="860" y1="215" x2="985" y2="215" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="1000" y="221" font-size="18" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Q</text>
+<line x1="860" y1="305" x2="985" y2="305" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="1000" y="311" font-size="18" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Q&#x27;</text>
+<text x="590" y="445" font-size="15" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">EN=1（透明）：R&#x27;=D&#x27;，S&#x27;=D → Q=D</text>
+<text x="590" y="478" font-size="15" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">EN=0（锁存）：R&#x27;=S&#x27;=0 → Q 保持原值</text>
+<text x="590" y="512" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">注：EN 线与 D 线交叉处无黑点，表示不相连</text>
+</svg>
