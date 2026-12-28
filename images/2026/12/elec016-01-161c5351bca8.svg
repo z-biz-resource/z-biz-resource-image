@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">意外的回路：两个非门首尾相接，竟然能记住 1 bit</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">把非门输出接到另一个非门输入，再绕回来：没有输入，状态自己维持；中间电压不稳定，只会被正反馈推到 0 或 1</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">双稳态环与两个“井”</text>
+<rect x="70" y="160" width="600" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="94" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">交叉耦合反相器（双稳态）</text>
+<polygon points="250.0,222.0 330.0,250.0 250.0,278.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="338" cy="250" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.0"/>
+<text x="278" y="255" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">INV1</text>
+<polygon points="370.0,342.0 290.0,370.0 370.0,398.0" fill="#ffffff" stroke="#059669" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="282" cy="370" r="6" fill="#ffffff" stroke="#059669" stroke-width="2.0"/>
+<text x="338" y="375" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">INV2</text>
+<line x1="130" y1="250" x2="250" y2="250" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="130" cy="310" r="4" fill="#2563eb" stroke="#0f172a" stroke-width="2.2"/>
+<text x="114" y="316" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<line x1="344" y1="250" x2="520" y2="250" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="520" y1="250" x2="520" y2="370" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="520" y1="370" x2="370" y2="370" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="520" cy="310" r="4" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<text x="534" y="316" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q̄</text>
+<line x1="276" y1="370" x2="130" y2="370" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="130" y1="370" x2="130" y2="250" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="420" y="232" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">正反馈：稍高 → 更高 → 顶到 VDD</text>
+<text x="370" y="450" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">没有输入，完全靠电路自己的状态</text>
+<rect x="700" y="160" width="470" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="724" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两个稳定点 + 一个不稳定中点</text>
+<rect x="740" y="220" width="180" height="60" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="830.0" y="240.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q=0 / Q̄=1</text>
+<text x="830.0" y="263.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">稳定（井 0）</text>
+<rect x="950" y="220" width="180" height="60" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="1040.0" y="240.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q=1 / Q̄=0</text>
+<text x="1040.0" y="263.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">稳定（井 1）</text>
+<rect x="845" y="312" width="180" height="52" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.6"/>
+<text x="935.0" y="328.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">V 在中间</text>
+<text x="935.0" y="351.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">不稳定，会被放大</text>
+<line x1="870" y1="292" x2="845" y2="312" stroke="#dc2626" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="845.0,312.0 850.3,301.1 856.8,309.2" fill="#dc2626"/>
+<line x1="1000" y1="292" x2="1025" y2="312" stroke="#dc2626" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="1025.0,312.0 1013.2,309.2 1019.7,301.1" fill="#dc2626"/>
+<text x="724" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">增益 &gt; 1 + 反馈 → 两个稳定点，中间点被推开</text>
+<text x="724" y="436" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">落在哪个井，就记住哪个 0/1（双稳态）</text>
+<text x="88" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">只要环路增益 &gt; 1，微小电压差就会被正反馈放大，一直顶到电源轨（VDD 或 GND）</text>
+<text x="88" y="516" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">这就是 1 bit 记忆的物理本质：不是“放东西”，而是两个稳定状态，电路赖在里面不走</text>
+<text x="88" y="546" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">问题：纯环没有输入，无法主动换井 → 下一步给环装把手（SR 锁存器）</text>
+</svg>
