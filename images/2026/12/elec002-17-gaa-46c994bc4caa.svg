@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540">
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1000" height="540" fill="#ffffff"/>
+<text x="34" y="38" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">GAA 全环绕栅：栅极四面包裹沟道</text>
+<text x="34" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">纳米片/纳米线沟道被栅介质和金属栅完全包围，栅控能力比 FinFET 更强，可继续微缩到 3nm 及以下</text>
+<rect x="40" y="95" width="580" height="420" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="330" y="125" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">GAA 截面示意（三层纳米片堆叠）</text>
+<rect x="140" y="170" width="380" height="280" rx="22" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2.2"/>
+<text x="330" y="202" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">金属栅极（完全包覆）</text>
+<rect x="175" y="231" width="310" height="48" rx="24" fill="#ccfbf1" stroke="#0d9488" stroke-width="3"/>
+<rect x="195" y="242" width="270" height="26" rx="13" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="330" y="260" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">硅沟道（纳米片）</text>
+<rect x="175" y="291" width="310" height="48" rx="24" fill="#ccfbf1" stroke="#0d9488" stroke-width="3"/>
+<rect x="195" y="302" width="270" height="26" rx="13" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="330" y="320" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">硅沟道（纳米片）</text>
+<rect x="175" y="351" width="310" height="48" rx="24" fill="#ccfbf1" stroke="#0d9488" stroke-width="3"/>
+<rect x="195" y="362" width="270" height="26" rx="13" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="330" y="380" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">硅沟道（纳米片）</text>
+<rect x="70" y="235" width="60" height="190" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="530" y="235" width="60" height="190" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="100" y="335" font-size="13.5" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">源区</text>
+<text x="560" y="335" font-size="13.5" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">漏区</text>
+<text x="330" y="485" font-size="13" font-weight="600" fill="#7c3aed" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">栅介质 + 金属栅从上下左右四面环绕每条沟道</text>
+<rect x="650" y="95" width="310" height="420" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="668" y="129" font-size="14.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">从三面到四面</text>
+<text x="668" y="159" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">GAA 的优势</text>
+<text x="668" y="185" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">四面栅控，电场覆盖最完整</text>
+<text x="668" y="211" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">更强的短沟道效应抑制能力</text>
+<text x="668" y="237" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">更低的亚阈值摆幅</text>
+<text x="668" y="263" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">沟道可做纳米片堆叠提高驱动电流</text>
+<text x="668" y="289" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif"></text>
+<text x="668" y="315" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">结构演进</text>
+<text x="668" y="341" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">平面 → FinFET（三面）</text>
+<text x="668" y="367" font-size="13.2" font-weight="700" fill="#16a34a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">→ GAA（四面全环绕）</text>
+<text x="668" y="393" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif"></text>
+<text x="668" y="419" font-size="13.2" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">典型应用：3nm / 2nm 先进逻辑工艺</text>
+</svg>
