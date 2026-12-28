@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 520" width="1060" height="520">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1060" height="520" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">与门：两管串联，仅当 A、B 同为 1 时导通</text>
+<rect x="280" y="115" width="140" height="41.4" rx="5" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="280" y="156.4" width="140" height="32.2" rx="0" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<rect x="280" y="188.60000000000002" width="140" height="41.4" rx="5" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="350.0" y="178.5" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">上管</text>
+<rect x="280" y="300" width="140" height="41.4" rx="5" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="280" y="341.4" width="140" height="32.2" rx="0" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<rect x="280" y="373.6" width="140" height="41.4" rx="5" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="350.0" y="363.5" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">下管</text>
+<line x1="120" y1="170" x2="278" y2="170" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="120" y="148" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输入 A</text>
+<line x1="120" y1="355" x2="278" y2="355" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<text x="120" y="333" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输入 B</text>
+<line x1="350" y1="230" x2="350" y2="300" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<polyline points="350,115 350,78 560,78" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="535" y1="78" x2="570" y2="78" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="585" y="84" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输出 Y</text>
+<line x1="350" y1="415" x2="350" y2="458" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="315" y1="458" x2="385" y2="458" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="330" y1="470" x2="370" y2="470" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<text x="350" y="495" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">GND</text>
+<text x="350" y="275" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">串联</text>
+<rect x="680" y="324" width="330" height="46" rx="0" fill="#fef9c3" stroke="none" stroke-width="0"/>
+<rect x="680" y="140" width="330" height="46" rx="0" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
+<line x1="680" y1="140" x2="680" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="735.0" y="169.0" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输入 A</text>
+<line x1="790" y1="140" x2="790" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="845.0" y="169.0" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输入 B</text>
+<line x1="900" y1="140" x2="900" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="955.0" y="169.0" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输出 Y</text>
+<line x1="1010" y1="140" x2="1010" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="680" y="186" width="330" height="46" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="735.0" y="215.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="845.0" y="215.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="955.0" y="215.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<rect x="680" y="232" width="330" height="46" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="735.0" y="261.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="845.0" y="261.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="955.0" y="261.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<rect x="680" y="278" width="330" height="46" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="735.0" y="307.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="845.0" y="307.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="955.0" y="307.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<rect x="680" y="324" width="330" height="46" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="735.0" y="353.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="845.0" y="353.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="955.0" y="353.0" font-size="15" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="835" y="410" font-size="19" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y = A · B</text>
+<text x="835" y="440" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">两管串联：只有 A、B 同时导通才有输出</text>
+</svg>
