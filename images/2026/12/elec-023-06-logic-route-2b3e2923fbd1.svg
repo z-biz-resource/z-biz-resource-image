@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用 MUX 搭互连（单向）：每个目的端口前放一个选择器</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 个部件：只有 1、2 作为发送源，3、4 只能接收——MUX3/MUX4 分别挑“这拍听谁说话”</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 部件单向共享互连</text>
+<rect x="84" y="196" width="150" height="54" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="159.0" y="213.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">部件 1</text>
+<text x="159.0" y="236.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">发送源</text>
+<rect x="84" y="346" width="150" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="159.0" y="363.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">部件 2</text>
+<text x="159.0" y="386.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">发送源</text>
+<line x1="234" y1="223" x2="560" y2="223" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="560" y1="223" x2="560" y2="406" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="360" y="209" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">部件1 的输出（广播到所有目的 MUX）</text>
+<line x1="234" y1="373" x2="610" y2="373" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="610" y1="300" x2="610" y2="436" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/>
+<text x="360" y="359" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="650" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">部件2 的输出（广播到所有目的 MUX）</text>
+<polygon points="670.0,266.0 740.0,275.0 740.0,315.0 670.0,324.0" fill="#ecfdf5" stroke="#059669" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="704" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MUX3</text>
+<text x="704" y="305" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S3=1</text>
+<line x1="740" y1="295" x2="780" y2="295" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="780.0,295.0 769.0,300.2 769.0,289.8" fill="#059669"/>
+<polygon points="670.0,384.0 740.0,393.0 740.0,433.0 670.0,442.0" fill="#ecfdf5" stroke="#059669" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="704" y="404" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MUX4</text>
+<text x="704" y="423" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S4=0</text>
+<line x1="740" y1="413" x2="780" y2="413" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="780.0,413.0 769.0,418.2 769.0,407.8" fill="#059669"/>
+<line x1="560" y1="282" x2="670" y2="282" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="560" cy="282" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<line x1="610" y1="300" x2="670" y2="300" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="610" cy="300" r="3.2" fill="#7c3aed" stroke="#7c3aed" stroke-width="0"/>
+<line x1="560" y1="400" x2="670" y2="400" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="560" cy="400" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<line x1="610" y1="418" x2="670" y2="418" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="610" cy="418" r="3.2" fill="#7c3aed" stroke="#7c3aed" stroke-width="0"/>
+<rect x="780" y="266" width="140" height="58" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="850.0" y="285.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">部件 3</text>
+<text x="850.0" y="308.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">接收者</text>
+<rect x="780" y="384" width="140" height="58" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="850.0" y="403.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">部件 4</text>
+<text x="850.0" y="426.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">接收者</text>
+<rect x="70" y="486" width="1050" height="70" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="90" y="506" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① 每个目的端口前放一个 2:1 MUX，选择“听谁说话”；n 个目的端口就要 n 个 MUX。</text>
+<text x="90" y="526" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② 同一发送源可被多个目的同时选中（广播）；每个目的端一拍只能收一个源；1↔2 之间没有 MUX，不能互传。</text>
+<text x="90" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">图中状态：S3=1 → MUX3 选部件2；S4=0 → MUX4 选部件1。</text>
+<text x="88" y="584" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：单向 MUX 互连 = 每个接收端一个多选一；能一对多广播，不能双向对讲</text>
+</svg>
