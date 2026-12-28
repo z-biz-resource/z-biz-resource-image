@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">半加器：1 个 XOR 算本位和，1 个 AND 算进位</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入只有 A、B，没有低位进位；S=A⊕B 负责本位，C=A·B 只在 11 时进位</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">半加器门级电路与真值表</text>
+<rect x="70" y="160" width="610" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="92" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">门级实现</text>
+<text x="88" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<line x1="104" y1="256" x2="150" y2="256" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="88" y="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<line x1="104" y1="390" x2="150" y2="390" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="330" y="232" width="130" height="48" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="395.0" y="246.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">XOR</text>
+<text x="395.0" y="269.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">S = A ⊕ B</text>
+<rect x="330" y="326" width="130" height="48" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="395.0" y="340.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">AND</text>
+<text x="395.0" y="363.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">C = A · B</text>
+<line x1="150" y1="256" x2="330" y2="256" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="140" y1="256" x2="140" y2="350" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="140" y1="350" x2="330" y2="350" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="150" y1="390" x2="150" y2="362" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="150" y1="362" x2="330" y2="362" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="160" y1="390" x2="160" y2="270" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="160" y1="270" x2="330" y2="270" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="140" cy="256" r="3.2" fill="#2563eb" stroke="#0f172a" stroke-width="2.2"/>
+<circle cx="160" cy="390" r="3.2" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="460" y1="256" x2="560" y2="256" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="560.0,256.0 549.0,261.2 549.0,250.8" fill="#2563eb"/>
+<text x="574" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S</text>
+<line x1="460" y1="350" x2="560" y2="350" stroke="#059669" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="560.0,350.0 549.0,355.2 549.0,344.8" fill="#059669"/>
+<text x="574" y="356" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C</text>
+<text x="330" y="430" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1 个 XOR + 1 个 AND = 2 个门</text>
+<rect x="720" y="160" width="440" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="744" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">真值表</text>
+<rect x="760" y="206" width="88" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="804.0" y="231.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<rect x="848" y="206" width="88" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="892.0" y="231.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<rect x="936" y="206" width="88" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="980.0" y="231.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S</text>
+<rect x="1024" y="206" width="88" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1068.0" y="231.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C</text>
+<rect x="760" y="242" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="804.0" y="266.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="848" y="242" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="892.0" y="266.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="936" y="242" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="980.0" y="266.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="1024" y="242" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1068.0" y="266.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="760" y="278" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="804.0" y="302.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="848" y="278" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="892.0" y="302.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="936" y="278" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="980.0" y="302.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="1024" y="278" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1068.0" y="302.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="760" y="314" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="804.0" y="338.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="848" y="314" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="892.0" y="338.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="936" y="314" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="980.0" y="338.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="1024" y="314" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1068.0" y="338.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="760" y="350" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="804.0" y="374.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="848" y="350" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="892.0" y="374.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="936" y="350" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="980.0" y="374.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="1024" y="350" width="88" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1068.0" y="374.48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="760" y="400" width="360" height="50" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="940.0" y="415.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S = A ⊕ B    C = A · B</text>
+<text x="940.0" y="438.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">和与进位同时产生</text>
+<text x="88" y="494" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">四个组合里，01 和 10 的和为 1 → 正好是异或；只有 11 进位为 1 → 正好是与</text>
+<text x="88" y="524" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">半加器只能算最低位（没有 Cin）；高位需要把低位进位接进来 → 全加器</text>
+<text x="88" y="552" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：半加器 = XOR 出 S + AND 出 C；2 门 / 6 个 NAND</text>
+</svg>
