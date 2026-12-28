@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540">
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1000" height="540" fill="#ffffff"/>
+<text x="34" y="38" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">FinFET：栅极三面环绕竖起的硅鳍</text>
+<text x="34" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">沟道从平面变成竖直的“鳍”，栅极从顶部和左右两侧同时控制沟道，抑制短沟道漏电</text>
+<rect x="40" y="95" width="580" height="420" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="330" y="125" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">FinFET 截面示意</text>
+<rect x="90" y="365" width="480" height="110" rx="12" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="330" y="430" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">衬底</text>
+<rect x="290" y="180" width="80" height="185" rx="10" fill="#bfdbfe" stroke="#334155" stroke-width="2.2"/>
+<text x="330" y="285" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">硅鳍</text>
+<text x="330" y="307" font-size="12" font-weight="500" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">Fin（沟道）</text>
+<rect x="125" y="300" width="125" height="70" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="187" y="340" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">源区 S</text>
+<rect x="410" y="300" width="125" height="70" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="472" y="340" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">漏区 D</text>
+<path d="M 280 325 L 280 195 Q 280 170 305 170 L 355 170 Q 380 170 380 195 L 380 325" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 250 340 L 250 190 Q 250 145 295 145 L 365 145 Q 410 145 410 190 L 410 340 L 385 340 L 385 200 Q 385 175 360 175 L 300 175 Q 275 175 275 200 L 275 340 Z" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="165" font-size="14" font-weight="700" fill="#4c1d95" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">栅极 G</text>
+<text x="330" y="502" font-size="13" font-weight="600" fill="#7c3aed" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">栅极 G 从顶部和左右两侧三面包围硅鳍</text>
+<text x="510" y="188" font-size="12.5" font-weight="700" fill="#0d9488" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">栅氧化层（薄）</text>
+<line x1="455" y1="185" x2="385" y2="185" stroke="#0d9488" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#ap)"/>
+<rect x="650" y="95" width="310" height="420" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="668" y="129" font-size="14.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">为什么立体化</text>
+<text x="668" y="158" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">平面 MOSFET</text>
+<text x="668" y="183" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">栅极只从顶部控制沟道</text>
+<text x="668" y="208" font-size="13.2" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">尺寸缩小后短沟道效应明显</text>
+<text x="668" y="233" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif"></text>
+<text x="668" y="258" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">FinFET</text>
+<text x="668" y="283" font-size="13.2" font-weight="400" fill="#7c3aed" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">栅极从顶部 + 两侧三面包围</text>
+<text x="668" y="308" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">沟道由水平面立成垂直鳍片</text>
+<text x="668" y="333" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">静电控制更强、漏电更小</text>
+<text x="668" y="358" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">适合 22nm 以下先进工艺</text>
+<text x="668" y="383" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif"></text>
+<text x="668" y="408" font-size="13.2" font-weight="700" fill="#16a34a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">GAA 进一步实现四面环绕</text>
+</svg>
