@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">存储技术发展趋势：向 3D 堆叠、新型非易失介质与内存池化演进</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">平面微缩越来越贵，行业转向“往高处堆”“换新介质”“用 CXL 把内存池化共享”，按容量-速度分层互补</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">三条主线与容量-速度版图</text>
+<rect x="68" y="166" width="340" height="206" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.7"/>
+<text x="88" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① 3D NAND：往高处堆层</text>
+<rect x="88" y="204" width="290" height="30" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="106" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">32 层</text>
+<text x="220" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2015~</text>
+<rect x="88" y="242" width="290" height="30" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="106" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">64 层</text>
+<text x="220" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2017~</text>
+<rect x="88" y="280" width="290" height="30" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="106" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">128 层</text>
+<text x="220" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2019~</text>
+<rect x="88" y="318" width="290" height="30" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="106" y="338" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">232 层+</text>
+<text x="220" y="338" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2022~</text>
+<text x="88" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">层数越高容量越大，但刻蚀/良率挑战大</text>
+<rect x="430" y="166" width="340" height="206" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.7"/>
+<text x="450" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② 新型非易失存储（NVM）</text>
+<rect x="450" y="204" width="300" height="30" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+<text x="464" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MRAM</text>
+<text x="536" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">磁阻，读写快、寿命高</text>
+<rect x="450" y="242" width="300" height="30" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+<text x="464" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ReRAM</text>
+<text x="536" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">阻变，密度高、功耗低</text>
+<rect x="450" y="280" width="300" height="30" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+<text x="464" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PCRAM</text>
+<text x="536" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">相变，耐久与速度折中</text>
+<rect x="450" y="318" width="300" height="30" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+<text x="464" y="338" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FRAM</text>
+<text x="536" y="338" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">铁电，低功耗、写入快</text>
+<rect x="792" y="166" width="340" height="206" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.7"/>
+<text x="812" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">③ CXL：内存池化与共享</text>
+<rect x="810" y="204" width="94" height="42" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="857.0" y="225.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主机 1</text>
+<line x1="857" y1="246" x2="857" y2="264" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="857.0,264.0 851.8,253.0 862.2,253.0" fill="#7c3aed"/>
+<rect x="912" y="204" width="94" height="42" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="959.0" y="225.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主机 2</text>
+<line x1="959" y1="246" x2="959" y2="264" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="959.0,264.0 953.8,253.0 964.2,253.0" fill="#7c3aed"/>
+<rect x="1014" y="204" width="94" height="42" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="1061.0" y="225.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主机 3</text>
+<line x1="1061" y1="246" x2="1061" y2="264" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="1061.0,264.0 1055.8,253.0 1066.2,253.0" fill="#7c3aed"/>
+<rect x="860" y="266" width="200" height="38" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="960.0" y="285.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CXL 交换机</text>
+<line x1="960" y1="304" x2="960" y2="320" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="960.0,320.0 954.8,309.0 965.2,309.0" fill="#7c3aed"/>
+<rect x="810" y="322" width="302" height="42" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="961.0" y="333.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">共享内存池</text>
+<text x="961.0" y="356.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">按需分配，告别“内存孤岛”</text>
+<text x="88" y="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">容量-速度版图（按访问延迟与容量定位）</text>
+<line x1="140" y1="536" x2="140" y2="412" stroke="#64748b" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="140" y1="536" x2="1120" y2="536" stroke="#64748b" stroke-width="1.3" stroke-linecap="round"/>
+<text x="148" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">延迟 ↑（越上越慢/越小）</text>
+<text x="1114" y="554" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">容量 →</text>
+<circle cx="270" cy="430" r="6.5" fill="#2563eb" stroke="#0f172a" stroke-width="2.2"/>
+<text x="270" y="449" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SRAM</text>
+<circle cx="450" cy="454" r="6.5" fill="#d97706" stroke="#0f172a" stroke-width="2.2"/>
+<text x="450" y="473" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DRAM</text>
+<circle cx="650" cy="478" r="6.5" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<text x="650" y="497" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SCM</text>
+<circle cx="880" cy="498" r="6.5" fill="#7c3aed" stroke="#0f172a" stroke-width="2.2"/>
+<text x="880" y="517" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND</text>
+<circle cx="1050" cy="512" r="6.5" fill="#64748b" stroke="#0f172a" stroke-width="2.2"/>
+<text x="1050" y="531" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">HDD</text>
+<text x="300" y="522" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">更快、更贵、容量小</text>
+<text x="1000" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">更慢、更便宜、容量大</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：3D NAND 堆层 / MRAM-ReRAM-PCRAM-FRAM / CXL 内存池化；SRAM-DRAM-SCM-NAND-HDD 按容量-延迟分层</text>
+</svg>
