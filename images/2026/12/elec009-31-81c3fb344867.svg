@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">数据中心的 SmartNIC / DPU：FPGA 卸载网络与存储处理</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">网卡里放一颗 FPGA，把包解析、流表匹配、加密、DMA 等重复劳动从主机 CPU 卸载掉，降低延迟和 CPU 占用</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SmartNIC 数据通路（示意）</text>
+<rect x="74" y="186" width="150" height="56" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="149.0" y="204.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">网络口 1</text>
+<text x="149.0" y="227.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">10/25/100G</text>
+<line x1="224" y1="214" x2="286" y2="214" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="286.0,214.0 275.0,219.2 275.0,208.8" fill="#0f172a"/>
+<rect x="74" y="260" width="150" height="56" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="149.0" y="278.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">网络口 2</text>
+<text x="149.0" y="301.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">10/25/100G</text>
+<line x1="224" y1="288" x2="286" y2="288" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="286.0,288.0 275.0,293.2 275.0,282.8" fill="#0f172a"/>
+<rect x="74" y="334" width="150" height="56" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="149.0" y="352.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">网络口 3</text>
+<text x="149.0" y="375.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">10/25/100G</text>
+<line x1="224" y1="362" x2="286" y2="362" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="286.0,362.0 275.0,367.2 275.0,356.8" fill="#0f172a"/>
+<rect x="286" y="170" width="560" height="260" rx="16" fill="#f1f5f9" stroke="#059669" stroke-width="1.9"/>
+<text x="566" y="198" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FPGA 流水线（线速处理）</text>
+<rect x="302" y="222" width="120" height="118" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="362" y="256" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">包解析</text>
+<text x="362" y="296" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">识别五元组</text>
+<text x="362" y="314" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">/隧道头</text>
+<line x1="422" y1="280" x2="434" y2="280" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="434.0,280.0 423.0,285.2 423.0,274.8" fill="#0f172a"/>
+<rect x="434" y="222" width="120" height="118" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+<text x="494" y="256" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">流表匹配</text>
+<text x="494" y="296" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ACL、路由</text>
+<text x="494" y="314" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAT</text>
+<line x1="554" y1="280" x2="566" y2="280" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="566.0,280.0 555.0,285.2 555.0,274.8" fill="#0f172a"/>
+<rect x="566" y="222" width="120" height="118" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="626" y="256" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">加密/校验</text>
+<text x="626" y="296" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IPsec/TLS</text>
+<text x="626" y="314" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CRC 卸载</text>
+<line x1="686" y1="280" x2="698" y2="280" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="698.0,280.0 687.0,285.2 687.0,274.8" fill="#0f172a"/>
+<rect x="698" y="222" width="120" height="118" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+<text x="758" y="256" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DMA 引擎</text>
+<text x="758" y="296" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">直接写</text>
+<text x="758" y="314" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主机内存</text>
+<text x="566" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可编程：协议升级/新流表规则可通过重新加载逻辑更新</text>
+<text x="566" y="400" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关键指标：线速吞吐、每包延迟、主机 CPU 占用率</text>
+<rect x="904" y="170" width="220" height="260" rx="16" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="1014" y="200" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主机 / 服务器</text>
+<rect x="926" y="224" width="176" height="66" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="1014.0" y="247.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PCIe 接口</text>
+<text x="1014.0" y="270.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">DMA 传输数据与描述符</text>
+<rect x="926" y="316" width="176" height="66" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="1014.0" y="339.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CPU / 内存</text>
+<text x="1014.0" y="362.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">只处理“剩下”的包</text>
+<line x1="846" y1="256" x2="904" y2="256" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="904.0,256.0 893.0,261.2 893.0,250.8" fill="#0f172a"/>
+<line x1="846" y1="350" x2="904" y2="350" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="904.0,350.0 893.0,355.2 893.0,344.8" fill="#0f172a"/>
+<text x="88" y="466" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">卸载收益：把“每包都要做”的解析/匹配/加密从 CPU 软件搬到 FPGA 硬件流水线，降低延迟与功耗</text>
+<text x="88" y="498" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">适用场景：云数据中心虚拟交换、存储网络（NVMe-oF）、安全网关、5G UPF 等</text>
+<text x="88" y="534" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">对比 ASIC：FPGA 性能略低但可编程、可迭代，适合协议仍在演进的场景</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：SmartNIC=网络口→FPGA（解析/匹配/加密/DMA）→PCIe→主机；把每包重复工作从 CPU 卸载</text>
+</svg>
