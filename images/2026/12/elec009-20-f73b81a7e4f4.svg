@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FPGA：海量可配置逻辑块 + 可编程互连，像“软件一样”定义硬件</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">芯片内部是规则阵列：每个 LUT+FF 可实现一小段逻辑，开关矩阵决定它们如何连接；配置比特流决定功能</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FPGA 可重构阵列（示意）</text>
+<rect x="72" y="166" width="1056" height="352" rx="16" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="110" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="110" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="210" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="210" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="310" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="310" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="410" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="410" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="510" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="510" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="610" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="610" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="710" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="710" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="810" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="810" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="910" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="910" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="1010" y="172" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="1010" y="488" width="72" height="24" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="82" y="238" width="20" height="54" rx="4" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="1098" y="238" width="20" height="54" rx="4" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="82" y="316" width="20" height="54" rx="4" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="1098" y="316" width="20" height="54" rx="4" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="82" y="394" width="20" height="54" rx="4" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<rect x="1098" y="394" width="20" height="54" rx="4" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+<text x="600" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">I/O 环：芯片与外部引脚接口</text>
+<rect x="150" y="230" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="220" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="220" y="274" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="150" cy="230" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="290" cy="230" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="150" cy="294" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="290" cy="294" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="330" y="230" width="140" height="64" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="400" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">BRAM</text>
+<text x="400" y="274" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">存储块</text>
+<circle cx="330" cy="230" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="470" cy="230" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="330" cy="294" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="470" cy="294" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<rect x="510" y="230" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="580" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="580" y="274" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="510" cy="230" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="650" cy="230" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="510" cy="294" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="650" cy="294" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="690" y="230" width="140" height="64" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="760" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DSP</text>
+<text x="760" y="274" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">乘加单元</text>
+<circle cx="690" cy="230" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="830" cy="230" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="690" cy="294" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="830" cy="294" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="870" y="230" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="940" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="940" y="274" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="870" cy="230" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="1010" cy="230" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="870" cy="294" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="1010" cy="294" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="150" y="320" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="220" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="220" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="150" cy="320" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="290" cy="320" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="150" cy="384" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="290" cy="384" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="330" y="320" width="140" height="64" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="400" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">BRAM</text>
+<text x="400" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">存储块</text>
+<circle cx="330" cy="320" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="470" cy="320" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="330" cy="384" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="470" cy="384" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<rect x="510" y="320" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="580" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="580" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="510" cy="320" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="650" cy="320" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="510" cy="384" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="650" cy="384" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="690" y="320" width="140" height="64" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="760" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DSP</text>
+<text x="760" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">乘加单元</text>
+<circle cx="690" cy="320" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="830" cy="320" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="690" cy="384" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="830" cy="384" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="870" y="320" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="940" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="940" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="870" cy="320" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="1010" cy="320" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="870" cy="384" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="1010" cy="384" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="150" y="410" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="220" y="434" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="220" y="454" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="150" cy="410" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="290" cy="410" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="150" cy="474" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="290" cy="474" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="330" y="410" width="140" height="64" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="400" y="434" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">BRAM</text>
+<text x="400" y="454" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">存储块</text>
+<circle cx="330" cy="410" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="470" cy="410" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="330" cy="474" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<circle cx="470" cy="474" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<rect x="510" y="410" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="580" y="434" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="580" y="454" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="510" cy="410" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="650" cy="410" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="510" cy="474" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="650" cy="474" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="690" y="410" width="140" height="64" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="760" y="434" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DSP</text>
+<text x="760" y="454" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">乘加单元</text>
+<circle cx="690" cy="410" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="830" cy="410" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="690" cy="474" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<circle cx="830" cy="474" r="4.5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.2"/>
+<rect x="870" y="410" width="140" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="940" y="434" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLB</text>
+<text x="940" y="454" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LUT+FF</text>
+<circle cx="870" cy="410" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="1010" cy="410" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="870" cy="474" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<circle cx="1010" cy="474" r="4.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="310" y1="224" x2="310" y2="486" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="490" y1="224" x2="490" y2="486" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="670" y1="224" x2="670" y2="486" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="850" y1="224" x2="850" y2="486" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可配置点：LUT 的 16 位真值表（逻辑功能）、FF 是否启用、开关矩阵通断（布线）、BRAM/DSP 参数、I/O 电平标准</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：FPGA=CLB(LUT+FF) + BRAM + DSP + 可编程互连 + I/O 环；配置比特流决定一切</text>
+</svg>
