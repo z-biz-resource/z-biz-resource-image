@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Intel（Altera）FPGA 产品线：从 Cyclone 到 Agilex</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">按定位分层：Cyclone 低成本、Arria 中端、Stratix 高端、Agilex 新一代、MAX 10 非易失小容量、SoC FPGA 集成 ARM</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Intel / Altera 主流产品定位</text>
+<rect x="70" y="168" width="330" height="150" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="70" y="168" width="330" height="42" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="188" width="330" height="22" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="86" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cyclone</text>
+<text x="384" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">低成本入门</text>
+<text x="86" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">容量/功耗/成本均衡</text>
+<text x="86" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：消费电子、电机控制、接口转换</text>
+<rect x="430" y="168" width="330" height="150" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<rect x="430" y="168" width="330" height="42" rx="14" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<rect x="430" y="188" width="330" height="22" rx="0" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="446" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Arria</text>
+<text x="744" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">中端主流</text>
+<text x="446" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">性能与功耗折中，高速收发器</text>
+<text x="446" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：通信基站、工业视觉、医疗成像</text>
+<rect x="790" y="168" width="330" height="150" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<rect x="790" y="168" width="330" height="42" rx="14" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<rect x="790" y="188" width="330" height="22" rx="0" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="806" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Stratix</text>
+<text x="1104" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">高端大容量</text>
+<text x="806" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">最多逻辑、DSP 与高速接口</text>
+<text x="806" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：高端网络、测试测量、数据中心</text>
+<rect x="70" y="340" width="330" height="150" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="70" y="340" width="330" height="42" rx="14" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<rect x="70" y="360" width="330" height="22" rx="0" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="86" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Agilex</text>
+<text x="384" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">新一代高端</text>
+<text x="86" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">10nm 工艺，Chiplet 与高带宽接口</text>
+<text x="86" y="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：5G/云网络、AI 加速、边缘计算</text>
+<rect x="430" y="340" width="330" height="150" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="430" y="340" width="330" height="42" rx="14" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="430" y="360" width="330" height="22" rx="0" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="446" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MAX 10</text>
+<text x="744" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">非易失小容量</text>
+<text x="446" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">片上 Flash 保存配置，上电即用</text>
+<text x="446" y="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：电源时序、板级管理、胶合逻辑</text>
+<rect x="790" y="340" width="330" height="150" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="790" y="340" width="330" height="42" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="790" y="360" width="330" height="22" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="806" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SoC FPGA</text>
+<text x="1104" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#ffffff" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ARM + FPGA</text>
+<text x="806" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">硬核处理器 + FPGA 可编程逻辑</text>
+<text x="806" y="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型应用：嵌入式控制、工业自动化、车载</text>
+<text x="88" y="530" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.7" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注意：Intel 2015 年收购 Altera；产品线命名与代际持续更新（Cyclone 10、Arria 10、Stratix 10、Agilex 7 等）</text>
+<text x="88" y="556" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与 Xilinx 对应关系：Cyclone≈Spartan/Artix，Arria≈Kintex，Stratix/Agilex≈Virtex/UltraScale+</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：Cyclone 入门 / Arria 中端 / Stratix 高端 / Agilex 新一代 / MAX 10 非易失 / SoC FPGA 集成 ARM</text>
+</svg>
