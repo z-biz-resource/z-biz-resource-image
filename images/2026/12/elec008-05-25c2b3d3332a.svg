@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电流舵 DAC：二进制加权电流源 + 差分开关，把电流导向正/负输出</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电流源一直导通，开关只改变电流去向：切换快、适合高速通信与视频 DAC</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位二进制加权电流舵结构</text>
+<circle cx="180" cy="187" r="20" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.8"/>
+<text x="180" y="187" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">I</text>
+<line x1="180" y1="207" x2="180" y2="285" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<text x="180" y="167" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD</text>
+<rect x="134" y="285" width="92" height="46" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="180.0" y="298.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关 D0</text>
+<text x="180.0" y="321.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">↗ 1 / ↘ 0</text>
+<line x1="162" y1="331" x2="128" y2="385" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="128.0,385.0 129.5,372.9 138.3,378.5" fill="#059669"/>
+<line x1="198" y1="331" x2="232" y2="385" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="232.0,385.0 221.7,378.5 230.5,372.9" fill="#dc2626"/>
+<circle cx="360" cy="187" r="20" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.8"/>
+<text x="360" y="187" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2I</text>
+<line x1="360" y1="207" x2="360" y2="285" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<text x="360" y="167" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD</text>
+<rect x="314" y="285" width="92" height="46" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="360.0" y="298.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关 D1</text>
+<text x="360.0" y="321.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">↗ 1 / ↘ 0</text>
+<line x1="342" y1="331" x2="308" y2="385" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="308.0,385.0 309.5,372.9 318.3,378.5" fill="#059669"/>
+<line x1="378" y1="331" x2="412" y2="385" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="412.0,385.0 401.7,378.5 410.5,372.9" fill="#dc2626"/>
+<circle cx="540" cy="187" r="20" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.8"/>
+<text x="540" y="187" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4I</text>
+<line x1="540" y1="207" x2="540" y2="285" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<text x="540" y="167" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD</text>
+<rect x="494" y="285" width="92" height="46" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="540.0" y="298.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关 D2</text>
+<text x="540.0" y="321.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">↗ 1 / ↘ 0</text>
+<line x1="522" y1="331" x2="488" y2="385" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="488.0,385.0 489.5,372.9 498.3,378.5" fill="#059669"/>
+<line x1="558" y1="331" x2="592" y2="385" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="592.0,385.0 581.7,378.5 590.5,372.9" fill="#dc2626"/>
+<circle cx="720" cy="187" r="20" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.8"/>
+<text x="720" y="187" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">8I</text>
+<line x1="720" y1="207" x2="720" y2="285" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<text x="720" y="167" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD</text>
+<rect x="674" y="285" width="92" height="46" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="720.0" y="298.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关 D3</text>
+<text x="720.0" y="321.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">↗ 1 / ↘ 0</text>
+<line x1="702" y1="331" x2="668" y2="385" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="668.0,385.0 669.5,372.9 678.3,378.5" fill="#059669"/>
+<line x1="738" y1="331" x2="772" y2="385" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="772.0,385.0 761.7,378.5 770.5,372.9" fill="#dc2626"/>
+<line x1="80" y1="385" x2="780" y2="385" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+<text x="74" y="385" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#059669" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Iout+</text>
+<line x1="80" y1="449" x2="780" y2="449" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<text x="74" y="449" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#dc2626" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Iout−</text>
+<line x1="760" y1="385" x2="830" y2="385" stroke="#059669" stroke-width="2" stroke-linecap="round"/>
+<rect x="830" y="375" width="28" height="20" rx="4" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<line x1="858" y1="385" x2="880" y2="385" stroke="#059669" stroke-width="2" stroke-linecap="round"/>
+<line x1="880" y1="385" x2="880" y2="411" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="866" y1="411" x2="894" y2="411" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="760" y1="449" x2="830" y2="449" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+<rect x="830" y="439" width="28" height="20" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="858" y1="449" x2="880" y2="449" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+<line x1="880" y1="449" x2="880" y2="475" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="866" y1="475" x2="894" y2="475" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<text x="792" y="361" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R_L</text>
+<text x="792" y="425" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="650" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R_L</text>
+<text x="930" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">差分转单端</text>
+<rect x="930" y="358" width="170" height="80" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="1015" y="384" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vout = (I+ − I−)·R</text>
+<text x="1015" y="408" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">= Vref · D / 2^N</text>
+<text x="88" y="468" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.7" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每个电流源按二进制加权：I、2I、4I、8I；D3 最大、D0 最小</text>
+<text x="88" y="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.6" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Di=1 → 电流进入 Iout+；Di=0 → 电流进入 Iout−（差分导向，总电流恒定）</text>
+<text x="88" y="532" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关在电流模式工作、输出节点电压摆幅小 → 可做到 &gt;10 GHz 更新率</text>
+<text x="88" y="558" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.4" font-weight="400" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主要误差源：电流源失配、时钟馈通与开关时序偏差 → 需版图匹配/校准</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：采样决定“能不能还原”，量化决定“有多精细”，架构决定“速度/精度/功耗”的平衡</text>
+</svg>
