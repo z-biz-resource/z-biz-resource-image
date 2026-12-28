@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">二阶 Sigma-Delta：两个积分器级联，噪声整形变成 (1−z⁻¹)²</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">二阶噪声在低频衰减更陡（功率 ∝ f⁴），带内更干净；代价是环路稳定性和设计难度更高</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">二阶 Σ-Δ 调制器环路</text>
+<text x="64" y="278" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">X</text>
+<line x1="92" y1="278" x2="132" y2="278" stroke="#2563eb" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="132.0,278.0 121.0,283.2 121.0,272.8" fill="#2563eb"/>
+<circle cx="150" cy="278" r="19" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.8"/>
+<text x="150" y="278" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16" font-weight="800" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Σ</text>
+<line x1="169" y1="278" x2="220" y2="278" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="220.0,278.0 209.0,283.2 209.0,272.8" fill="#0f172a"/>
+<rect x="220" y="240" width="126" height="76" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="283.0" y="268.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">积分器 1</text>
+<text x="283.0" y="291.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">1/(1−z⁻¹)</text>
+<line x1="346" y1="278" x2="404" y2="278" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="404.0,278.0 393.0,283.2 393.0,272.8" fill="#0f172a"/>
+<circle cx="424" cy="278" r="19" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.8"/>
+<text x="424" y="278" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16" font-weight="800" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Σ</text>
+<line x1="443" y1="278" x2="492" y2="278" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="492.0,278.0 481.0,283.2 481.0,272.8" fill="#0f172a"/>
+<rect x="492" y="240" width="126" height="76" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="555.0" y="268.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">积分器 2</text>
+<text x="555.0" y="291.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">1/(1−z⁻¹)</text>
+<line x1="618" y1="278" x2="678" y2="278" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="678.0,278.0 667.0,283.2 667.0,272.8" fill="#0f172a"/>
+<rect x="678" y="236" width="140" height="84" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="748.0" y="278.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1 位量化器</text>
+<line x1="818" y1="278" x2="900" y2="278" stroke="#059669" stroke-width="2.3" stroke-linecap="round"/>
+<polygon points="900.0,278.0 889.0,283.2 889.0,272.8" fill="#059669"/>
+<text x="914" y="278" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y</text>
+<text x="914" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1 位输出</text>
+<circle cx="862" cy="278" r="4.5" fill="#059669" stroke="#059669" stroke-width="0"/>
+<line x1="862" y1="278" x2="862" y2="396" stroke="#059669" stroke-width="1.9" stroke-linecap="round"/>
+<rect x="710" y="370" width="130" height="52" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="775.0" y="386.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1 位 DAC</text>
+<text x="775.0" y="409.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">反馈</text>
+<line x1="710" y1="396" x2="424" y2="396" stroke="#7c3aed" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="424" y1="396" x2="424" y2="297" stroke="#7c3aed" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="424.0,297.0 429.2,308.0 418.8,308.0" fill="#7c3aed"/>
+<line x1="424" y1="396" x2="150" y2="396" stroke="#7c3aed" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="150" y1="396" x2="150" y2="297" stroke="#7c3aed" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="150.0,297.0 155.2,308.0 144.8,308.0" fill="#7c3aed"/>
+<text x="260" y="442" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">反馈同时回到两个求和点（系数通常需缩放以保证稳定）</text>
+<rect x="900" y="180" width="250" height="150" rx="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="1025" y="208" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="650" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Z 域传递函数</text>
+<text x="1025" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15.2" font-weight="800" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y = X·z⁻² + E·(1−z⁻¹)²</text>
+<text x="1025" y="276" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">信号延迟 2 拍</text>
+<text x="1025" y="302" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">噪声被二阶高通整形</text>
+<rect x="865" y="370" width="285" height="108" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="882" y="394" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">噪声功率谱随频率上升</text>
+<line x1="882" y1="458" x2="1130" y2="458" stroke="#64748b" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="882" y1="458" x2="882" y2="408" stroke="#64748b" stroke-width="1.3" stroke-linecap="round"/>
+<polyline points="882.0,458.0 894.3,457.9 906.6,457.6 918.9,457.1 931.2,456.3 943.5,455.4 955.8,454.2 968.1,452.9 980.4,451.3 992.7,449.5 1005.0,447.5 1017.3,445.3 1029.6,442.9 1041.9,440.3 1054.2,437.4 1066.5,434.4 1078.8,431.1 1091.1,427.7 1103.4,424.0 1115.7,420.1 1128.0,416.0" fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="882.0,458.0 894.3,458.0 906.6,458.0 918.9,458.0 931.2,457.9 943.5,457.8 955.8,457.7 968.1,457.4 980.4,456.9 992.7,456.3 1005.0,455.4 1017.3,454.2 1029.6,452.6 1041.9,450.5 1054.2,447.9 1066.5,444.7 1078.8,440.8 1091.1,436.1 1103.4,430.4 1115.7,423.8 1128.0,416.0" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="888" y="416" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一阶 ~f²</text>
+<text x="888" y="440" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">二阶 ~f⁴</text>
+<text x="88" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两个积分器串联：低频环路增益更高，带内量化噪声压得更低</text>
+<text x="88" y="518" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">二阶 SNR 提升约 15 dB/倍频程（一阶约 9 dB/倍频程）；OSR 较小时更划算</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.1" font-weight="400" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价：高阶环路可能不稳定，需合理分配积分器增益/反馈系数，防过载</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：采样决定“能不能还原”，量化决定“有多精细”，架构决定“速度/精度/功耗”的平衡</text>
+</svg>
