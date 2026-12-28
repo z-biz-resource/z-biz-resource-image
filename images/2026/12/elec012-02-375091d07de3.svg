@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NMOS 电阻上拉反相器：输出低电平时一直漏电</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第一代 MOS 只有 N 管，上拉只能靠电阻；输入为 1 时 VDD→R→N 管→GND 持续导通，静态功耗大，电阻还占面积</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电阻上拉 NMOS 反相器（1970s）</text>
+<rect x="70" y="162" width="480" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="300" y1="196" x2="300" y2="232" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="300" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD</text>
+<rect x="290.0" y="254.88" width="20" height="42.239999999999995" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+<line x1="300" y1="232" x2="300" y2="254.88" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="297.12" x2="300" y2="320" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="318" y="276.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R 上拉</text>
+<line x1="300" y1="320" x2="300" y2="352" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="246" y="352" width="108" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="300" y="380" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">N 管</text>
+<line x1="300" y1="400" x2="300" y2="434" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300" y1="434" x2="300" y2="444" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="286" y1="444" x2="314" y2="444" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="291" y1="451" x2="309" y2="451" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="296" y1="458" x2="304" y2="458" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="300" y1="352" x2="430" y2="352" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="430" cy="352" r="4" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<text x="446" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<line x1="214" y1="376" x2="180" y2="376" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="166" y="382" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN</text>
+<line x1="214" y1="376" x2="246" y2="376" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="272" y1="254" x2="272" y2="300" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="272.0,300.0 266.8,289.0 277.2,289.0" fill="#dc2626"/>
+<text x="254" y="278" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">I</text>
+<text x="356" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN=1 时导通</text>
+<rect x="580" y="162" width="580" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="604" y="184" width="532" height="126" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+<text x="624" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN = 0</text>
+<text x="624" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">N 管断开</text>
+<text x="760" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT = VDD（1）</text>
+<text x="624" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">没有直通路径，静态不耗电</text>
+<rect x="604" y="332" width="532" height="126" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<text x="624" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN = 1</text>
+<text x="624" y="390" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">N 管导通</text>
+<text x="760" y="390" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT = 0（低）</text>
+<text x="624" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD→R→N→GND 持续电流，静态耗电</text>
+<text x="88" y="490" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价 1（功耗）：输出为低时持续电流 ≈ VDD²/(R+Ron)；100 万门 × 1mW = 1kW —— 热流密度不可接受</text>
+<text x="88" y="520" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价 2（面积）：集成电路里的电阻要用多晶硅/扩散区，1kΩ 占几百 µm²，比晶体管大几十倍</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">结论：电阻上拉是“结构性浪费 × 面积浪费”，注定被 CMOS 取代</text>
+</svg>
