@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 610" width="1140" height="610">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1140" height="610" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">指令格式：操作码 + 地址 / 寄存器 / 立即数字段</text>
+<rect x="230" y="78" width="20" height="20" rx="4" fill="#dbeafe" stroke="#334155" stroke-width="1.8"/>
+<text x="260" y="94" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">操作码 OP（决定做什么）</text>
+<rect x="520" y="78" width="20" height="20" rx="4" fill="#fef9c3" stroke="#334155" stroke-width="1.8"/>
+<text x="550" y="94" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">寄存器号</text>
+<rect x="650" y="78" width="20" height="20" rx="4" fill="#dcfce7" stroke="#334155" stroke-width="1.8"/>
+<text x="680" y="94" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">地址 / 立即数</text>
+<text x="28" y="186" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">R 型（寄存器运算）</text>
+<line x1="210" y1="135" x2="210" y2="210" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<rect x="230" y="150" width="240" height="56" rx="6" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="350.0" y="184" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">操作码 OP</text>
+<rect x="470" y="150" width="170" height="56" rx="6" fill="#fef9c3" stroke="#334155" stroke-width="2.2"/>
+<text x="555.0" y="184" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">寄存器 Rd</text>
+<rect x="640" y="150" width="170" height="56" rx="6" fill="#fef9c3" stroke="#334155" stroke-width="2.2"/>
+<text x="725.0" y="184" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">寄存器 Rs1</text>
+<rect x="810" y="150" width="180" height="56" rx="6" fill="#fef9c3" stroke="#334155" stroke-width="2.2"/>
+<text x="900.0" y="184" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">寄存器 Rs2</text>
+<text x="28" y="286" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">I 型（立即数运算）</text>
+<line x1="210" y1="235" x2="210" y2="310" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<rect x="230" y="250" width="240" height="56" rx="6" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="350.0" y="284" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">操作码 OP</text>
+<rect x="470" y="250" width="170" height="56" rx="6" fill="#fef9c3" stroke="#334155" stroke-width="2.2"/>
+<text x="555.0" y="284" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">寄存器 Rd</text>
+<rect x="640" y="250" width="350" height="56" rx="6" fill="#dcfce7" stroke="#334155" stroke-width="2.2"/>
+<text x="815.0" y="284" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">立即数 imm</text>
+<text x="28" y="386" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">访存 / 分支型</text>
+<line x1="210" y1="335" x2="210" y2="410" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<rect x="230" y="350" width="240" height="56" rx="6" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="350.0" y="384" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">操作码 OP</text>
+<rect x="470" y="350" width="350" height="56" rx="6" fill="#dcfce7" stroke="#334155" stroke-width="2.2"/>
+<text x="645.0" y="384" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">地址 addr / 偏移</text>
+<rect x="820" y="350" width="170" height="56" rx="6" fill="#fef9c3" stroke="#334155" stroke-width="2.2"/>
+<text x="905.0" y="384" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">寄存器 Rs</text>
+<text x="28" y="486" font-size="15" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">J 型（长跳转 / 直接地址）</text>
+<line x1="210" y1="435" x2="210" y2="510" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<rect x="230" y="450" width="240" height="56" rx="6" fill="#dbeafe" stroke="#334155" stroke-width="2.2"/>
+<text x="350.0" y="484" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">操作码 OP</text>
+<rect x="470" y="450" width="520" height="56" rx="6" fill="#dcfce7" stroke="#334155" stroke-width="2.2"/>
+<text x="730.0" y="484" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">立即数 / 目标地址</text>
+<text x="610" y="565" font-size="15" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">定长指令字 + 固定字段位置：译码器只需按位切分，硬件更简单</text>
+</svg>
