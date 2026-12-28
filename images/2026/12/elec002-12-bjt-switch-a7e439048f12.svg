@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540">
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1000" height="540" fill="#ffffff"/>
+<text x="34" y="38" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">BJT 开关电路：截止对应高电平，饱和对应低电平</text>
+<text x="34" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">数字应用中三极管工作在截止区与饱和区，只在切换瞬间经过放大区</text>
+<rect x="40" y="95" width="540" height="415" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="310" y="125" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">电路图</text>
+<line x1="450" y1="175" x2="540" y2="175" stroke="#dc2626" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<text x="540" y="162" font-size="14" font-weight="700" fill="#dc2626" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">+VCC</text>
+<polygon points="450,175 460,186.42857142857142 440,197.85714285714286 460,209.28571428571428 440,220.71428571428572 460,232.14285714285714 440,243.57142857142856 450,255" fill="#fff" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="478" y="220.0" font-size="14" font-weight="600" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_C</text>
+<line x1="450" y1="255" x2="450" y2="293" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="450" cy="280" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<line x1="450" y1="280" x2="520" y2="280" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="520" cy="280" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="520" y="262" font-size="12.5" font-weight="700" fill="#16a34a" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">v_out</text>
+<circle cx="430" cy="340" r="34.0" fill="#fff" stroke="#334155" stroke-width="2.2"/>
+<line x1="416.0" y1="320.0" x2="416.0" y2="360.0" stroke="#334155" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<line x1="394.0" y1="340" x2="416.0" y2="340" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="416.0" y1="330.0" x2="450.0" y2="312.0" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="450.0" y1="312.0" x2="450.0" y2="296.0" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="416.0" y1="350.0" x2="450.0" y2="368.0" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="450.0" y1="368.0" x2="450.0" y2="384.0" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<polygon points="449.0,358.0 455.0,370.0 442.0,369.0" fill="#334155" stroke="#334155" stroke-width="1" stroke-linejoin="round"/>
+<line x1="450" y1="384" x2="450" y2="420" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="450" y1="420" x2="450" y2="432" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="436" y1="432" x2="464" y2="432" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="441" y1="439" x2="459" y2="439" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="446" y1="446" x2="454" y2="446" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="95" cy="340" r="26" fill="#fff" stroke="#334155" stroke-width="2.2"/>
+<text x="95" y="345" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">v_in</text>
+<line x1="95" y1="366" x2="95" y2="395" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="95" y1="395" x2="95" y2="407" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="81" y1="407" x2="109" y2="407" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="86" y1="414" x2="104" y2="414" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="91" y1="421" x2="99" y2="421" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="121" y1="340" x2="165" y2="340" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<polygon points="165,340 182.14285714285714,331 199.28571428571428,349 216.42857142857144,331 233.57142857142856,349 250.71428571428572,331 267.8571428571429,349 285,340" fill="#fff" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="225.0" y="322" font-size="14" font-weight="600" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_B</text>
+<line x1="285" y1="340" x2="394" y2="340" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="305" cy="340" r="4" fill="#334155" stroke="#334155" stroke-width="1"/>
+<polygon points="305,350 315,357.85714285714283 295,365.7142857142857 315,373.57142857142856 295,381.42857142857144 315,389.2857142857143 295,397.1428571428571 305,405" fill="#fff" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="277" y="382.5" font-size="14" font-weight="600" fill="#334155" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_BE</text>
+<line x1="305" y1="405" x2="305" y2="425" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="305" y1="425" x2="305" y2="437" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="291" y1="437" x2="319" y2="437" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="296" y1="444" x2="314" y2="444" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="301" y1="451" x2="309" y2="451" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<text x="305" y="468" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">下拉电阻防止悬空误导通</text>
+<rect x="610" y="95" width="350" height="415" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="628" y="129" font-size="14.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">开关状态</text>
+<text x="628" y="158" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">输入低电平：V_in ≈ 0V</text>
+<text x="628" y="183" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">基极无电流 → Q 截止</text>
+<text x="628" y="208" font-size="13.2" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">相当于开关断开</text>
+<text x="628" y="233" font-size="13.2" font-weight="700" fill="#16a34a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">V_out ≈ V_CC（高电平）</text>
+<text x="628" y="258" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif"></text>
+<text x="628" y="283" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">输入高电平：V_in = V_CC</text>
+<text x="628" y="308" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">基极电流足够大 → Q 饱和</text>
+<text x="628" y="333" font-size="13.2" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">相当于开关闭合</text>
+<text x="628" y="358" font-size="13.2" font-weight="700" fill="#dc2626" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">V_out ≈ V_CE(sat) ≈ 0.2V（低）</text>
+<text x="628" y="383" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif"></text>
+<text x="628" y="408" font-size="13.2" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">设计要点</text>
+<text x="628" y="433" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_B 限制基极电流</text>
+<text x="628" y="458" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">R_C 限制集电极电流</text>
+<text x="628" y="483" font-size="13.2" font-weight="400" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">确保 β·I_B &gt; I_C(sat)</text>
+</svg>
