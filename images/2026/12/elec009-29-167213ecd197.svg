@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">比特流生成与下载调试：把实现结果变成芯片里的配置</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">布局布线完成后生成 .bit/.bin 比特流，经 JTAG 或 Flash 加载到 FPGA；板级有问题时用 ILA 在内部抓波形</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">从实现结果到板级验证</text>
+<rect x="70" y="180" width="330" height="92" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<text x="235" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">实现完成</text>
+<text x="235" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">布局布线 + STA 通过</text>
+<line x1="400" y1="226" x2="430" y2="226" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="430.0,226.0 419.0,231.2 419.0,220.8" fill="#64748b"/>
+<rect x="430" y="180" width="330" height="92" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="595" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">生成比特流</text>
+<text x="595" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">.bit（JTAG）/ .bin（Flash）</text>
+<line x1="760" y1="226" x2="790" y2="226" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="790.0,226.0 779.0,231.2 779.0,220.8" fill="#64748b"/>
+<rect x="790" y="180" width="330" height="92" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<text x="955" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">下载 / 固化</text>
+<text x="955" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">JTAG 直下 SRAM 或烧写 QSPI Flash</text>
+<rect x="70" y="310" width="330" height="92" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="235" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">上板运行</text>
+<text x="235" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时钟、复位、外设开始工作</text>
+<line x1="400" y1="356" x2="430" y2="356" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="430.0,356.0 419.0,361.2 419.0,350.8" fill="#64748b"/>
+<rect x="430" y="310" width="330" height="92" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<text x="595" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ILA / SignalTap</text>
+<text x="595" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">在线抓内部信号波形</text>
+<line x1="760" y1="356" x2="790" y2="356" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="790.0,356.0 779.0,361.2 779.0,350.8" fill="#64748b"/>
+<rect x="790" y="310" width="330" height="92" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="955" y="344" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">定位与迭代</text>
+<text x="955" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">改 RTL/约束重新走流程</text>
+<text x="88" y="458" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">比特流本质：每个 LUT 的 16 位 SRAM、每个 FF 的配置、每个开关矩阵的通断，全部编码成二进制位</text>
+<text x="88" y="490" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">调试手段：ILA（Integrated Logic Analyzer）在 FPGA 内部放采样核，按触发条件抓波形，类似“硬件示波器”</text>
+<text x="88" y="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注意：Flash 固化用 .bin/.mcs；JTAG 调试常直接用 .bit；改了部分逻辑也要重新生成完整比特流</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：实现 → 比特流 .bit/.bin → JTAG/Flash 下载 → 上板 → ILA 抓波形 → 回改迭代</text>
+</svg>
