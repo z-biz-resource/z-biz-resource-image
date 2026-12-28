@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">同步二进制计数器：所有 TFF 共用同一个 CLK，同时翻转</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第 i 位只有在它前面所有位都为 1 时才在下一个时钟沿翻转</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位同步计数器与翻转条件</text>
+<rect x="120" y="248" width="130" height="104" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="185.0" y="290.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">TFF0</text>
+<text x="185.0" y="313.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">T 输入</text>
+<polyline points="130.0,324.0 142.0,331.0 130.0,338.0" fill="none" stroke="#93c5fd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="146" cy="331" r="4.2" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+<line x1="205" y1="352" x2="205" y2="400" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="205.0,400.0 199.8,389.0 210.2,389.0" fill="#0f172a"/>
+<text x="205" y="418" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q0</text>
+<line x1="160" y1="210" x2="160" y2="248" stroke="#059669" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="160.0,248.0 154.8,237.0 165.2,237.0" fill="#059669"/>
+<rect x="370" y="248" width="130" height="104" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="435.0" y="290.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">TFF1</text>
+<text x="435.0" y="313.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">T 输入</text>
+<polyline points="380.0,324.0 392.0,331.0 380.0,338.0" fill="none" stroke="#93c5fd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="396" cy="331" r="4.2" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+<line x1="455" y1="352" x2="455" y2="400" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="455.0,400.0 449.8,389.0 460.2,389.0" fill="#0f172a"/>
+<text x="455" y="418" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q1</text>
+<line x1="410" y1="210" x2="410" y2="248" stroke="#059669" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="410.0,248.0 404.8,237.0 415.2,237.0" fill="#059669"/>
+<rect x="620" y="248" width="130" height="104" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="685.0" y="290.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">TFF2</text>
+<text x="685.0" y="313.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">T 输入</text>
+<polyline points="630.0,324.0 642.0,331.0 630.0,338.0" fill="none" stroke="#93c5fd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="646" cy="331" r="4.2" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+<line x1="705" y1="352" x2="705" y2="400" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="705.0,400.0 699.8,389.0 710.2,389.0" fill="#0f172a"/>
+<text x="705" y="418" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q2</text>
+<line x1="660" y1="210" x2="660" y2="248" stroke="#059669" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="660.0,248.0 654.8,237.0 665.2,237.0" fill="#059669"/>
+<rect x="870" y="248" width="130" height="104" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="935.0" y="290.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">TFF3</text>
+<text x="935.0" y="313.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">T 输入</text>
+<polyline points="880.0,324.0 892.0,331.0 880.0,338.0" fill="none" stroke="#93c5fd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="896" cy="331" r="4.2" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+<line x1="955" y1="352" x2="955" y2="400" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="955.0,400.0 949.8,389.0 960.2,389.0" fill="#0f172a"/>
+<text x="955" y="418" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q3</text>
+<line x1="910" y1="210" x2="910" y2="248" stroke="#059669" stroke-width="1.9" stroke-linecap="round"/>
+<polygon points="910.0,248.0 904.8,237.0 915.2,237.0" fill="#059669"/>
+<text x="160" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T0 = 1</text>
+<text x="410" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T1 = Q0</text>
+<text x="660" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T2 = Q0·Q1</text>
+<text x="910" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T3 = Q0·Q1·Q2</text>
+<line x1="96" y1="468" x2="1080" y2="468" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="90" y="468" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<polyline points="160.0,468.0 160.0,352.0" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="160.0,352.0 165.2,363.0 154.8,363.0" fill="#2563eb"/>
+<polyline points="410.0,468.0 410.0,352.0" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="410.0,352.0 415.2,363.0 404.8,363.0" fill="#2563eb"/>
+<polyline points="660.0,468.0 660.0,352.0" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="660.0,352.0 665.2,363.0 654.8,363.0" fill="#2563eb"/>
+<polyline points="910.0,468.0 910.0,352.0" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="910.0,352.0 915.2,363.0 904.8,363.0" fill="#2563eb"/>
+<text x="100" y="504" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">所有触发器同一时钟沿动作：总延迟 ≈ 1 个触发器延迟 + 与门链延迟（不随位数线性增长）</text>
+<text x="100" y="532" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价：多了一排与门产生 T 条件；换来的是所有位在同一瞬间更新，无纹波毛刺</text>
+<rect x="44" y="580" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="594" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：同步计数器 = 同一个时钟 + 每级的翻转使能提前算好</text>
+</svg>
