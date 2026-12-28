@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主从 D 触发器：两个锁存器接力，只在时钟沿更新</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主锁存器在 CLK=1 时透明，从锁存器在 CLK=0 时透明；两者反相看门，输出只在下降沿采到的数据上更新</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主从结构（Master-Slave D Flip-Flop）</text>
+<rect x="70" y="160" width="1060" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="94" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两个电平锁存器 + 反相时钟</text>
+<text x="92" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<line x1="108" y1="294" x2="180" y2="294" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="180" y="250" width="220" height="90" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="290.0" y="285.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Master 主锁存</text>
+<text x="290.0" y="308.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">EN = CLK</text>
+<rect x="530" y="250" width="220" height="90" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="640.0" y="285.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Slave 从锁存</text>
+<text x="640.0" y="308.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">EN = CLK&#x27;</text>
+<line x1="400" y1="294" x2="530" y2="294" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="466" y="282" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">M</text>
+<line x1="750" y1="294" x2="840" y2="294" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="854" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<text x="92" y="390" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<line x1="130" y1="384" x2="200" y2="384" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="200" y1="384" x2="200" y2="330" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="200" y1="330" x2="180" y2="330" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<text x="241" y="380" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="400" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">→ 主锁存 EN</text>
+<polygon points="300.0,392.0 380.0,420.0 300.0,448.0" fill="#ffffff" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="388" cy="420" r="6" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+<line x1="200" y1="384" x2="200" y2="420" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="200" y1="420" x2="292" y2="420" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="348" y1="420" x2="460" y2="420" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="460" y1="420" x2="460" y2="346" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="460" y1="346" x2="530" y2="346" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<text x="486" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="400" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK&#x27; → 从锁存 EN</text>
+<text x="88" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主从反相：同一时刻只有一个锁存器透明 → 输入输出不直通，阻断“边沿期间数据溜过去”</text>
+<text x="88" y="514" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">新数据在 CLK=1 期间进入主锁存；CLK 下降沿时从锁存打开，把主锁存值送到 Q</text>
+<text x="88" y="540" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.1" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">现代芯片多用传输门做正沿 DFF；对外契约相同：输出只在有效沿更新（有 setup/hold 窗口）</text>
+<text x="88" y="558" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：主从 = 两个电平锁存器 + 反相时钟；锁存器电平透明，触发器沿采样</text>
+</svg>
