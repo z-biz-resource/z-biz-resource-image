@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FPGA 设计流程：从 HDL 代码到芯片上跑起来</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">仿真验证功能 → 综合出门级网表 → 约束 + 布局布线 → 时序收敛 → 生成比特流 → 下载调试</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">设计流程总览（含反馈回路）</text>
+<rect x="70" y="180" width="240" height="96" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="70" y="180" width="240" height="8" rx="2" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="190" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1 需求与架构</text>
+<text x="190" y="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">接口/时序/资源估算</text>
+<line x1="310" y1="228" x2="342" y2="228" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="342.0,228.0 331.0,233.2 331.0,222.8" fill="#64748b"/>
+<rect x="342" y="180" width="240" height="96" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="342" y="180" width="240" height="8" rx="2" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="462" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2 编写 HDL</text>
+<text x="462" y="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Verilog / SystemVerilog / VHDL</text>
+<line x1="582" y1="228" x2="614" y2="228" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="614.0,228.0 603.0,233.2 603.0,222.8" fill="#64748b"/>
+<rect x="614" y="180" width="240" height="96" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<rect x="614" y="180" width="240" height="8" rx="2" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="734" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3 功能仿真</text>
+<text x="734" y="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Testbench 验证行为</text>
+<line x1="854" y1="228" x2="886" y2="228" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="886.0,228.0 875.0,233.2 875.0,222.8" fill="#64748b"/>
+<rect x="886" y="180" width="240" height="96" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<rect x="886" y="180" width="240" height="8" rx="2" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="1006" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 逻辑综合</text>
+<text x="1006" y="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">RTL → 门级网表</text>
+<rect x="70" y="310" width="240" height="96" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="70" y="310" width="240" height="8" rx="2" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="190" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">5 约束与实现</text>
+<text x="190" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">布局布线、时钟约束</text>
+<line x1="310" y1="358" x2="342" y2="358" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="342.0,358.0 331.0,363.2 331.0,352.8" fill="#64748b"/>
+<rect x="342" y="310" width="240" height="96" rx="14" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="342" y="310" width="240" height="8" rx="2" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="462" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">6 时序分析</text>
+<text x="462" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Setup/Hold 是否收敛</text>
+<line x1="582" y1="358" x2="614" y2="358" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="614.0,358.0 603.0,363.2 603.0,352.8" fill="#64748b"/>
+<rect x="614" y="310" width="240" height="96" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="614" y="310" width="240" height="8" rx="2" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="734" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">7 生成比特流</text>
+<text x="734" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">.bit / .bin</text>
+<line x1="854" y1="358" x2="886" y2="358" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="886.0,358.0 875.0,363.2 875.0,352.8" fill="#64748b"/>
+<rect x="886" y="310" width="240" height="96" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<rect x="886" y="310" width="240" height="8" rx="2" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="1006" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">8 下载与调试</text>
+<text x="1006" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">JTAG、ILA 在线抓波形</text>
+<polyline points="1006.0,276.0 1006.0,330.0 190.0,330.0 190.0,310.0" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="190.0,310.0 195.2,321.0 184.8,321.0" fill="#64748b"/>
+<rect x="74" y="454" width="1050" height="72" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="96" y="480" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">反馈 ①：仿真不通过 → 改 HDL；② 时序不收敛 → 改约束 / 流水线 / 架构；③ 板级不对 → 用 ILA 抓内部波形定位</text>
+<text x="96" y="508" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">工程经验：仿真越早越多，后面越省时间；综合/实现的迭代可能反复多次，所以约束和架构要提前设计</text>
+<text x="88" y="554" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注意：综合只看“逻辑是否等价”；实现才算“能否在真实布线资源和时序下跑通”</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：HDL → 仿真 → 综合 → 布局布线 → 时序收敛 → 比特流 → 下载调试；不收敛要回改</text>
+</svg>
