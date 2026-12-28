@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NPN 三极管非门：输入低时截止输出高，输入高时导通输出低</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">最简单的反相开关：VCC 经上拉电阻 R 接到集电极，输出从集电极取出；输入经基极电阻控制三极管通断</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">非门电路与真值表（NPN 共射极）</text>
+<rect x="70" y="160" width="560" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="300" y1="190" x2="300" y2="226" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="300" y="184" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VCC</text>
+<rect x="290.0" y="246.28" width="20" height="37.44" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+<line x1="300" y1="226" x2="300" y2="246.28" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="283.72" x2="300" y2="304" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="318" y="265.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R 上拉</text>
+<line x1="300" y1="304" x2="300" y2="334" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="300" cy="368" r="40" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<line x1="300" y1="334" x2="300" y2="350" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="285" y1="360" x2="300" y2="370" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="300" y1="370" x2="300" y2="400" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="300" y1="344" x2="300" y2="396" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="285" y1="386" x2="300" y2="396" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300" y1="400" x2="300" y2="436" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="300" y1="436" x2="300" y2="446" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="286" y1="446" x2="314" y2="446" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="291" y1="453" x2="309" y2="453" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="296" y1="460" x2="304" y2="460" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="238" y1="368" x2="260" y2="368" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="260" y1="368" x2="260" y2="354" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="196" y="354" width="34" height="26" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+<text x="213" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Rb</text>
+<line x1="160" y1="368" x2="196" y2="368" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="148" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN</text>
+<line x1="300" y1="320" x2="470" y2="320" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="470" cy="320" r="4" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<text x="486" y="326" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<text x="360" y="312" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">集电极输出</text>
+<rect x="660" y="160" width="500" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="684" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">非门逻辑</text>
+<rect x="690" y="206" width="90" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="735.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN</text>
+<rect x="780" y="206" width="90" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="825.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">三极管</text>
+<rect x="870" y="206" width="90" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="915.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<rect x="690" y="242" width="90" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="735.0" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="780" y="242" width="90" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="825.0" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">截止</text>
+<rect x="870" y="242" width="90" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="915.0" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="690" y="278" width="90" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="735.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="780" y="278" width="90" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="825.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">饱和导通</text>
+<rect x="870" y="278" width="90" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="915.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="930" y="368" width="204" height="72" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="1032.0" y="394.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT = IN&#x27;</text>
+<text x="1032.0" y="417.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">F = NOT A</text>
+<text x="690" y="456" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注意：这是分立/教学示意；CMOS 反相器用 P 管上拉、N 管下拉</text>
+<text x="88" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入低：基极无电流，三极管截止，输出经 R 拉到 VCC = 高电平</text>
+<text x="88" y="520" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入高：基极电流使三极管饱和，集电极被拉到饱和压降 ≈0.2V = 低电平</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">缺点：输入高时 VCC→R→三极管→GND 有持续电流；电阻占面积——这就是 CMOS 要解决的</text>
+</svg>
