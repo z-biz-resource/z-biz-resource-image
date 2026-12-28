@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 530" width="1000" height="530">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1000" height="530" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">PN 结零偏：耗尽区与内建电场</text>
+<rect x="100" y="95" width="800" height="260" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<rect x="100" y="95" width="400" height="260" rx="10" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<rect x="500" y="95" width="400" height="260" rx="10" fill="#fee2e2" stroke="none" stroke-width="0"/>
+<rect x="100" y="95" width="800" height="260" rx="10" fill="none" stroke="#334155" stroke-width="2.4"/>
+<line x1="500" y1="95" x2="500" y2="355" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="420" y="95" width="160" height="260" rx="0" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+<text x="260" y="128" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">N 区</text>
+<text x="740" y="128" font-size="20" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">P 区</text>
+<text x="170" y="230" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<text x="300" y="230" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<text x="370" y="230" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Si</text>
+<circle cx="150" cy="200" r="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="150" y="207" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<circle cx="260" cy="300" r="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="307" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<circle cx="390" cy="190" r="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="390" y="197" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<circle cx="850" cy="200" r="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="850" y="207" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<circle cx="740" cy="300" r="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="307" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<circle cx="610" cy="190" r="30" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="610" y="197" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<circle cx="445" cy="150" r="13" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="445" y="155" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<circle cx="555" cy="150" r="13" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<text x="555" y="155" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<circle cx="445" cy="225" r="13" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="445" y="230" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<circle cx="555" cy="225" r="13" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<text x="555" y="230" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<circle cx="445" cy="300" r="13" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="445" y="305" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<circle cx="555" cy="300" r="13" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<text x="555" y="305" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<text x="500" y="398" font-size="15" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">耗尽区（空间电荷区）</text>
+<line x1="465" y1="430" x2="535" y2="430" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-red)"/>
+<text x="500" y="460" font-size="15" font-weight="400" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">内建电场 E（N → P）</text>
+<text x="500" y="490" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">固定离子：N 侧带正电，P 侧带负电；载流子扩散与漂移达到动态平衡</text>
+</svg>
