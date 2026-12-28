@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">汽车 ADAS 中的 FPGA：多传感器接入、预处理与融合</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">摄像头、毫米波雷达、激光雷达的数据先由 FPGA 做同步、去畸变、点云处理与融合，再交给 SoC/GPU 做决策</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ADAS 数据链路与 FPGA 位置</text>
+<rect x="70" y="176" width="210" height="76" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="175.0" y="204.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">摄像头 ×N</text>
+<text x="175.0" y="227.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">高帧率图像</text>
+<line x1="280" y1="214" x2="350" y2="214" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="350.0,214.0 339.0,219.2 339.0,208.8" fill="#0f172a"/>
+<rect x="70" y="276" width="210" height="76" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="175.0" y="304.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">毫米波雷达</text>
+<text x="175.0" y="327.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">距离/速度/角度</text>
+<line x1="280" y1="314" x2="350" y2="314" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="350.0,314.0 339.0,319.2 339.0,308.8" fill="#0f172a"/>
+<rect x="70" y="376" width="210" height="76" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<text x="175.0" y="404.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">激光雷达</text>
+<text x="175.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">3D 点云</text>
+<line x1="280" y1="414" x2="350" y2="414" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="350.0,414.0 339.0,419.2 339.0,408.8" fill="#0f172a"/>
+<rect x="350" y="176" width="430" height="276" rx="16" fill="#f1f5f9" stroke="#7c3aed" stroke-width="1.9"/>
+<text x="565" y="204" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="800" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FPGA：多传感器预处理 + 融合</text>
+<rect x="370" y="226" width="390" height="40" rx="9" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3"/>
+<text x="565" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">图像去畸变 / 缩放 / 特征提取</text>
+<rect x="370" y="278" width="390" height="40" rx="9" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3"/>
+<text x="565" y="298" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">雷达 FFT / CFAR 检测</text>
+<rect x="370" y="330" width="390" height="40" rx="9" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3"/>
+<text x="565" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">激光雷达点云滤波、配准</text>
+<rect x="370" y="382" width="390" height="40" rx="9" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3"/>
+<text x="565" y="402" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时间同步与传感器融合（EKF 前级）</text>
+<rect x="820" y="214" width="180" height="86" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="910.0" y="247.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">SoC / GPU</text>
+<text x="910.0" y="270.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">目标检测与决策规划</text>
+<line x1="780" y1="257" x2="820" y2="257" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="820.0,257.0 809.0,262.2 809.0,251.8" fill="#0f172a"/>
+<rect x="820" y="330" width="180" height="80" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="910.0" y="360.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">执行器 / 告警</text>
+<text x="910.0" y="383.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">刹车、转向、提示</text>
+<line x1="910" y1="300" x2="910" y2="330" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="910.0,330.0 904.8,319.0 915.2,319.0" fill="#0f172a"/>
+<text x="88" y="482" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FPGA 的价值：多路高速接口并行接入、确定性低延迟、接口协议可适配不同传感器</text>
+<text x="88" y="514" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">工程要求：车规级（AEC-Q100）、功能安全（ISO 26262）、宽温与抗干扰；量产时成本/功耗敏感</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">分工趋势：FPGA 做“前端接入与预处理”，复杂 AI 推理多由 SoC/GPU/NPU 承担</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：摄像头/雷达/激光雷达→FPGA 预处理与融合→SoC/GPU 决策→执行器；FPGA 强在并行接入与低延迟</text>
+</svg>
