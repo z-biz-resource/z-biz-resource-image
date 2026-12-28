@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 540" width="1180" height="540">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1180" height="540" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">2 选 1 多路选择器 MUX：Y = D0·S&#x27; + D1·S</text>
+<text x="45" y="176" font-size="17" font-weight="600" fill="#0f172a" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D0</text>
+<line x1="55" y1="170" x2="360" y2="170" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="45" y="338" font-size="17" font-weight="600" fill="#0f172a" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D1</text>
+<line x1="55" y1="338" x2="360" y2="338" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="45" y="455" font-size="17" font-weight="600" fill="#0f172a" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S</text>
+<line x1="55" y1="450" x2="260" y2="450" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="85" cy="450" r="4.2" fill="#2563eb"/>
+<polyline points="85,450 85,194 180,194" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 180,169 L 180,219 L 242,194.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="194.0" r="7" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<line x1="257" y1="194" x2="360" y2="196" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 360,144 L 422.0,144 A 30.0,30.0 0 0 1 422.0,204 L 360,204 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="450" r="4.2" fill="#2563eb"/>
+<polyline points="250,450 250,360 360,360" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 360,310 L 422.0,310 A 30.0,30.0 0 0 1 422.0,370 L 360,370 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 560,275 Q 599.48,310.0 560,345 Q 618.28,345 654,310.0 Q 618.28,275 560,275 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="452,174.0 510,174.0 510,298 578,298" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="452,340.0 510,340.0 510,332 574,332" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="654" y1="310.0" x2="700" y2="310.0" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="715" y="316.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y</text>
+<text x="410" y="105" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S&#x27; 选通 D0 支路</text>
+<text x="410" y="430" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S 选通 D1 支路</text>
+<path d="M 900,120 L 1010,168.4 L 1010,291.6 L 900,340 Z" fill="#dcfce7" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="955.0" y="235.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">MUX</text>
+<text x="955" y="245" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">2:1</text>
+<line x1="820" y1="175" x2="900" y2="175" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="810" y="181" font-size="15" font-weight="600" fill="#0f172a" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D0</text>
+<line x1="820" y1="285" x2="900" y2="285" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="810" y="291" font-size="15" font-weight="600" fill="#0f172a" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">D1</text>
+<line x1="1010" y1="230" x2="1100" y2="230" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="1115" y="236" font-size="17" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Y</text>
+<line x1="955" y1="380" x2="955" y2="340" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+<text x="970" y="390" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S</text>
+<text x="570" y="500" font-size="16" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S=0 → Y=D0；S=1 → Y=D1</text>
+</svg>
