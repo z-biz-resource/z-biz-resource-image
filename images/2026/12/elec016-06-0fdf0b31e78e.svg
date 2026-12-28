@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时钟树与偏斜：让上亿触发器“同时”听到节拍</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时钟从源出发经多级缓冲分发到叶节点；路径不同 → 到达时间不同 → 偏斜 skew；正偏斜帮 setup 害 hold</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时钟树（Clock Tree）与偏斜定义</text>
+<rect x="70" y="160" width="1060" height="300" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="92" y="278" width="130" height="60" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="157.0" y="298.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时钟源</text>
+<text x="157.0" y="321.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">PLL / 晶振</text>
+<line x1="222" y1="308" x2="300" y2="308" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<polygon points="300.0,282.0 350.0,308.0 300.0,334.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="318" y="313" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">buf</text>
+<polygon points="480.0,282.0 530.0,308.0 480.0,334.0" fill="#ffffff" stroke="#2563eb" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="498" y="313" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">buf</text>
+<line x1="350" y1="308" x2="480" y2="308" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="530" y1="308" x2="620" y2="308" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="620" y1="308" x2="620" y2="214" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="620" y1="308" x2="620" y2="402" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="620" y1="214" x2="760" y2="214" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="620" y1="402" x2="760" y2="402" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="760" y="184" width="130" height="60" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="825.0" y="204.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FF1</text>
+<text x="825.0" y="227.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">时钟到达时间不同</text>
+<line x1="530" y1="308" x2="760" y2="308" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="760" y="278" width="130" height="60" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="825.0" y="298.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FF2</text>
+<text x="825.0" y="321.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">时钟到达时间不同</text>
+<rect x="760" y="372" width="130" height="60" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="825.0" y="392.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">FF3</text>
+<text x="825.0" y="415.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">时钟到达时间不同</text>
+<text x="620" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">分支长度/缓冲级数不同 → 到达时间不同</text>
+<text x="92" y="386" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">t_launch（FF1 时钟到达）</text>
+<text x="92" y="412" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">t_capture（FF2 时钟到达）</text>
+<text x="92" y="438" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">skew s = t_capture − t_launch</text>
+<text x="88" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">setup：Tclk ≥ T_cq,max + T_comb,max + T_setup − s + U_setup</text>
+<text x="88" y="514" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">hold：T_cq,min + T_comb,min ≥ T_hold + s + U_hold</text>
+<text x="88" y="542" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">s&gt;0 帮 setup（捕获沿晚到）却害 hold；s&lt;0 相反。时钟树综合（CTS）就是在平衡这些路径</text>
+<text x="88" y="566" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">另：时钟每拍全芯片翻转，可占总功耗 30~50% → 门控时钟（时钟树修剪）</text>
+</svg>
