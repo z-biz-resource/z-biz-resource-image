@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 是功能完备的：只用与非门就能搭出 NOT / AND / OR</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">通用门（Universal Gate）：一套门电路即可实现任意布尔函数</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="700" height="462" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用 NAND 搭出三种基本运算</text>
+<text x="74" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每个小门都是二输入 NAND：Y = ¬(A·B)</text>
+<rect x="74" y="212.0" width="67.84" height="26" rx="13.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="107.92" y="225.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① 非门</text>
+<text x="190" y="225" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="18" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y = ¬A</text>
+<line x1="290" y1="225" x2="290" y2="225" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<path d="M 330 200.0 L 361.08 200.0 C 393.64 200.0 404 213.0 404 225 C 404 237.0 393.64 250.0 361.08 250.0 L 330 250.0 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="411" cy="225" r="7" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="308" y1="213" x2="330" y2="213" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="308" y1="237" x2="330" y2="237" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="418" y1="225" x2="430" y2="225" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="250" y1="225" x2="290" y2="225" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="290" y1="213" x2="290" y2="237" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="290" y1="213" x2="308" y2="213" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="290" y1="237" x2="308" y2="237" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="290" cy="225" r="4.5" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<text x="236" y="201" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<text x="448" y="225" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y = ¬(A·A) = ¬A</text>
+<text x="74" y="273" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两个输入接在一起，NAND 退化为 NOT</text>
+<rect x="74" y="342.0" width="67.84" height="26" rx="13.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="107.92" y="355.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② 与门</text>
+<text x="190" y="355" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="18" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y = A·B</text>
+<path d="M 310 330.0 L 341.08 330.0 C 373.64 330.0 384 343.0 384 355 C 384 367.0 373.64 380.0 341.08 380.0 L 310 380.0 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="391" cy="355" r="7" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="288" y1="343" x2="310" y2="343" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="288" y1="367" x2="310" y2="367" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="398" y1="355" x2="410" y2="355" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<text x="278" y="325" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<text x="278" y="349" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<path d="M 458 330.0 L 489.08 330.0 C 521.64 330.0 532 343.0 532 355 C 532 367.0 521.64 380.0 489.08 380.0 L 458 380.0 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="539" cy="355" r="7" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="436" y1="343" x2="458" y2="343" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="436" y1="367" x2="458" y2="367" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="546" y1="355" x2="558" y2="355" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="410" y1="355" x2="436" y2="355" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="436" y1="343" x2="436" y2="367" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="436" cy="355" r="4.5" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<text x="570" y="355" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y = A·B</text>
+<text x="74" y="403" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 后面再接一个“接成 NOT 的 NAND”：¬(¬(A·B)) = A·B</text>
+<rect x="74" y="477.0" width="67.84" height="26" rx="13.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="107.92" y="490.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">③ 或门</text>
+<text x="190" y="490" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="18" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y = A+B</text>
+<path d="M 310 447.0 L 334.36 447.0 C 359.88 447.0 368 456.88 368 466 C 368 475.12 359.88 485.0 334.36 485.0 L 310 485.0 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="375" cy="466" r="7" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="294" y1="454" x2="310" y2="454" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="294" y1="478" x2="310" y2="478" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="382" y1="466" x2="388" y2="466" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 310 495.0 L 334.36 495.0 C 359.88 495.0 368 504.88 368 514 C 368 523.12 359.88 533.0 334.36 533.0 L 310 533.0 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="375" cy="514" r="7" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="294" y1="502" x2="310" y2="502" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="294" y1="526" x2="310" y2="526" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="382" y1="514" x2="388" y2="514" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<text x="268" y="466" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<line x1="280" y1="466" x2="290" y2="466" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="290" y1="456" x2="290" y2="476" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<text x="268" y="514" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<line x1="280" y1="514" x2="290" y2="514" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="290" y1="504" x2="290" y2="524" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 450 465.0 L 481.08 465.0 C 513.64 465.0 524 478.0 524 490 C 524 502.0 513.64 515.0 481.08 515.0 L 450 515.0 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="531" cy="490" r="7" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="428" y1="478" x2="450" y2="478" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="428" y1="502" x2="450" y2="502" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<line x1="538" y1="490" x2="550" y2="490" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<polyline points="388.0,466.0 418.0,466.0 418.0,478.0 428.0,478.0" fill="none" stroke="#0f172a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="428.0,478.0 417.0,483.2 417.0,472.8" fill="#0f172a"/>
+<polyline points="388.0,514.0 402.0,514.0 402.0,502.0 428.0,502.0" fill="none" stroke="#0f172a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="428.0,502.0 417.0,507.2 417.0,496.8" fill="#0f172a"/>
+<text x="562" y="490" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y = A+B</text>
+<text x="74" y="546" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">先用两个 NAND 得到 ¬A、¬B，再用 NAND 合并：¬(¬A·¬B) = A+B</text>
+<rect x="768" y="118" width="388" height="462" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="782" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="798" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">为什么这就够了</text>
+<circle cx="802" cy="196" r="15" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2.2"/>
+<text x="802" y="197" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="800" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<text x="830" y="192" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 能实现 NOT</text>
+<text x="830" y="216" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">把两个输入短接</text>
+<circle cx="802" cy="274" r="15" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2.2"/>
+<text x="802" y="275" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="800" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2</text>
+<text x="830" y="270" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 能实现 AND</text>
+<text x="830" y="294" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND + NOT</text>
+<circle cx="802" cy="352" r="15" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2.2"/>
+<text x="802" y="353" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="800" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3</text>
+<text x="830" y="348" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 能实现 OR</text>
+<text x="830" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">De Morgan：¬(¬A·¬B)</text>
+<circle cx="802" cy="430" r="15" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2.2"/>
+<text x="802" y="431" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="800" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4</text>
+<text x="830" y="426" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOT+AND+OR 功能完备</text>
+<text x="830" y="450" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">任意函数都能写成 SOP（与或式）</text>
+<rect x="792" y="480" width="340" height="74" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="962" y="502" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">结论：所有数字电路都能只用 NAND</text>
+<text x="962" y="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">工艺只需优化一种基础单元</text>
+<rect x="44" y="592" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="606" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">同理：NOR 也是通用门；NAND / NOR 是 CMOS 芯片里最常见的两种基础门</text>
+</svg>

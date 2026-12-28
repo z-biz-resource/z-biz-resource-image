@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect x="0" y="0" width="1200" height="610" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="586" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">正弦波振荡器：放大器 + 选频正反馈 = 自激正弦波</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">不需要外部输入信号：只要环路增益满足幅值与相位条件，电路就能自己维持振荡</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="706" height="432" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">振荡环路</text>
+<text x="74" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">反相放大器补 180°，LC 网络再补 180° → 总相移 360°（正反馈）</text>
+<rect x="220" y="258" width="220" height="84" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="330.0" y="290.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">放大器 A</text>
+<text x="330.0" y="313.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">增益 A ≥ 1 · 反相 180°</text>
+<rect x="300" y="420" width="210" height="76" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="405.0" y="448.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">LC 选频网络 β</text>
+<text x="405.0" y="471.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">谐振时相移 180°</text>
+<circle cx="150" cy="300" r="5" fill="#7c3aed" stroke="#7c3aed" stroke-width="0"/>
+<line x1="150" y1="300" x2="220" y2="300" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="220.0,300.0 209.0,305.2 209.0,294.8" fill="#0f172a"/>
+<text x="185" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vf</text>
+<line x1="440" y1="300" x2="640" y2="300" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="640.0,300.0 629.0,305.2 629.0,294.8" fill="#0f172a"/>
+<circle cx="620" cy="300" r="5" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<text x="668" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vo</text>
+<polyline points="620.0,300.0 620.0,458.0 512.0,458.0" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="512.0,458.0 523.0,452.8 523.0,463.2" fill="#7c3aed"/>
+<polyline points="300.0,458.0 150.0,458.0 150.0,300.0" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="556" y="434" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出取样</text>
+<text x="84" y="516" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="650" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出稳定正弦波；正反馈只在谐振频率满足同相</text>
+<rect x="776" y="118" width="380" height="190" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="790" y="136" width="5" height="22" rx="2.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="806" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">谐振频率</text>
+<rect x="798" y="166" width="336" height="68" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="966" y="200" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="25" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">f₀ = 1 / (2π√(LC))</text>
+<text x="966" y="264" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">L 与 C 决定振荡频率；谐振时阻抗纯电阻</text>
+<rect x="776" y="326" width="380" height="224" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="790" y="344" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="806" y="356" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">起振的两个条件</text>
+<circle cx="804" cy="376" r="3.3" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="816" y="376" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">相位条件：φA + φβ = 360°·n</text>
+<text x="816" y="402" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">正反馈：输出回到输入端后同相叠加</text>
+<circle cx="804" cy="442" r="3.3" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="816" y="442" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">幅值条件：|Aβ| ≥ 1</text>
+<text x="816" y="468" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">环路增益足够大，才能把微弱噪声放大起来</text>
+<rect x="800" y="492" width="332" height="42" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="966" y="513" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">稳幅：增益自动回落，使 |Aβ| = 1</text>
+<rect x="44" y="564" width="1112" height="30" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="579" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.2" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：正反馈负责“起振”，选频网络负责“只让一个频率存活”</text>
+</svg>

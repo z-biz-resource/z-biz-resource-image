@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect x="0" y="0" width="1200" height="610" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="586" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">方波振荡器（多谐振荡器）：电容充放电触发翻转</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">运放作滞回比较器：电容电压在两个阈值之间来回穿越，输出就在高/低电平之间翻转</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="706" height="432" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电路结构</text>
+<text x="74" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R1、R2 设定阈值；R3、C 设定充放电节奏</text>
+<polygon points="353.8,279.4 353.8,360.6 472.4,320.0" fill="#ffffff" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="413.9" y="320" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="600" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">∞</text>
+<text x="367.1" y="298.15999999999997" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">+</text>
+<text x="367.1" y="341.84000000000003" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">−</text>
+<line x1="472" y1="320" x2="675" y2="320" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="640" cy="320" r="5" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<text x="696" y="320" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vo</text>
+<line x1="540" y1="320" x2="540" y2="200" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="362.4" y="190.0" width="115.19999999999999" height="20" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+<line x1="300" y1="200" x2="362.4" y2="200" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="477.6" y1="200" x2="540" y2="200" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="420.0" y="180" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R1</text>
+<line x1="300" y1="200" x2="300" y2="293" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="293" x2="354" y2="293" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="300" cy="293" r="5" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="264" y="289" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">V+</text>
+<line x1="300" y1="293" x2="300" y2="304" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="290.0" y="315.96" width="20" height="22.08" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+<line x1="300" y1="304" x2="300" y2="315.96" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="300" y1="338.04" x2="300" y2="350" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="282" y="327.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="650" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R2</text>
+<line x1="300" y1="350" x2="300" y2="360" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="286" y1="360" x2="314" y2="360" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="291" y1="367" x2="309" y2="367" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="296" y1="374" x2="304" y2="374" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="640" y1="320" x2="640" y2="390" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="640" cy="320" r="5" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<line x1="640" y1="390" x2="520" y2="390" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="320.2" y="380.0" width="129.6" height="20" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+<line x1="250" y1="390" x2="320.2" y2="390" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="449.8" y1="390" x2="520" y2="390" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="385.0" y="370" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R3</text>
+<line x1="250" y1="390" x2="230" y2="390" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="230" y1="390" x2="230" y2="347" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="230" y1="347" x2="354" y2="347" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="230" cy="390" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<text x="250" y="430" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vc</text>
+<line x1="230" y1="390" x2="230" y2="440.0" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="214" y1="440.0" x2="246" y2="440.0" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+<line x1="214" y1="450.0" x2="246" y2="450.0" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+<line x1="230" y1="450.0" x2="230" y2="500" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="252" y="445.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C</text>
+<line x1="230" y1="500" x2="230" y2="510" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="216" y1="510" x2="244" y2="510" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="221" y1="517" x2="239" y2="517" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="226" y1="524" x2="234" y2="524" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<rect x="76" y="363.0" width="153.44" height="26" rx="13.0" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="152.72" y="376.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="600" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R1/R2 决定 VTH、VTL</text>
+<rect x="776" y="118" width="380" height="432" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="790" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="806" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">波形关系</text>
+<text x="806" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出翻转由电容电压 Vc 穿越阈值决定</text>
+<line x1="873.6" y1="196" x2="873.6" y2="314" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="935.2" y1="196" x2="935.2" y2="314" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="996.8" y1="196" x2="996.8" y2="314" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="1058.4" y1="196" x2="1058.4" y2="314" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="812" y1="225.5" x2="1120" y2="225.5" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="812" y1="255.0" x2="1120" y2="255.0" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="812" y1="284.5" x2="1120" y2="284.5" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="812" y1="196" x2="812" y2="314" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="812" y1="314" x2="1120" y2="314" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<text x="800" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vo</text>
+<line x1="806" y1="296.3" x2="812" y2="296.3" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="802" y="296.3" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">L</text>
+<line x1="806" y1="219.6" x2="812" y2="219.6" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="802" y="219.6" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">H</text>
+<polyline points="812.0,206.6 814.2,206.6 816.4,206.6 818.6,206.6 820.8,206.6 823.0,206.6 825.2,206.6 827.4,206.6 829.6,206.6 831.8,206.6 834.0,206.6 836.2,206.6 838.4,206.6 840.6,206.6 842.8,206.6 845.0,206.6 847.2,206.6 849.4,206.6 851.6,206.6 853.8,206.6 856.0,206.6 858.2,206.6 860.4,206.6 862.6,206.6 864.8,206.6 867.0,206.6 869.2,206.6 871.4,206.6 873.6,206.6 875.8,206.6 878.0,206.6 880.2,206.6 882.4,206.6 884.6,206.6 886.8,206.6 889.0,206.6 891.2,206.6 893.4,206.6 895.6,206.6 897.8,206.6 900.0,206.6 902.2,206.6 904.4,206.6 906.6,206.6 908.8,206.6 911.0,206.6 913.2,206.6 915.4,206.6 917.6,206.6 919.8,206.6 922.0,206.6 924.2,206.6 926.4,206.6 928.6,206.6 930.8,206.6 933.0,206.6 935.2,206.6 937.4,206.6 939.6,206.6 941.8,206.6 944.0,206.6 946.2,206.6 948.4,206.6 950.6,206.6 952.8,206.6 955.0,206.6 957.2,206.6 959.4,206.6 961.6,206.6 963.8,206.6 966.0,246.7 968.2,246.7 970.4,246.7 972.6,246.7 974.8,246.7 977.0,246.7 979.2,246.7 981.4,246.7 983.6,246.7 985.8,246.7 988.0,246.7 990.2,246.7 992.4,246.7 994.6,246.7 996.8,246.7 999.0,246.7 1001.2,246.7 1003.4,246.7 1005.6,246.7 1007.8,246.7 1010.0,246.7 1012.2,246.7 1014.4,246.7 1016.6,246.7 1018.8,246.7 1021.0,246.7 1023.2,246.7 1025.4,246.7 1027.6,246.7 1029.8,246.7 1032.0,246.7 1034.2,246.7 1036.4,246.7 1038.6,246.7 1040.8,246.7 1043.0,246.7 1045.2,246.7 1047.4,246.7 1049.6,246.7 1051.8,246.7 1054.0,246.7 1056.2,246.7 1058.4,246.7 1060.6,246.7 1062.8,246.7 1065.0,246.7 1067.2,246.7 1069.4,246.7 1071.6,246.7 1073.8,246.7 1076.0,246.7 1078.2,246.7 1080.4,246.7 1082.6,246.7 1084.8,246.7 1087.0,246.7 1089.2,246.7 1091.4,246.7 1093.6,246.7 1095.8,246.7 1098.0,246.7 1100.2,246.7 1102.4,246.7 1104.6,246.7 1106.8,246.7 1109.0,246.7 1111.2,246.7 1113.4,246.7 1115.6,246.7 1117.8,246.7 1120.0,206.6" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1120" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="650" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">方波输出</text>
+<line x1="873.6" y1="374" x2="873.6" y2="500" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="935.2" y1="374" x2="935.2" y2="500" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="996.8" y1="374" x2="996.8" y2="500" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="1058.4" y1="374" x2="1058.4" y2="500" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="812" y1="405.5" x2="1120" y2="405.5" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="812" y1="437.0" x2="1120" y2="437.0" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="812" y1="468.5" x2="1120" y2="468.5" stroke="#eef2f7" stroke-width="1" stroke-linecap="round"/>
+<line x1="812" y1="374" x2="812" y2="500" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="812" y1="500" x2="1120" y2="500" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<text x="1120" y="526" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时间 t</text>
+<text x="800" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vc</text>
+<line x1="806" y1="472.28" x2="812" y2="472.28" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="802" y="472.28" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VTL</text>
+<line x1="806" y1="401.71999999999997" x2="812" y2="401.71999999999997" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<text x="802" y="401.71999999999997" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VTH</text>
+<polyline points="812.0,401.7 1120.0,401.7" fill="none" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="812.0,472.3 1120.0,472.3" fill="none" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="812.0,423.1 814.2,421.6 816.4,420.1 818.6,418.7 820.8,417.3 823.0,416.0 825.2,414.7 827.4,413.5 829.6,412.4 831.8,411.3 834.0,410.2 836.2,409.2 838.4,408.2 840.6,407.3 842.8,406.4 845.0,405.5 847.2,404.7 849.4,403.9 851.6,403.2 853.8,402.5 856.0,401.8 858.2,401.1 860.4,400.5 862.6,399.9 864.8,399.3 867.0,398.7 869.2,398.2 871.4,397.7 873.6,397.2 875.8,396.7 878.0,396.3 880.2,395.8 882.4,395.4 884.6,395.0 886.8,394.7 889.0,394.3 891.2,393.9 893.4,393.6 895.6,393.3 897.8,393.0 900.0,392.7 902.2,392.4 904.4,392.1 906.6,391.9 908.8,391.6 911.0,391.4 913.2,391.2 915.4,391.0 917.6,390.8 919.8,390.6 922.0,390.4 924.2,390.2 926.4,390.0 928.6,389.8 930.8,389.7 933.0,389.5 935.2,389.4 937.4,389.2 939.6,389.1 941.8,389.0 944.0,388.8 946.2,388.7 948.4,388.6 950.6,388.5 952.8,388.4 955.0,388.3 957.2,388.2 959.4,388.1 961.6,388.0 963.8,387.9 966.0,387.9 968.2,389.4 970.4,390.9 972.6,392.3 974.8,393.7 977.0,395.0 979.2,396.3 981.4,397.5 983.6,398.6 985.8,399.7 988.0,400.8 990.2,401.8 992.4,402.8 994.6,403.7 996.8,404.6 999.0,405.5 1001.2,406.3 1003.4,407.1 1005.6,407.8 1007.8,408.5 1010.0,409.2 1012.2,409.9 1014.4,410.5 1016.6,411.1 1018.8,411.7 1021.0,412.3 1023.2,412.8 1025.4,413.3 1027.6,413.8 1029.8,414.3 1032.0,414.7 1034.2,415.2 1036.4,415.6 1038.6,416.0 1040.8,416.3 1043.0,416.7 1045.2,417.1 1047.4,417.4 1049.6,417.7 1051.8,418.0 1054.0,418.3 1056.2,418.6 1058.4,418.9 1060.6,419.1 1062.8,419.4 1065.0,419.6 1067.2,419.8 1069.4,420.0 1071.6,420.2 1073.8,420.4 1076.0,420.6 1078.2,420.8 1080.4,421.0 1082.6,421.2 1084.8,421.3 1087.0,421.5 1089.2,421.6 1091.4,421.8 1093.6,421.9 1095.8,422.0 1098.0,422.2 1100.2,422.3 1102.4,422.4 1104.6,422.5 1106.8,422.6 1109.0,422.7 1111.2,422.8 1113.4,422.9 1115.6,423.0 1117.8,423.1 1120.0,423.1" fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="828" y="392" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="600" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">阈值之间往复充放电</text>
+<rect x="44" y="562" width="1112" height="34" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="360" y="579" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">周期：T = 2·R3·C·ln(1 + 2R1/R2)</text>
+<text x="840" y="579" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">对称参数下占空比 ≈ 50%</text>
+</svg>
