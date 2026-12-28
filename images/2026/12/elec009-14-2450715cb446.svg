@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3D NAND：从平面微缩到垂直堆叠</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">平面 NAND 受光刻极限限制；3D NAND 把存储单元向上堆叠，用层数换密度，单位面积容量大幅提升</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">平面 NAND vs 3D NAND</text>
+<rect x="70" y="180" width="470" height="290" rx="16" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="305" y="208" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2D 平面 NAND</text>
+<rect x="96" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="142" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="188" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="234" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="280" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="326" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="372" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="418" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="464" y="232" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="96" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="142" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="188" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="234" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="280" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="326" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="372" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="418" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="464" y="274" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="96" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="142" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="188" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="234" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="280" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="326" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="372" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="418" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="464" y="316" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="96" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="142" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="188" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="234" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="280" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="326" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="372" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="418" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<rect x="464" y="358" width="38" height="28" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="305" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">单元只能横向排列：线宽越细越难做</text>
+<text x="305" y="454" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">层数 = 1；微缩接近极限</text>
+<rect x="620" y="180" width="500" height="290" rx="16" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="870" y="208" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3D NAND：垂直堆叠</text>
+<rect x="680" y="234" width="360" height="14" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.0"/>
+<rect x="686" y="258" width="348" height="14" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.0"/>
+<rect x="692" y="282" width="336" height="14" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.0"/>
+<rect x="698" y="306" width="324" height="14" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.0"/>
+<rect x="704" y="330" width="312" height="14" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.0"/>
+<rect x="710" y="354" width="300" height="14" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.0"/>
+<rect x="716" y="378" width="288" height="14" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.0"/>
+<rect x="722" y="402" width="276" height="14" rx="4" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.0"/>
+<line x1="760" y1="236" x2="760" y2="414" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="860" y1="236" x2="860" y2="414" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="960" y1="236" x2="960" y2="414" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/>
+<text x="700" y="438" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">层数：32 → 64 → 128 → 232+ 持续增加</text>
+<text x="700" y="458" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">密度 ↑ / 每 bit 成本 ↓；但刻蚀深孔、堆叠应力更难</text>
+<text x="88" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.9" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">原理：把栅极/绝缘层一层层堆起来，垂直打孔形成沟道；每个交叉点就是一个存储单元</text>
+<text x="88" y="520" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.7" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价：随着层数增加，高深宽比刻蚀、工艺均匀性和良率成为难点 → 厂家转向更高层数 + 更先进封装</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">现状：232 层/238 层已量产，300+ 层在推进；QLC/TLC 结合 3D 是数据中心大容量盘主力</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：3D NAND=向上堆层数换密度；平面微缩受限，堆叠成为主流</text>
+</svg>
