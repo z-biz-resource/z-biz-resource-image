@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect x="0" y="0" width="1200" height="610" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="586" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PAL：可编程与阵列 + 固定或阵列，一次性熔丝编程</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PAL（1978）：输入经缓冲后进入可编程与阵列，乘积项在固定或阵列中求和</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="700" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PAL 的基本结构</text>
+<text x="74" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与阵列可编程（熔丝），或阵列固定</text>
+<text x="110" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<line x1="110" y1="202" x2="110" y2="520" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="132" y1="202" x2="132" y2="520" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="121" y="198" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">/A</text>
+<text x="230" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<line x1="230" y1="202" x2="230" y2="520" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="252" y1="202" x2="252" y2="520" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="241" y="198" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">/B</text>
+<text x="350" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C</text>
+<line x1="350" y1="202" x2="350" y2="520" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="372" y1="202" x2="372" y2="520" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="361" y="198" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">/C</text>
+<text x="470" y="186" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="750" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<line x1="470" y1="202" x2="470" y2="520" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="492" y1="202" x2="492" y2="520" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="481" y="198" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">/D</text>
+<line x1="78" y1="250" x2="566" y2="250" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="110" cy="250" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="132" cy="250" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="350" cy="250" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="372" cy="250" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<rect x="568" y="230" width="58" height="40" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="597.0" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与1</text>
+<line x1="626" y1="250" x2="660" y2="250" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="660.0,250.0 649.0,255.2 649.0,244.8" fill="#0f172a"/>
+<line x1="78" y1="312" x2="566" y2="312" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="230" cy="312" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="252" cy="312" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="470" cy="312" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="492" cy="312" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<rect x="568" y="292" width="58" height="40" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="597.0" y="312.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与2</text>
+<line x1="626" y1="312" x2="660" y2="312" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="660.0,312.0 649.0,317.2 649.0,306.8" fill="#0f172a"/>
+<line x1="78" y1="374" x2="566" y2="374" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="110" cy="374" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="132" cy="374" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="350" cy="374" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="372" cy="374" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<rect x="568" y="354" width="58" height="40" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="597.0" y="374.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与3</text>
+<line x1="626" y1="374" x2="660" y2="374" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="660.0,374.0 649.0,379.2 649.0,368.8" fill="#0f172a"/>
+<line x1="78" y1="436" x2="566" y2="436" stroke="#64748b" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="230" cy="436" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="252" cy="436" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="470" cy="436" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<circle cx="492" cy="436" r="3.2" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<rect x="568" y="416" width="58" height="40" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="597.0" y="436.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与4</text>
+<line x1="626" y1="436" x2="660" y2="436" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="660.0,436.0 649.0,441.2 649.0,430.8" fill="#0f172a"/>
+<rect x="660" y="298" width="68" height="180" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="694.0" y="388.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">固定
+或阵列</text>
+<line x1="728" y1="340" x2="770" y2="340" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="770.0,340.0 759.0,345.2 759.0,334.8" fill="#0f172a"/>
+<text x="784" y="340" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出</text>
+<text x="86" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="600" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">● 表示保留连接；熔丝烧断后不可恢复（OTP）</text>
+<rect x="772" y="118" width="384" height="210" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="786" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="802" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PAL 的关键点</text>
+<circle cx="800" cy="174" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<text x="812" y="174" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与阵列可编程：决定每个乘积项包含哪些变量</text>
+<circle cx="800" cy="214" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<text x="812" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">或阵列固定：每个输出固定汇总若干乘积项</text>
+<circle cx="800" cy="254" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="812" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">熔丝编程（OTP）：烧断后不可改</text>
+<circle cx="800" cy="294" r="3.3" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="812" y="294" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">优点：比离散门大幅减少芯片数量</text>
+<rect x="772" y="346" width="384" height="224" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="786" y="364" width="5" height="22" rx="2.5" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="802" y="376" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">局限与定位</text>
+<circle cx="800" cy="400" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="812" y="400" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每个输出只能实现有限个乘积项之和</text>
+<circle cx="800" cy="440" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="812" y="440" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">适合小型组合逻辑，复杂时序不擅长</text>
+<text x="796" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型形式：SOP（与或式）</text>
+<text x="796" y="518" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">下一站：GAL 把熔丝换成 EEPROM</text>
+<rect x="44" y="586" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：PAL = 可编程与 + 固定或；一次性熔丝，不可重配</text>
+</svg>
