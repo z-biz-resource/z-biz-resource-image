@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">逻辑综合：把 HDL 翻译成门级网表，并尽量满足约束</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">综合工具读 RTL + 约束，经过解析展开、工艺映射和优化，输出由 LUT/FF/门组成的网表</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">综合的三个核心阶段</text>
+<rect x="70" y="176" width="335" height="150" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="237" y="206" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① 解析与展开</text>
+<text x="237" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">RTL → 布尔/寄存器结构</text>
+<text x="237" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">理解语义，展开条件/循环</text>
+<line x1="405" y1="252" x2="435" y2="252" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="435.0,252.0 424.0,257.2 424.0,246.8" fill="#0f172a"/>
+<rect x="435" y="176" width="335" height="150" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<text x="602" y="206" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② 工艺映射</text>
+<text x="602" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">结构 → 目标器件原语</text>
+<text x="602" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">映射成 LUT/FF/进位链/DSP</text>
+<line x1="770" y1="252" x2="800" y2="252" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="800.0,252.0 789.0,257.2 789.0,246.8" fill="#0f172a"/>
+<rect x="800" y="176" width="335" height="150" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<text x="967" y="206" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">③ 优化</text>
+<text x="967" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">面积 / 速度 / 功耗折中</text>
+<text x="967" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">共用子表达式、重定时、化简</text>
+<text x="88" y="376" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">示例：时序逻辑怎样被综合</text>
+<rect x="90" y="402" width="310" height="70" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="245.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Verilog: always @(posedge clk)</text>
+<text x="245.0" y="450.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">if(rst) q&lt;=0; else q&lt;=d;</text>
+<line x1="400" y1="437" x2="470" y2="437" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="470.0,437.0 459.0,442.2 459.0,431.8" fill="#0f172a"/>
+<rect x="470" y="402" width="250" height="70" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="595.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">综合结果</text>
+<text x="595.0" y="450.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">D 触发器 + 复位逻辑</text>
+<line x1="720" y1="437" x2="790" y2="437" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="790.0,437.0 779.0,442.2 779.0,431.8" fill="#0f172a"/>
+<rect x="790" y="402" width="310" height="70" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="945.0" y="427.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.7" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">约束（SDC/XDC）</text>
+<text x="945.0" y="450.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">时钟周期、输入输出延迟、面积目标</text>
+<text x="88" y="510" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">综合产物：门级网表（.v / EDIF）+ 资源/时序估算报告；它不知道最终怎么布线，所以只是“预期”</text>
+<text x="88" y="540" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">常见误判：综合通过 ≠ 时序收敛；最终必须经过布局布线后的静态时序分析（STA）</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：综合=RTL → 布尔结构 → 工艺映射 → 优化 → 门级网表；受约束驱动，但不等于布线后时序收敛</text>
+</svg>
