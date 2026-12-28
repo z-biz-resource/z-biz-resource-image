@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">与门：两个三极管串联，只有输入全为 1 才导通</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">串联开关：A、B 都导通时，输出节点才被拉低；任一断开，输出保持高电平（教学示意，按开关串并联理解）</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">串联开关实现 AND</text>
+<rect x="70" y="160" width="600" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="330" y1="190" x2="330" y2="214" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="330" y="184" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VCC</text>
+<rect x="320.0" y="227.52" width="20" height="24.96" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+<line x1="330" y1="214" x2="330" y2="227.52" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="330" y1="252.48" x2="330" y2="266" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="348" y="240.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="15" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R</text>
+<line x1="330" y1="266" x2="330" y2="290" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="270" y="290" width="120" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="330" y="318" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关 A</text>
+<line x1="330" y1="334" x2="330" y2="356" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="270" y="356" width="120" height="44" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="330" y="384" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关 B</text>
+<line x1="330" y1="400" x2="330" y2="432" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="330" y1="432" x2="330" y2="442" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="316" y1="442" x2="344" y2="442" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="321" y1="449" x2="339" y2="449" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="326" y1="456" x2="334" y2="456" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="330" y1="276" x2="520" y2="276" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="520" cy="276" r="4" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<text x="536" y="282" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<text x="420" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A 与 B 都闭合，</text>
+<text x="420" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT 才为低（0）</text>
+<rect x="700" y="160" width="460" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="724" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">真值表：OUT = A·B</text>
+<rect x="730" y="206" width="72" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="766.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A</text>
+<rect x="802" y="206" width="72" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="838.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<rect x="874" y="206" width="72" height="36" rx="0" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="910.0" y="226" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<rect x="730" y="242" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="766.0" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="802" y="242" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="838.0" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="874" y="242" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="910.0" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="730" y="278" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="766.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="802" y="278" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="838.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="874" y="278" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="910.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="730" y="314" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="766.0" y="322" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="802" y="314" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="838.0" y="322" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="874" y="314" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="910.0" y="322" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="730" y="350" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="766.0" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="802" y="350" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="838.0" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="500" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="874" y="350" width="72" height="36" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="910.0" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="980" y="250" width="160" height="74" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="1060.0" y="277.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">AND</text>
+<text x="1060.0" y="300.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">同高才高</text>
+<text x="724" y="430" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注意：实际 CMOS 下拉网络直接实现的是 NAND，再反相才得 AND</text>
+<text x="88" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">串联：路径上所有开关都闭合，电流才通 → 逻辑“与”</text>
+<text x="88" y="522" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">实际共射/下拉结构本身反相：两 N 管串联下拉得到 NAND，再串一级反相器才是 AND</text>
+<text x="88" y="552" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：AND=全 1 才 1；门级可用 2 个 NAND 搭成</text>
+</svg>
