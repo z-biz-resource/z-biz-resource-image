@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">译码、选通、共享：信号怎么送到该去的地方</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">左：译码器把 3 位地址展开成 8 根独热线；中：MUX 用选择信号从多路里挑一路；右：三态门让多路分时共用一根线</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">三种基本路由部件</text>
+<rect x="62" y="156" width="420" height="400" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="272" y="184" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A. 3-8 译码器：一个地址 ↔ 一根独热线</text>
+<text x="80" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A = 1</text>
+<text x="80" y="252" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B = 0</text>
+<text x="80" y="280" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C = 1</text>
+<text x="80" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EN = 1</text>
+<rect x="160" y="204" width="116" height="112" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="218.0" y="250.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3 → 8</text>
+<text x="218.0" y="273.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">译码</text>
+<line x1="112" y1="224" x2="160" y2="224" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="112" y1="252" x2="160" y2="252" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="112" y1="280" x2="160" y2="280" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="112" y1="300" x2="160" y2="300" stroke="#d97706" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="276" y1="206" x2="330" y2="206" stroke="#64748b" stroke-width="1.4" stroke-linecap="round"/>
+<text x="336" y="206" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="450" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y0 = 0</text>
+<line x1="276" y1="230" x2="330" y2="230" stroke="#64748b" stroke-width="1.4" stroke-linecap="round"/>
+<text x="336" y="230" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="450" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y1 = 0</text>
+<line x1="276" y1="254" x2="330" y2="254" stroke="#64748b" stroke-width="1.4" stroke-linecap="round"/>
+<text x="336" y="254" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="450" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y2 = 0</text>
+<line x1="276" y1="278" x2="330" y2="278" stroke="#64748b" stroke-width="1.4" stroke-linecap="round"/>
+<text x="336" y="278" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="450" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y3 = 0</text>
+<line x1="276" y1="302" x2="330" y2="302" stroke="#64748b" stroke-width="1.4" stroke-linecap="round"/>
+<text x="336" y="302" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="450" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y4 = 0</text>
+<line x1="276" y1="326" x2="330" y2="326" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<text x="336" y="326" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y5 = 1</text>
+<line x1="276" y1="350" x2="330" y2="350" stroke="#64748b" stroke-width="1.4" stroke-linecap="round"/>
+<text x="336" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="450" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y6 = 0</text>
+<line x1="276" y1="374" x2="330" y2="374" stroke="#64748b" stroke-width="1.4" stroke-linecap="round"/>
+<text x="336" y="374" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="450" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y7 = 0</text>
+<text x="150" y="446" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">只有 Y5 = 1，其余全 0</text>
+<text x="150" y="470" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EN=0 → 全部输出 0</text>
+<text x="272" y="510" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">8 个三输入与门：Yi 只有在地址恰好是 i 且 EN=1 时输出 1</text>
+<rect x="512" y="156" width="330" height="400" rx="12" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="677" y="184" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B. 4:1 MUX：3 个 2:1 搭成树</text>
+<text x="526" y="230" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D0 = 0</text>
+<text x="526" y="282" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D1 = 1</text>
+<text x="526" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D2 = 0</text>
+<text x="526" y="386" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D3 = 1</text>
+<line x1="556" y1="230" x2="600" y2="240" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="556" y1="282" x2="600" y2="256" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="556" y1="334" x2="600" y2="352" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="556" y1="386" x2="600" y2="368" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="600.0,233.0 650.0,233.0 640.0,263.0 600.0,263.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="248" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2:1</text>
+<polygon points="600.0,345.0 650.0,345.0 640.0,375.0 600.0,375.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="360" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2:1</text>
+<text x="606" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S0=0</text>
+<text x="606" y="406" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S0=1</text>
+<line x1="644" y1="248" x2="690" y2="286" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="644" y1="360" x2="690" y2="312" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="690.0,285.0 740.0,285.0 730.0,315.0 690.0,315.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="715" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2:1</text>
+<line x1="742" y1="300" x2="782" y2="300" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<text x="790" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y</text>
+<text x="712" y="340" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="650" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S1=1</text>
+<text x="677" y="446" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S1 S0 = 1 0 → 选 D2</text>
+<text x="677" y="470" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">n 选 1 需要 n−1 个 2:1 逐级收敛</text>
+<text x="677" y="510" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">选择码是从“哪一路”到“哪根线”的桥</text>
+<rect x="862" y="156" width="278" height="400" rx="12" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="1001" y="184" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C. 三态总线：分时共用一根线</text>
+<rect x="880" y="224" width="86" height="32" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="923.0" y="240.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">设备1</text>
+<line x1="966" y1="240" x2="1006" y2="240" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+<text x="978" y="230" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.8" font-weight="650" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">高阻</text>
+<rect x="880" y="270" width="86" height="32" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="923.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">设备2</text>
+<line x1="966" y1="286" x2="1006" y2="286" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+<text x="978" y="276" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.8" font-weight="650" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OE=1</text>
+<rect x="880" y="316" width="86" height="32" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="923.0" y="332.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">设备3</text>
+<line x1="966" y1="332" x2="1006" y2="332" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+<text x="978" y="322" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="6.8" font-weight="650" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">高阻</text>
+<line x1="1006" y1="240" x2="1006" y2="334" stroke="#7c3aed" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="1006" y1="286" x2="1062" y2="286" stroke="#7c3aed" stroke-width="2.6" stroke-linecap="round"/>
+<text x="1096" y="286" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">总线</text>
+<text x="1001" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">同一时刻只允许一个 OE=1</text>
+<text x="1001" y="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两个同时驱动 = 总线冲突</text>
+<text x="1001" y="446" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">高阻 = 既不驱动 0 也不驱动 1</text>
+<text x="1001" y="470" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CPU 数据总线 / 寄存器堆的共享读写线</text>
+<text x="1001" y="510" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出端选谁上总线，全靠 OE 互斥</text>
+<text x="88" y="566" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：译码器 1 根地址→1 根独热线；MUX n 根数据→1 根；三态 1 根线分时给多个设备（同一时刻只准一个说话）</text>
+</svg>
