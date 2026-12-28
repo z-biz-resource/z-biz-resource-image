@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CMOS 反相器：互补对永远只通一半，稳态几乎不耗电</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">上拉 PMOS + 下拉 NMOS，栅极连在一起作输入；输入 0 时只有 P 通，输入 1 时只有 N 通，VDD 到 GND 没有稳态直通路径</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CMOS 反相器结构与两种稳态</text>
+<rect x="70" y="162" width="500" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="300" y1="194" x2="300" y2="218" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="300" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD</text>
+<rect x="232" y="218" width="136" height="56" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="300" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P 管（上拉）</text>
+<text x="300" y="264" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入 0 时导通</text>
+<line x1="300" y1="274" x2="300" y2="324" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="300" cy="324" r="4" fill="#2563eb" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="300" y1="324" x2="470" y2="324" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="486" y="330" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<rect x="232" y="324" width="136" height="56" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="300" y="348" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">N 管（下拉）</text>
+<text x="300" y="370" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入 1 时导通</text>
+<line x1="300" y1="380" x2="300" y2="416" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300" y1="416" x2="300" y2="426" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="286" y1="426" x2="314" y2="426" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="291" y1="433" x2="309" y2="433" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="296" y1="440" x2="304" y2="440" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="232" y1="246" x2="190" y2="246" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="190" y1="246" x2="190" y2="352" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="190" y1="352" x2="232" y2="352" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="190" y1="300" x2="150" y2="300" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="138" y="306" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN</text>
+<circle cx="190" cy="300" r="3.5" fill="#0f172a" stroke="#0f172a" stroke-width="2.2"/>
+<text x="360" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两管栅极共用输入</text>
+<rect x="600" y="162" width="560" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="624" y="192" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两种稳态：永远只通一半</text>
+<text x="624" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入</text>
+<text x="704" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">P 管</text>
+<text x="800" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">N 管</text>
+<text x="892" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出</text>
+<text x="980" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="700" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD→GND 直通</text>
+<line x1="624" y1="234" x2="1136" y2="234" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<rect x="616" y="238" width="528" height="58" rx="9" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+<text x="624" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="500" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<text x="704" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">通</text>
+<text x="800" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">断</text>
+<text x="892" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<text x="980" y="272" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="500" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">无</text>
+<rect x="616" y="312" width="528" height="58" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+<text x="624" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="500" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<text x="704" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">断</text>
+<text x="800" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">通</text>
+<text x="892" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<text x="980" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="500" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">无</text>
+<text x="624" y="426" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">有效低/高输入下，理想静态无直通电流；实际仍有亚阈值/栅极/结漏电</text>
+<text x="624" y="448" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.7" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入停在中间电压时两管同时导通 → 短路电流</text>
+<rect x="70" y="482" width="1060" height="70" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="94" y="508" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价 1 宽比：空穴迁移率约为电子 1/2~1/3 → P 管宽度要做 2~3 倍，有效面积约 3~4 倍最小管，输入电容也随之增大</text>
+<text x="94" y="534" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价 2 短路：翻转过渡期两管同时导通（crowbar），边沿越缓浪费越多；工程上把边沿做陡，使其只占动态功耗约 10%</text>
+</svg>
