@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 是万能门：只用 NAND 就能拼出 NOT、AND、OR、XOR</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">把 NAND 的输入并接得到 NOT；再接一级反相得到 AND；输入先取反再 NAND 得到 OR（德摩根）；层层组合可拼任何布尔函数</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用 NAND 搭建其他门（成本：NOT=1、AND=2、OR=3、XOR=4 个 NAND）</text>
+<rect x="68" y="160" width="1064" height="70" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="88" y="189" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOT A = (A·A)&#x27;</text>
+<text x="88" y="213" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A 并接两输入</text>
+<polygon points="450.0,177.0 496.0,195.0 450.0,213.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="500" cy="195" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="468" y="199" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND</text>
+<line x1="406" y1="183" x2="450" y2="183" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="406" y1="207" x2="450" y2="207" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="406" y1="183" x2="406" y2="207" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1010" y="179" width="104" height="32" rx="9" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1062" y="199" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1 个 NAND</text>
+<rect x="68" y="238" width="1064" height="70" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+<text x="88" y="267" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">AND = NOT(NAND)</text>
+<text x="88" y="291" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 后接一个反相</text>
+<polygon points="430.0,255.0 480.0,273.0 430.0,291.0" fill="#ffffff" stroke="#059669" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="277" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.0" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND</text>
+<polygon points="535.0,255.0 573.0,273.0 535.0,291.0" fill="#ffffff" stroke="#059669" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="577" cy="273" r="4" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<line x1="484" y1="273" x2="535" y2="273" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="406" y1="261" x2="430" y2="261" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="406" y1="285" x2="430" y2="285" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="1010" y="257" width="104" height="32" rx="9" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="1062" y="277" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">2 个 NAND</text>
+<rect x="68" y="316" width="1064" height="70" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+<text x="88" y="345" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OR = NAND(A&#x27;,B&#x27;)</text>
+<text x="88" y="369" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两输入各先取反（德摩根）</text>
+<polygon points="430.0,335.0 466.0,351.0 430.0,367.0" fill="#ffffff" stroke="#d97706" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="470" cy="351" r="4" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<line x1="406" y1="341" x2="430" y2="341" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="430.0,355.0 466.0,369.0 430.0,383.0" fill="#ffffff" stroke="#d97706" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="470" cy="369" r="4" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<polygon points="508.0,333.0 558.0,351.0 508.0,369.0" fill="#ffffff" stroke="#d97706" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="528" y="355" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.0" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND</text>
+<line x1="474" y1="341" x2="508" y2="339" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="474" y1="369" x2="508" y2="363" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="1010" y="335" width="104" height="32" rx="9" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="1062" y="355" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">3 个 NAND</text>
+<rect x="68" y="394" width="1064" height="70" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+<text x="88" y="423" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">XOR = 4 个 NAND</text>
+<text x="88" y="447" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">共享 NAND(A,B) 子项</text>
+<polygon points="430.0,415.0 464.0,429.0 430.0,443.0" fill="#ffffff" stroke="#dc2626" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="414" y1="423" x2="430" y2="423" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="488.0,415.0 522.0,429.0 488.0,443.0" fill="#ffffff" stroke="#dc2626" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="472" y1="423" x2="488" y2="423" stroke="#0f172a" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="546.0,415.0 580.0,429.0 546.0,443.0" fill="#ffffff" stroke="#dc2626" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="604.0,415.0 638.0,429.0 604.0,443.0" fill="#ffffff" stroke="#dc2626" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="662" y="433" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">→ 4 个 NAND 组成 XOR</text>
+<rect x="1010" y="413" width="104" height="32" rx="9" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="1062" y="433" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 个 NAND</text>
+<text x="88" y="486" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.7" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 单独就能表示任何布尔函数（函数完备）；NOR 同理（对偶）。AND/OR 单独不行——缺“非”</text>
+<text x="88" y="514" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注意：并非所有“带非”的门都完备，例如只有 NOT 或只有 XNOR 都不行；NAND/NOR 是完备的</text>
+<text x="88" y="542" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">工程含义：标准单元库和综合工具爱用 NAND/NOR——原生门 + 万能性，双料便宜</text>
+</svg>
