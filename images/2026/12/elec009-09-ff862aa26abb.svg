@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ROM 家族演进：从工厂掩膜到可反复电擦写</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可编程性越来越强，擦除粒度从“整片”走向“扇区/块”；Flash 是当前大容量非易失存储的主力</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ROM 家族的五个阶段</text>
+<rect x="66" y="188" width="196" height="250" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="66" y="188" width="196" height="44" rx="14" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<rect x="66" y="210" width="196" height="22" rx="0" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<text x="164" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Mask ROM</text>
+<text x="164" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">编程方式</text>
+<text x="164" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">出厂掩膜固定</text>
+<text x="164" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">擦除</text>
+<text x="164" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">不可改</text>
+<text x="164" y="398" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">成本最低，但灵活性为零</text>
+<line x1="262" y1="312" x2="282" y2="312" stroke="#64748b" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="282.0,312.0 271.0,317.2 271.0,306.8" fill="#64748b"/>
+<rect x="282" y="188" width="196" height="250" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<rect x="282" y="188" width="196" height="44" rx="14" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<rect x="282" y="210" width="196" height="22" rx="0" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="380" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PROM</text>
+<text x="380" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">编程方式</text>
+<text x="380" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用户一次写入</text>
+<text x="380" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">擦除</text>
+<text x="380" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">熔丝 / 反熔丝</text>
+<text x="380" y="398" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">写一次就永久固定</text>
+<line x1="478" y1="312" x2="498" y2="312" stroke="#64748b" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="498.0,312.0 487.0,317.2 487.0,306.8" fill="#64748b"/>
+<rect x="498" y="188" width="196" height="250" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="498" y="188" width="196" height="44" rx="14" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="498" y="210" width="196" height="22" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="596" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EPROM</text>
+<text x="596" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">编程方式</text>
+<text x="596" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">紫外线擦除整片</text>
+<text x="596" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">擦除</text>
+<text x="596" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">约 20 分钟 UV</text>
+<text x="596" y="398" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可重写，但需要专用擦除设</text>
+<text x="596" y="414" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">备</text>
+<line x1="694" y1="312" x2="714" y2="312" stroke="#64748b" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="714.0,312.0 703.0,317.2 703.0,306.8" fill="#64748b"/>
+<rect x="714" y="188" width="196" height="250" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<rect x="714" y="188" width="196" height="44" rx="14" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<rect x="714" y="210" width="196" height="22" rx="0" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="812" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EEPROM</text>
+<text x="812" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">编程方式</text>
+<text x="812" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电信号擦除</text>
+<text x="812" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">擦除</text>
+<text x="812" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">按字节擦写</text>
+<text x="812" y="398" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">无需拆下，常用于配置参数</text>
+<line x1="910" y1="312" x2="930" y2="312" stroke="#64748b" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="930.0,312.0 919.0,317.2 919.0,306.8" fill="#64748b"/>
+<rect x="930" y="188" width="196" height="250" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="930" y="188" width="196" height="44" rx="14" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<rect x="930" y="210" width="196" height="22" rx="0" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1028" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Flash</text>
+<text x="1028" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">编程方式</text>
+<text x="1028" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电擦除，块为单位</text>
+<text x="1028" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">擦除</text>
+<text x="1028" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块擦 / 页读写</text>
+<text x="1028" y="398" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">高密度、低成本，SSD/</text>
+<text x="1028" y="414" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">U 盘核心</text>
+<polyline points="70.0,466.0 1120.0,466.0" fill="none" stroke="#059669" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1120.0,466.0 1109.0,471.2 1109.0,460.8" fill="#059669"/>
+<text x="1120" y="490" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可编程性 / 反复擦写能力 →</text>
+<text x="88" y="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.0" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关键转折：EEPROM 按字节电擦写 → Flash 改为按块擦除，省掉了每个单元的擦除晶体管，集成度大幅提升</text>
+<text x="88" y="556" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">注意：Flash 写之前必须先擦除整块，不能像 RAM 一样直接覆盖 → 引出 FTL、GC、磨损均衡</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：Mask→PROM→EPROM→EEPROM→Flash；演进主线=可重写 + 电擦除 + 高密度</text>
+</svg>
