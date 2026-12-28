@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">BJT 结构：N-P-N 三层三明治，用基极小电流控制集电极大电流</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">发射极重掺杂、基极极薄、集电极面积大；BE 正偏注入电子，BC 反偏把电子扫走 → Ic = β·Ib</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NPN 晶体管结构与载流子输运</text>
+<rect x="180" y="206" width="620" height="190" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<rect x="180" y="206" width="180" height="190" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="360" y="206" width="100" height="190" rx="0" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<rect x="460" y="206" width="340" height="190" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="270" y="236" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">发射极 E（N⁺）</text>
+<text x="410" y="236" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">基区 B（P）</text>
+<text x="630" y="236" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">集电极 C（N）</text>
+<text x="270" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">重掺杂，电子多</text>
+<text x="410" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">极薄（关键）</text>
+<text x="630" y="262" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">面积大，反偏收集</text>
+<line x1="200" y1="300" x2="560" y2="300" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="560.0,300.0 549.0,305.2 549.0,294.8" fill="#2563eb"/>
+<line x1="200" y1="320" x2="560" y2="320" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="560.0,320.0 549.0,325.2 549.0,314.8" fill="#2563eb"/>
+<line x1="200" y1="340" x2="560" y2="340" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="560.0,340.0 549.0,345.2 549.0,334.8" fill="#2563eb"/>
+<line x1="200" y1="360" x2="560" y2="360" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="560.0,360.0 549.0,365.2 549.0,354.8" fill="#2563eb"/>
+<line x1="200" y1="380" x2="560" y2="380" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="560.0,380.0 549.0,385.2 549.0,374.8" fill="#2563eb"/>
+<text x="380" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电子流（发射极 → 基极 → 集电极）</text>
+<text x="480" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">少量电子在基区复合 → 形成基极电流 Ib</text>
+<line x1="180" y1="300" x2="110" y2="300" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="110" cy="300" r="5" fill="#2563eb" stroke="#0f172a" stroke-width="2.2"/>
+<text x="88" y="326" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">E</text>
+<line x1="410" y1="206" x2="410" y2="140" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="410" cy="140" r="5" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<text x="430" y="150" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B</text>
+<line x1="800" y1="300" x2="870" y2="300" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="870" cy="300" r="5" fill="#d97706" stroke="#0f172a" stroke-width="2.2"/>
+<text x="892" y="306" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C</text>
+<rect x="860" y="150" width="310" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="880" y="180" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">工作条件与三幕</text>
+<text x="880" y="208" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① 发射：BE 正偏</text>
+<text x="880" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">基极 ~0.7V，电子大量注入基区</text>
+<text x="880" y="274" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② 穿越：基区极薄</text>
+<text x="880" y="294" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">99% 电子不复合，直达集电结</text>
+<text x="880" y="340" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">③ 收集：BC 反偏</text>
+<text x="880" y="360" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">高电压把电子全部扫到集电极</text>
+<rect x="880" y="400" width="270" height="44" rx="9" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
+<text x="1015" y="427" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.2" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ic = β · Ib   β≈50~300</text>
+<text x="88" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">开关模式：截止（BE 不导通，近似断开）↔ 饱和（Ib 足够大，CE 压降约 0.2V，近似闭合）</text>
+<text x="88" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">缺点：导通时需要持续供给基极电流（像一直交“路费”），所以 BJT/TTL 电路静态功耗偏高</text>
+<text x="88" y="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：NPN = 发射极重掺杂 N + 极薄 P 基区 + 大面积 N 集电极；Ib 小、Ic 大，电流放大 β 倍</text>
+</svg>
