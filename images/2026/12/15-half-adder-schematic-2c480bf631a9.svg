@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540" width="1160" height="540">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1160" height="540" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">半加器门级电路：一位二进制相加，产生和 S 与进位 C</text>
+<line x1="60" y1="171" x2="383" y2="171" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="45" y="177" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A</text>
+<line x1="60" y1="375" x2="360" y2="375" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="45" y="381" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">B</text>
+<circle cx="120" cy="171" r="4.2" fill="#2563eb"/>
+<polyline points="120,171 120,350 360,350" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="235" cy="375" r="4.2" fill="#2563eb"/>
+<polyline points="235,375 235,197 383,197" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 366,152 Q 406.32,185.0 366,218 Q 425.52,218 462,185.0 Q 425.52,152 366,152 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 357,152 Q 383.28,185.0 357,218" fill="none" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465" y="126" font-size="15" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S = A ⊕ B</text>
+<line x1="462" y1="185.0" x2="600" y2="185.0" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="612" y="191.0" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S（和）</text>
+<path d="M 360,330 L 425.0,330 A 31.0,31.0 0 0 1 425.0,392 L 360,392 Z" fill="#ffffff" stroke="#334155" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="318" font-size="15" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">C = A · B</text>
+<line x1="456" y1="361.0" x2="600" y2="361.0" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="612" y="367.0" font-size="16" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">C（进位）</text>
+<rect x="790" y="322" width="400" height="48" rx="0" fill="#fef9c3" stroke="none" stroke-width="0"/>
+<rect x="790" y="130" width="400" height="48" rx="0" fill="#eff6ff" stroke="#334155" stroke-width="2"/>
+<line x1="790" y1="130" x2="790" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="837.5" y="160.0" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A</text>
+<line x1="885" y1="130" x2="885" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="932.5" y="160.0" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">B</text>
+<line x1="980" y1="130" x2="980" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1032.5" y="160.0" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S</text>
+<line x1="1085" y1="130" x2="1085" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1137.5" y="160.0" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">C</text>
+<line x1="1190" y1="130" x2="1190" y2="370" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="790" y="178" width="400" height="48" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="837.5" y="208.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="932.5" y="208.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="1032.5" y="208.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="1137.5" y="208.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<rect x="790" y="226" width="400" height="48" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="837.5" y="256.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="932.5" y="256.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="1032.5" y="256.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="1137.5" y="256.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<rect x="790" y="274" width="400" height="48" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="837.5" y="304.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="932.5" y="304.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="1032.5" y="304.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="1137.5" y="304.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<rect x="790" y="322" width="400" height="48" rx="0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="837.5" y="352.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="932.5" y="352.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="1032.5" y="352.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">0</text>
+<text x="1137.5" y="352.0" font-size="17" font-weight="400" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">1</text>
+<text x="990" y="420" font-size="18" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S = A ⊕ B</text>
+<text x="990" y="452" font-size="18" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">C = A · B</text>
+<text x="500" y="500" font-size="15" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">半加器：只处理本位 A、B，不接收低位进位</text>
+</svg>
