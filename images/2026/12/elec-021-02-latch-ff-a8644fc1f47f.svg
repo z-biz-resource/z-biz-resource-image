@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">三种电平锁存：SR、门控 D、以及“透明窗口”的真相</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">锁存器没有时钟沿概念：EN=1 整个期间它都透明，D 的每次抖动都直通 Q；EN=0 才冻结</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">从两个把手到一个把手：锁存器家族</text>
+<rect x="64" y="158" width="330" height="322" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="86" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A. NOR 交叉耦合 SR 锁存器</text>
+<rect x="210" y="228" width="96" height="48" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="258.0" y="254.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOR1</text>
+<text x="258.0" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q = R + Q̄&#x27;</text>
+<line x1="306" y1="252" x2="360" y2="252" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="360" cy="252" r="4" fill="#2563eb" stroke="#0f172a" stroke-width="2.2"/>
+<text x="370" y="256" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<rect x="210" y="330" width="96" height="48" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="258.0" y="356.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NOR2</text>
+<text x="258.0" y="370" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q̄ = S + Q&#x27;</text>
+<line x1="306" y1="354" x2="360" y2="354" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="360" cy="354" r="4" fill="#059669" stroke="#0f172a" stroke-width="2.2"/>
+<text x="370" y="358" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q̄</text>
+<line x1="110" y1="242" x2="210" y2="242" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="102" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R</text>
+<line x1="110" y1="364" x2="210" y2="364" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="102" y="368" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S</text>
+<line x1="258" y1="276" x2="258" y2="330" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="258" y1="300" x2="306" y2="300" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="318" y1="354" x2="318" y2="404" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="318" y1="380" x2="326" y2="380" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="326" y1="380" x2="326" y2="252" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="326" y1="252" x2="306" y2="252" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="86" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R/S 同时有效（NOR 版 1,1）→ 禁止态</text>
+<text x="86" y="456" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">两输出同 0；撤销后谁先跳 1 不确定</text>
+<rect x="410" y="158" width="330" height="322" rx="14" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+<text x="432" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">B. 门控 D 锁存器</text>
+<text x="432" y="230" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<line x1="440" y1="226" x2="520" y2="226" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="468" cy="226" r="3" fill="#0f172a" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="468" y1="226" x2="468" y2="272" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="438.0,272.0 506.0,296.0 438.0,320.0" fill="#ffffff" stroke="#059669" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="512" cy="296" r="5" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<line x1="516" y1="296" x2="520" y2="296" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="520" y="204" width="100" height="44" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="570.0" y="228.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">&amp;</text>
+<text x="570.0" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S = D·EN</text>
+<rect x="520" y="274" width="100" height="44" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="570.0" y="298.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.0" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">&amp;</text>
+<text x="570.0" y="310" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R = D&#x27;·EN</text>
+<line x1="620" y1="226" x2="668" y2="226" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="676" y="230" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S&#x27;</text>
+<line x1="620" y1="296" x2="668" y2="296" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="676" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">R&#x27;</text>
+<text x="676" y="350" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.2" font-weight="650" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">→ 送 SR 锁存器</text>
+<text x="432" y="404" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EN=1：S/R 由 D 与其反相驱动 → Q 跟随 D</text>
+<text x="432" y="428" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EN=0：两与门输出 0 → 锁存器保持</text>
+<text x="432" y="452" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S/R 永远相反，不可能同时为 1</text>
+<text x="432" y="472" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="7.6" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">（两与门各有一个 EN 引脚，图中省略连线）</text>
+<rect x="756" y="158" width="390" height="322" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="778" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C. 波形：透明窗口照单全收</text>
+<line x1="790" y1="222" x2="1116" y2="222" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="790" y1="282" x2="1116" y2="282" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="790" y1="342" x2="1116" y2="342" stroke="#e2e8f0" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="782" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="750" fill="#d97706" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EN</text>
+<text x="782" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">D</text>
+<text x="782" y="360" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="750" fill="#2563eb" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<line x1="790" y1="262" x2="820" y2="262" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="820" y1="228" x2="1040" y2="228" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="820" y1="262" x2="820" y2="228" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1040" y1="262" x2="1110" y2="262" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1040" y1="228" x2="1040" y2="262" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="790" y1="322" x2="880" y2="322" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="880" y1="288" x2="930" y2="288" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="880" y1="322" x2="880" y2="288" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="930" y1="322" x2="970" y2="322" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="930" y1="288" x2="930" y2="322" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="970" y1="288" x2="1070" y2="288" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="970" y1="322" x2="970" y2="288" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1070" y1="322" x2="1090" y2="322" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1070" y1="288" x2="1070" y2="322" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1090" y1="288" x2="1110" y2="288" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1090" y1="322" x2="1090" y2="288" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="790" y1="382" x2="880" y2="382" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="880" y1="348" x2="930" y2="348" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="880" y1="382" x2="880" y2="348" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="930" y1="382" x2="970" y2="382" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="930" y1="348" x2="930" y2="382" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="970" y1="348" x2="1110" y2="348" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="970" y1="382" x2="970" y2="348" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="820" y1="222" x2="820" y2="388" stroke="#d97706" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="1040" y1="222" x2="1040" y2="388" stroke="#d97706" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="930" y="406" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EN 下降后，D 再变也不影响 Q</text>
+<rect x="778" y="426" width="346" height="38" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+<text x="951" y="450" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">敏感的是“电平”，不是时钟沿</text>
+<text x="88" y="512" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">锁存器：EN=1 期间输入变化直接穿到输出（透明）；EN=0 才保持。它没有采样沿，怕毛刺</text>
+<text x="88" y="540" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">门控 D 在 SR 前加“互斥保护”：S=D·EN，R=D&#x27;·EN，杜绝 S=R=1 非法态</text>
+<text x="88" y="574" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：SR → 门控 → D 锁存；电平透明，EN 高时 D 的抖动全部照抄</text>
+</svg>
