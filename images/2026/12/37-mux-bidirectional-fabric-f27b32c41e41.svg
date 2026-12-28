@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 620" width="1180" height="620">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1180" height="620" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">加入反向通道：4 个部件各自通过 MUX 选择来源，实现双向共享互连</text>
+<rect x="50" y="140" width="180" height="90" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2.4"/>
+<text x="140.0" y="191.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 1</text>
+<rect x="50" y="410" width="180" height="90" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2.4"/>
+<text x="140.0" y="461.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 2</text>
+<rect x="950" y="140" width="180" height="90" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2.4"/>
+<text x="1040.0" y="191.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 3</text>
+<rect x="950" y="410" width="180" height="90" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2.4"/>
+<text x="1040.0" y="461.0" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">部件 4</text>
+<rect x="420" y="170" width="340" height="280" rx="12" fill="#fef9c3" stroke="#334155" stroke-width="2.4"/>
+<text x="590" y="220" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">MUX 交换网络</text>
+<text x="590" y="248" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">每个目的端口前各有一个 MUX</text>
+<text x="590" y="300" font-size="15" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">4 路输入 → 4 个 MUX → 4 路输出</text>
+<text x="590" y="330" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">每个输出都接到其余 3 个 MUX 输入端</text>
+<text x="590" y="356" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S1~S4 分别决定各部件“听谁说”</text>
+<text x="590" y="386" font-size="13" font-weight="400" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">同一对端口同一时刻只能单向传</text>
+<text x="590" y="414" font-size="13" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">→ 半双工（收发分时）</text>
+<line x1="228.14590567055143" y1="183.80694806488074" x2="418.14590567055143" y2="223.80694806488074" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="421.85409432944857" y1="206.19305193511926" x2="231.85409432944857" y2="166.19305193511926" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<line x1="231.85409432944857" y1="453.8069480648807" x2="421.85409432944857" y2="413.8069480648807" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="418.14590567055143" y1="396.1930519351193" x2="228.14590567055143" y2="436.1930519351193" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<line x1="751.7650452162436" y1="223.8252260812183" x2="951.7650452162436" y2="183.8252260812183" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="948.2349547837564" y1="166.1747739187817" x2="748.2349547837564" y2="206.1747739187817" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<line x1="748.2349547837564" y1="413.82522608121826" x2="948.2349547837564" y2="453.82522608121826" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+<line x1="951.7650452162436" y1="436.17477391878174" x2="751.7650452162436" y2="396.17477391878174" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="590" y="565" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">蓝色箭头：发送数据进入交换网络；绿色箭头：MUX 选通后的数据送到目的部件</text>
+</svg>
