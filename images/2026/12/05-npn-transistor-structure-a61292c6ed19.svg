@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" width="1000" height="570">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1000" height="570" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">NPN 型三极管：三层半导体、两个 PN 结</text>
+<rect x="360" y="95" width="260" height="110" rx="6" fill="#dbeafe" stroke="#334155" stroke-width="2.4"/>
+<text x="490.0" y="157" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">N 型（集电极区）</text>
+<rect x="360" y="205" width="260" height="105" rx="6" fill="#fee2e2" stroke="#334155" stroke-width="2.4"/>
+<text x="490.0" y="263" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">P 型（基极区）</text>
+<rect x="360" y="310" width="260" height="110" rx="6" fill="#dbeafe" stroke="#334155" stroke-width="2.4"/>
+<text x="490.0" y="372" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">N 型（发射极区）</text>
+<line x1="490.0" y1="95" x2="490.0" y2="68" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<text x="490.0" y="58" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">C 集电极</text>
+<polyline points="360,257 220,162 220,162" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="195" y="170" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">B 基极</text>
+<line x1="490.0" y1="420" x2="490.0" y2="455" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<text x="490.0" y="482" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">E 发射极</text>
+<polyline points="490.0,68 720,68 720,238" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="720,252 720,465 490.0,465" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="680" y1="238" x2="760" y2="238" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="695" y1="252" x2="745" y2="252" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+<text x="790" y="235" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">+</text>
+<text x="790" y="270" font-size="18" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">−</text>
+<text x="840" y="255" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">V_CE</text>
+<text x="835" y="360" font-size="14" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">发射结正偏</text>
+<text x="835" y="385" font-size="14" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">集电结反偏</text>
+<text x="835" y="410" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">→ 放大 / 导通</text>
+<text x="500" y="530" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">NPN：基极电流 I_B 控制集电极—发射极电流 I_C；E 极箭头向外</text>
+</svg>
