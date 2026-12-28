@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">垃圾回收与磨损均衡：把有效页搬走，再把块擦干净</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">GC：选一个含无效页的块，把有效页复制到新块，然后整块擦除；磨损均衡：优先使用擦写次数最少的块</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="542" height="360" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">垃圾回收 GC（Garbage Collection）</text>
+<rect x="614" y="118" width="542" height="360" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="628" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="644" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">磨损均衡（Wear Leveling）</text>
+<rect x="74" y="200" width="224" height="74" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="86" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 A：有效页 + 无效页</text>
+<rect x="84.0" y="210" width="30.0" height="54" rx="4" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+<rect x="118.0" y="210" width="30.0" height="54" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+<rect x="152.0" y="210" width="30.0" height="54" rx="4" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+<rect x="186.0" y="210" width="30.0" height="54" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+<rect x="220.0" y="210" width="30.0" height="54" rx="4" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+<rect x="254.0" y="210" width="30.0" height="54" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+<rect x="360" y="200" width="180" height="74" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="372" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">空闲块 B</text>
+<rect x="370.0" y="210" width="22.666666666666668" height="54" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="396.6666666666667" y="210" width="22.666666666666668" height="54" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="423.3333333333333" y="210" width="22.666666666666668" height="54" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="450.0" y="210" width="22.666666666666668" height="54" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="476.6666666666667" y="210" width="22.666666666666668" height="54" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="503.33333333333337" y="210" width="22.666666666666668" height="54" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="300" y1="240" x2="358" y2="240" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="358.0,240.0 347.0,245.2 347.0,234.8" fill="#059669"/>
+<text x="330" y="222" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">复制有效页</text>
+<line x1="450" y1="278" x2="450" y2="320" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="450.0,320.0 444.8,309.0 455.2,309.0" fill="#dc2626"/>
+<text x="520" y="302" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">擦除块 A → 变回空闲</text>
+<rect x="74" y="326" width="224" height="74" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="186" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 A：已擦除，全空</text>
+<text x="74" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">触发：空闲块不足 / 无效页比例过高</text>
+<text x="74" y="456" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">代价：复制有效页带来写放大（写 1B 可能实际写多倍）</text>
+<text x="650" y="196" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块的擦写次数（寿命有限，通常几千~几万次）</text>
+<text x="654" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 0</text>
+<rect x="700" y="226" width="220" height="24" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="700" y="226" width="198.0" height="24" rx="5" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="934" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">900</text>
+<text x="654" y="280" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 1</text>
+<rect x="700" y="268" width="220" height="24" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="700" y="268" width="26.4" height="24" rx="5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="934" y="280" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">120</text>
+<text x="654" y="322" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 2</text>
+<rect x="700" y="310" width="220" height="24" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="700" y="310" width="215.6" height="24" rx="5" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="934" y="322" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">980</text>
+<text x="654" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 3</text>
+<rect x="700" y="352" width="220" height="24" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="700" y="352" width="33.0" height="24" rx="5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="934" y="364" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">150</text>
+<rect x="650" y="406" width="470" height="52" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="885" y="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">下一次写入优先选块 1 / 块 3 → 摊平磨损</text>
+<text x="88" y="506" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">动态磨损均衡：分配新块时选擦写次数最少的；静态磨损均衡：主动把冷数据搬到次数多的块，让老块也参与轮换</text>
+<text x="88" y="532" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">没有 GC 就没有空闲块；没有磨损均衡，少数块会被反复擦写提前报废</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：GC=搬有效页再擦块；磨损均衡=挑擦写次数少的块；两者共同导致写放大</text>
+</svg>
