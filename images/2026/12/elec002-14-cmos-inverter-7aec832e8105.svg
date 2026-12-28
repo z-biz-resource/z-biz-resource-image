@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="1000" height="550">
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+<marker id="ap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1000" height="550" fill="#ffffff"/>
+<text x="34" y="38" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">CMOS 反相器：PMOS 上拉 + NMOS 下拉</text>
+<text x="34" y="64" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">输入低电平时 PMOS 导通输出高；输入高电平时 NMOS 导通输出低；稳态无直流通路，静态功耗极低</text>
+<rect x="40" y="95" width="550" height="430" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="315" y="125" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">互补对结构</text>
+<line x1="160" y1="185" x2="460" y2="185" stroke="#dc2626" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<text x="310" y="170" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">V_DD</text>
+<rect x="245" y="210" width="130" height="90" rx="12" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="310" y="242" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">PMOS（上拉）</text>
+<text x="310" y="268" font-size="12" font-weight="500" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">栅极低 → 导通</text>
+<rect x="245" y="350" width="130" height="90" rx="12" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="310" y="382" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">NMOS（下拉）</text>
+<text x="310" y="408" font-size="12" font-weight="500" fill="#334155" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">栅极高 → 导通</text>
+<line x1="310" y1="185" x2="310" y2="210" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="310" cy="185" r="4" fill="#dc2626" stroke="#dc2626" stroke-width="1"/>
+<line x1="310" y1="300" x2="310" y2="350" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="310" cy="325" r="5" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<line x1="310" y1="325" x2="500" y2="325" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="500" cy="325" r="4" fill="#16a34a" stroke="#16a34a" stroke-width="1"/>
+<text x="505" y="320" font-size="13" font-weight="700" fill="#16a34a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">V_out</text>
+<line x1="310" y1="440" x2="310" y2="480" stroke="#334155" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<line x1="310" y1="480" x2="310" y2="492" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="296" y1="492" x2="324" y2="492" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="301" y1="499" x2="319" y2="499" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="306" y1="506" x2="314" y2="506" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<line x1="120" y1="300" x2="120" y2="325" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="120" cy="300" r="4" fill="#2563eb" stroke="#2563eb" stroke-width="1"/>
+<text x="110" y="290" font-size="13" font-weight="700" fill="#2563eb" text-anchor="end" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">V_in</text>
+<line x1="120" y1="325" x2="205" y2="325" stroke="#334155" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<circle cx="205" cy="325" r="4" fill="#334155" stroke="#334155" stroke-width="1"/>
+<line x1="205" y1="255" x2="205" y2="395" stroke="#334155" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<line x1="205" y1="255" x2="245" y2="255" stroke="#334155" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<line x1="205" y1="395" x2="245" y2="395" stroke="#334155" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<text x="310" y="518" font-size="12.2" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">任一稳态总有一只管子截止，从 VDD 到 GND 无低阻通路</text>
+<rect x="620" y="95" width="340" height="430" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="790" y="125" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">逻辑关系与功耗</text>
+<rect x="660" y="160" width="260" height="150" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="660" y1="210" x2="920" y2="210" stroke="#cbd5e1" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+<line x1="660" y1="260" x2="920" y2="260" stroke="#cbd5e1" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+<line x1="790" y1="160" x2="790" y2="310" stroke="#cbd5e1" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+<text x="725" y="192" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">V_in</text>
+<text x="855" y="192" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">V_out</text>
+<text x="725" y="242" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">低（0）</text>
+<text x="855" y="242" font-size="13.5" font-weight="700" fill="#16a34a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">高（1）</text>
+<text x="725" y="292" font-size="13" font-weight="600" fill="#dc2626" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">高（1）</text>
+<text x="855" y="292" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">低（0）</text>
+<text x="650" y="360" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">动态功耗：</text>
+<text x="650" y="385" font-size="13.2" font-weight="600" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">P_dyn = α · C_L · V_DD² · f</text>
+<text x="650" y="425" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">互补优势：</text>
+<text x="650" y="450" font-size="12.5" font-weight="500" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">• 输出轨到轨（0 ~ V_DD）</text>
+<text x="650" y="474" font-size="12.5" font-weight="500" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">• 稳态几乎无静态电流</text>
+<text x="650" y="498" font-size="12.5" font-weight="500" fill="#334155" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Heiti SC',sans-serif">• 噪声容限高、易于级联</text>
+</svg>
