@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">光刻：把电路“印”在硅片上的工业</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">光刻的本质是照相缩印：光穿过掩膜照到涂了光刻胶的硅片上，把图形转移到晶圆，再刻蚀/注入；一颗芯片要循环几十层</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">光刻与图形转移流程（截面示意）</text>
+<rect x="72" y="168" width="190" height="214" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="167" y="194" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① 涂胶</text>
+<rect x="94" y="300" width="146" height="34" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<rect x="94" y="278" width="146" height="20" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+<text x="167" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">硅片表面旋涂光刻胶</text>
+<line x1="262" y1="280" x2="286" y2="280" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="286.0,280.0 275.0,285.2 275.0,274.8" fill="#0f172a"/>
+<rect x="286" y="168" width="190" height="214" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<text x="381" y="194" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② 曝光</text>
+<rect x="308" y="300" width="146" height="34" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<rect x="308" y="278" width="146" height="20" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+<rect x="320" y="238" width="122" height="12" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+<line x1="332" y1="216" x2="332" y2="236" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="356" y1="216" x2="356" y2="236" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="380" y1="216" x2="380" y2="236" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="404" y1="216" x2="404" y2="236" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="428" y1="216" x2="428" y2="236" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<text x="381" y="222" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.0" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">UV / EUV</text>
+<text x="381" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">紫外光透过掩膜照射</text>
+<line x1="476" y1="280" x2="500" y2="280" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="500.0,280.0 489.0,285.2 489.0,274.8" fill="#0f172a"/>
+<rect x="500" y="168" width="190" height="214" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="595" y="194" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">③ 显影</text>
+<rect x="522" y="300" width="146" height="34" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<rect x="534" y="278" width="36" height="20" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+<rect x="586" y="278" width="22" height="20" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+<rect x="628" y="278" width="28" height="20" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+<text x="595" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">曝光/未曝光区被溶解，</text>
+<text x="595" y="370" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">图形显现</text>
+<line x1="690" y1="280" x2="714" y2="280" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="714.0,280.0 703.0,285.2 703.0,274.8" fill="#0f172a"/>
+<rect x="714" y="168" width="190" height="214" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.6"/>
+<text x="809" y="194" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">④ 刻蚀/注入</text>
+<rect x="736" y="300" width="146" height="34" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<rect x="748" y="296" width="36" height="20" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.0"/>
+<rect x="748" y="278" width="36" height="18" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+<rect x="800" y="296" width="22" height="20" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.0"/>
+<rect x="800" y="278" width="22" height="18" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+<rect x="842" y="296" width="28" height="20" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.0"/>
+<rect x="842" y="278" width="28" height="18" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.1"/>
+<text x="809" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">按胶图形刻蚀或掺杂</text>
+<line x1="904" y1="280" x2="928" y2="280" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="928.0,280.0 917.0,285.2 917.0,274.8" fill="#0f172a"/>
+<rect x="928" y="168" width="190" height="214" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<text x="1023" y="194" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">⑤ 去胶</text>
+<rect x="950" y="300" width="146" height="34" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<rect x="962" y="296" width="36" height="20" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.0"/>
+<rect x="1014" y="296" width="22" height="20" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.0"/>
+<rect x="1056" y="296" width="28" height="20" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.0"/>
+<text x="1023" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">洗掉光刻胶，进入下一层</text>
+<rect x="72" y="404" width="1056" height="62" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="94" y="430" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">分辨率公式：CD ≈ k₁ · λ / NA（k₁ 工艺因子，NA 数值孔径）；λ 越小、NA 越大，能印的线宽越细</text>
+<text x="94" y="454" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">光源演进：g 线 436nm → i 线 365nm → DUV 248/193nm → EUV 13.5nm；制程节点名 ≠ 光波长或真实线宽</text>
+<text x="80" y="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一颗芯片 = 几十层“薄膜沉积 + 光刻 + 刻蚀/注入”的循环；EDA 负责把几十亿晶体管自动“编译”成版图</text>
+<text x="80" y="532" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">光刻机（尤其 EUV）是半导体工业最贵、最复杂的设备，也是摩尔定律持续推进的关键瓶颈</text>
+</svg>
