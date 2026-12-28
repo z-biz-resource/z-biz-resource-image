@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DRAM 访问时序：先开行，再读列，最后预充电</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一次访问 = ACT（开行）→ tRCD → READ → tCL → 数据；行未命中还要 tRP 预充电后才能再开新行</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DRAM 读时序（行未命中 vs 行命中）</text>
+<text x="80" y="196" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="700" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<text x="80" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="700" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">命令</text>
+<text x="80" y="388" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="700" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">数据</text>
+<polyline points="150.0,210.0 150.0,182.0 176.0,182.0 176.0,210.0 202.0,210.0 202.0,182.0 228.0,182.0 228.0,210.0 254.0,210.0 254.0,182.0 280.0,182.0 280.0,210.0 306.0,210.0 306.0,182.0 332.0,182.0 332.0,210.0 358.0,210.0 358.0,182.0 384.0,182.0 384.0,210.0 410.0,210.0 410.0,182.0 436.0,182.0 436.0,210.0 462.0,210.0 462.0,182.0 488.0,182.0 488.0,210.0 514.0,210.0 514.0,182.0 540.0,182.0 540.0,210.0 566.0,210.0 566.0,182.0 592.0,182.0 592.0,210.0 618.0,210.0 618.0,182.0 644.0,182.0 644.0,210.0 670.0,210.0 670.0,182.0 696.0,182.0 696.0,210.0 722.0,210.0 722.0,182.0 748.0,182.0 748.0,210.0 774.0,210.0 774.0,182.0 800.0,182.0 800.0,210.0 826.0,210.0 826.0,182.0 852.0,182.0 852.0,210.0 878.0,210.0 878.0,182.0 904.0,182.0 904.0,210.0 930.0,210.0 930.0,182.0 956.0,182.0 956.0,210.0 982.0,210.0 982.0,182.0 1008.0,182.0 1008.0,210.0 1034.0,210.0 1034.0,182.0 1060.0,182.0 1060.0,210.0 1086.0,210.0 1086.0,182.0 1112.0,182.0 1112.0,210.0" fill="none" stroke="#e2e8f0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="170" y="272" width="70" height="40" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="205.0" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">ACT 开行</text>
+<rect x="360" y="272" width="80" height="40" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="400.0" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">READ 读</text>
+<rect x="740" y="272" width="70" height="40" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="775.0" y="292" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">PRE 预充</text>
+<rect x="540" y="366" width="110" height="44" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="595" y="388" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DATA ×8</text>
+<polyline points="240.0,246.0 360.0,246.0" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="360.0,246.0 349.0,251.2 349.0,240.8" fill="#d97706"/>
+<line x1="240" y1="236" x2="240" y2="256" stroke="#d97706" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="360" y1="236" x2="360" y2="256" stroke="#d97706" stroke-width="1.4" stroke-linecap="round"/>
+<text x="300.0" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">tRCD 行到列</text>
+<polyline points="440.0,246.0 540.0,246.0" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="540.0,246.0 529.0,251.2 529.0,240.8" fill="#2563eb"/>
+<line x1="440" y1="236" x2="440" y2="256" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="540" y1="236" x2="540" y2="256" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<text x="490.0" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">tCL 列延迟</text>
+<polyline points="595.0,334.0 740.0,334.0" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="740.0,334.0 729.0,339.2 729.0,328.8" fill="#7c3aed"/>
+<line x1="595" y1="324" x2="595" y2="344" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="740" y1="324" x2="740" y2="344" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<text x="667.5" y="316" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">tRP 预充电（才能开下一行）</text>
+<text x="890" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">行命中：直接 READ，省掉 tRCD 和 tRP</text>
+<rect x="74" y="436" width="1050" height="106" rx="14" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="96" y="464" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.6" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">DDR4-3200 典型：tCL=22、tRCD=22、tRP=22（单位：时钟周期）</text>
+<text x="96" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.9" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">· 行缓冲（Row Buffer）命中：数据在同一行 → 跳过开行/预充，延迟显著降低</text>
+<text x="96" y="518" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.9" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">· 行冲突（Row Miss）：要预充电关闭旧行，再激活新行 → 代价最高；内存控制器会重排请求提高命中率</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：DRAM 时序=ACT → tRCD → READ → tCL → 数据 → tRP → PRE；行命中才快</text>
+</svg>
