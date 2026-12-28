@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">时序图：launch 与 capture，T_clk 必须容下整条路径</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">本沿发出（launch）→ 数据穿过组合逻辑 → 下一个沿被捕获（capture）；中间必须留出 setup 时间</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一次“发数据 → 穿组合逻辑 → 被下一触发器采样”</text>
+<rect x="70" y="160" width="1060" height="250" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="210" y1="218" x2="130" y2="218" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130" y1="196" x2="380" y2="196" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130" y1="218" x2="130" y2="196" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380" y1="218" x2="730" y2="218" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380" y1="196" x2="380" y2="218" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="730" y1="196" x2="980" y2="196" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="730" y1="218" x2="730" y2="196" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+<text x="94" y="224" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CLK</text>
+<line x1="380" y1="196" x2="380" y2="372" stroke="#7c3aed" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="980" y1="196" x2="980" y2="372" stroke="#dc2626" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="380" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="650" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">launch 沿</text>
+<text x="980" y="190" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="650" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">capture 沿</text>
+<line x1="210" y1="282" x2="380" y2="282" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="380" y1="282" x2="440" y2="282" stroke="#2563eb" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="72" y="258" width="1056" height="60" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<line x1="210" y1="282" x2="440" y2="282" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="440" y1="282" x2="440" y2="260" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="440" y1="260" x2="980" y2="260" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+<text x="94" y="276" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Q</text>
+<line x1="210" y1="342" x2="900" y2="342" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="900" y1="342" x2="900" y2="320" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="900" y1="320" x2="1040" y2="320" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<text x="94" y="336" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">数据到</text>
+<rect x="900" y="310" width="80" height="52" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.0"/>
+<text x="940.0" y="380" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T_setup</text>
+<line x1="380" y1="386" x2="440" y2="386" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="380" y1="381" x2="380" y2="391" stroke="#2563eb" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="440" y1="381" x2="440" y2="391" stroke="#2563eb" stroke-width="1.2" stroke-linecap="round"/>
+<text x="410.0" y="378" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T_cq</text>
+<line x1="440" y1="386" x2="900" y2="386" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="440" y1="381" x2="440" y2="391" stroke="#059669" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="900" y1="381" x2="900" y2="391" stroke="#059669" stroke-width="1.2" stroke-linecap="round"/>
+<text x="670.0" y="378" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T_comb</text>
+<line x1="900" y1="386" x2="980" y2="386" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="900" y1="381" x2="900" y2="391" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="980" y1="381" x2="980" y2="391" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+<text x="940.0" y="378" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T_setup</text>
+<text x="88" y="426" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.2" font-weight="800" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">T_clk（一拍）≥ T_cq + T_comb + T_setup</text>
+<text x="88" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">关键路径 = 最慢的 launch→capture 路径；它决定主频上限</text>
+<text x="88" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">流水线 = 在长 T_comb 中插入触发器，把一段切成几段，每段都可塞进更短的 T_clk</text>
+<text x="88" y="524" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">hold 约束是另一条：数据不能变太快（沿后必须保持 T_hold），它与周期无关</text>
+<text x="88" y="554" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：Tclk ≥ Tcq + Tcomb + Tsetup；setup 不够降频可救，hold 不够只能改电路</text>
+</svg>
