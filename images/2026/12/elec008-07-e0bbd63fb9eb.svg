@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">流水线 ADC：每级粗量化 + 放大残差，多级同时处理不同样本</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每级只做 coarse 量化，把残差 ×4 交给下一级；吞吐率高，但需数字对齐与误差校正</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">三级流水线（每级 2 位，合成 6 位）</text>
+<line x1="160" y1="164" x2="910" y2="164" stroke="#7c3aed" stroke-width="2.0" stroke-linecap="round"/>
+<text x="120" y="164" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">粗码字</text>
+<rect x="84" y="188" width="228" height="236" rx="16" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="100" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第 1 级</text>
+<rect x="98" y="274" width="66" height="62" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="131.0" y="305.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S/H</text>
+<line x1="164" y1="305" x2="182" y2="305" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="182.0,305.0 171.0,310.2 171.0,299.8" fill="#0f172a"/>
+<rect x="182" y="264" width="116" height="82" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="240.0" y="295.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MDAC</text>
+<text x="240.0" y="318.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">减子DAC → ×4</text>
+<rect x="182" y="196" width="116" height="44" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="240.0" y="218.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">子 ADC 2位</text>
+<line x1="240" y1="240" x2="240" y2="264" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="240.0,264.0 234.8,253.0 245.2,253.0" fill="#d97706"/>
+<line x1="214" y1="274" x2="214" y2="240" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="214.0,240.0 219.2,251.0 208.8,251.0" fill="#d97706"/>
+<line x1="240" y1="196" x2="240" y2="168" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="240.0,168.0 245.2,179.0 234.8,179.0" fill="#7c3aed"/>
+<text x="110" y="256" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vin</text>
+<line x1="48" y1="305" x2="98" y2="305" stroke="#2563eb" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="98.0,305.0 87.0,310.2 87.0,299.8" fill="#2563eb"/>
+<line x1="302" y1="305" x2="332" y2="305" stroke="#059669" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="332.0,305.0 321.0,310.2 321.0,299.8" fill="#059669"/>
+<text x="317" y="285" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">残差</text>
+<rect x="336" y="188" width="228" height="236" rx="16" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="352" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第 2 级</text>
+<rect x="350" y="274" width="66" height="62" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="383.0" y="305.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S/H</text>
+<line x1="416" y1="305" x2="434" y2="305" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="434.0,305.0 423.0,310.2 423.0,299.8" fill="#0f172a"/>
+<rect x="434" y="264" width="116" height="82" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="492.0" y="295.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MDAC</text>
+<text x="492.0" y="318.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">减子DAC → ×4</text>
+<rect x="434" y="196" width="116" height="44" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="492.0" y="218.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">子 ADC 2位</text>
+<line x1="492" y1="240" x2="492" y2="264" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="492.0,264.0 486.8,253.0 497.2,253.0" fill="#d97706"/>
+<line x1="466" y1="274" x2="466" y2="240" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="466.0,240.0 471.2,251.0 460.8,251.0" fill="#d97706"/>
+<line x1="492" y1="196" x2="492" y2="168" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="492.0,168.0 497.2,179.0 486.8,179.0" fill="#7c3aed"/>
+<line x1="310" y1="305" x2="350" y2="305" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="350.0,305.0 339.0,310.2 339.0,299.8" fill="#0f172a"/>
+<line x1="554" y1="305" x2="584" y2="305" stroke="#059669" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="584.0,305.0 573.0,310.2 573.0,299.8" fill="#059669"/>
+<text x="569" y="285" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">残差</text>
+<rect x="588" y="188" width="228" height="236" rx="16" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="604" y="212" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">第 3 级</text>
+<rect x="602" y="274" width="66" height="62" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="635.0" y="305.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S/H</text>
+<line x1="668" y1="305" x2="686" y2="305" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="686.0,305.0 675.0,310.2 675.0,299.8" fill="#0f172a"/>
+<rect x="686" y="264" width="116" height="82" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="744.0" y="295.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">MDAC</text>
+<text x="744.0" y="318.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">减子DAC → ×4</text>
+<rect x="686" y="196" width="116" height="44" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="744.0" y="218.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">子 ADC 2位</text>
+<line x1="744" y1="240" x2="744" y2="264" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="744.0,264.0 738.8,253.0 749.2,253.0" fill="#d97706"/>
+<line x1="718" y1="274" x2="718" y2="240" stroke="#d97706" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="718.0,240.0 723.2,251.0 712.8,251.0" fill="#d97706"/>
+<line x1="744" y1="196" x2="744" y2="168" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="744.0,168.0 749.2,179.0 738.8,179.0" fill="#7c3aed"/>
+<line x1="562" y1="305" x2="602" y2="305" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+<polygon points="602.0,305.0 591.0,310.2 591.0,299.8" fill="#0f172a"/>
+<line x1="886" y1="164" x2="886" y2="220" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+<rect x="850" y="220" width="250" height="150" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="975.0" y="285.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">数字对齐 + 误差校正</text>
+<text x="975.0" y="308.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">把 3 组 2 位码按延时拼成 6 位</text>
+<text x="975" y="342" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="650" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">各粗码字 → 6 位 OUT</text>
+<text x="975" y="395" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">数字对齐是必须的：后级结果晚到</text>
+<text x="92" y="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每一级工作：子 ADC 粗量化 → 子 DAC 重建 → 从输入减去 → 残差放大 ×4 交给下一级</text>
+<text x="92" y="494" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">三级同时处理不同采样：第1级处理 n+2，第2级处理 n+1，第3级处理 n</text>
+<text x="92" y="526" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">吞吐率 ≈ 每级速度；代价是延迟 N 拍，且必须做数字对齐与冗余位误差校正</text>
+<text x="92" y="556" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.3" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">典型指标：12~16 位、数百 MSPS ~ 几 GSPS；广泛用于通信/视频</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：采样决定“能不能还原”，量化决定“有多精细”，架构决定“速度/精度/功耗”的平衡</text>
+</svg>
