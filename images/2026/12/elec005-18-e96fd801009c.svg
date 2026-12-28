@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect x="0" y="0" width="1200" height="610" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="586" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">采样法消除冒险：等信号稳定后，再用使能/时钟采样</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">组合输出先经历毛刺；把采样脉冲放在稳定窗口，就只取到正确值</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">采样开关与稳定窗口</text>
+<rect x="100" y="160" width="190" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="195.0" y="192.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">组合逻辑</text>
+<line x1="290" y1="192" x2="380" y2="192" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="380.0,192.0 369.0,197.2 369.0,186.8" fill="#0f172a"/>
+<text x="336" y="168" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="400" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">可能有毛刺</text>
+<rect x="380" y="160" width="170" height="64" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="465.0" y="192.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">采样开关/锁存</text>
+<line x1="550" y1="192" x2="650" y2="192" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="650.0,192.0 639.0,197.2 639.0,186.8" fill="#0f172a"/>
+<text x="666" y="192" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">稳定输出</text>
+<line x1="465" y1="264" x2="465" y2="226" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="465.0,226.0 470.2,237.0 459.8,237.0" fill="#059669"/>
+<text x="480" y="250" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">使能 EN（只在稳定后有效）</text>
+<line x1="210" y1="300" x2="1100" y2="300" stroke="#e6ebf1" stroke-width="1.2" stroke-linecap="round"/>
+<polyline points="210.0,350.0 320.0,350.0 320.0,300.0 360.0,300.0 360.0,350.0 400.0,350.0 400.0,300.0 1100.0,300.0" fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="320" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">组合输出</text>
+<text x="100" y="342" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">有毛刺，最终稳定</text>
+<line x1="210" y1="440" x2="1100" y2="440" stroke="#e6ebf1" stroke-width="1.2" stroke-linecap="round"/>
+<polyline points="210.0,440.0 660.0,440.0 660.0,408.0 800.0,408.0 800.0,440.0 1100.0,440.0" fill="none" stroke="#059669" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="424" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EN 采样脉冲</text>
+<text x="730" y="394" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">只在稳定窗口内为 1</text>
+<polyline points="660.0,392.0 660.0,528.0" fill="none" stroke="#059669" stroke-width="1.4" stroke-dasharray="7 6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="800.0,392.0 800.0,528.0" fill="none" stroke="#059669" stroke-width="1.4" stroke-dasharray="7 6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="210" y1="520" x2="1100" y2="520" stroke="#e6ebf1" stroke-width="1.2" stroke-linecap="round"/>
+<polyline points="210.0,520.0 660.0,520.0 660.0,480.0 1100.0,480.0" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">采样输出</text>
+<text x="860" y="458" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">毛刺被丢弃，只取稳定值</text>
+<rect x="44" y="592" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="606" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：采样/寄存器不是消除毛刺本身，而是避开毛刺时刻取值</text>
+</svg>
