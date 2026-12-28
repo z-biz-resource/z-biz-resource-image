@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="1120" height="560" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">显示译码：3 位二进制输入 → 七段字形输出</text>
+<line x1="70" y1="215" x2="250" y2="215" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="55" y="221" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A2</text>
+<line x1="70" y1="255" x2="250" y2="255" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="55" y="261" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A1</text>
+<line x1="70" y1="295" x2="250" y2="295" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+<text x="55" y="301" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A0</text>
+<rect x="250" y="165" width="230" height="190" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2.4"/>
+<text x="365.0" y="256.0" font-size="19" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">3 位→七段</text>
+<text x="365.0" y="280.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">显示译码器</text>
+<line x1="480" y1="195" x2="590" y2="195" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<text x="602" y="200" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">a-</text>
+<line x1="480" y1="219" x2="590" y2="219" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<text x="602" y="224" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">b-</text>
+<line x1="480" y1="243" x2="590" y2="243" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<text x="602" y="248" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">c-</text>
+<line x1="480" y1="267" x2="590" y2="267" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<text x="602" y="272" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">d-</text>
+<line x1="480" y1="291" x2="590" y2="291" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<text x="602" y="296" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">e-</text>
+<line x1="480" y1="315" x2="590" y2="315" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<text x="602" y="320" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">f-</text>
+<line x1="480" y1="339" x2="590" y2="339" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+<text x="602" y="344" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">g-</text>
+<line x1="640" y1="270" x2="705" y2="285" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-gray)" stroke-dasharray="6 4"/>
+<text x="672" y="245" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">段选</text>
+<rect x="710" y="95" width="330" height="340" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2.4"/>
+<text x="875" y="135" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">七段数码管（显示 5）</text>
+<line x1="790" y1="185" x2="920" y2="185" stroke="#dc2626" stroke-width="18" stroke-linecap="round"/>
+<text x="855.0" y="189.0" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">a</text>
+<line x1="935" y1="205" x2="935" y2="290" stroke="#e2e8f0" stroke-width="18" stroke-linecap="round"/>
+<text x="983.0" y="251.5" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">b</text>
+<line x1="935" y1="310" x2="935" y2="395" stroke="#dc2626" stroke-width="18" stroke-linecap="round"/>
+<text x="983.0" y="356.5" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">c</text>
+<line x1="790" y1="415" x2="920" y2="415" stroke="#dc2626" stroke-width="18" stroke-linecap="round"/>
+<text x="855.0" y="419.0" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">d</text>
+<line x1="765" y1="310" x2="765" y2="395" stroke="#e2e8f0" stroke-width="18" stroke-linecap="round"/>
+<text x="717.0" y="356.5" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">e</text>
+<line x1="765" y1="205" x2="765" y2="290" stroke="#dc2626" stroke-width="18" stroke-linecap="round"/>
+<text x="717.0" y="251.5" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">f</text>
+<line x1="790" y1="300" x2="920" y2="300" stroke="#dc2626" stroke-width="18" stroke-linecap="round"/>
+<text x="855.0" y="304.0" font-size="12" font-weight="600" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">g</text>
+<text x="320" y="430" font-size="16" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">输入 101（十进制 5）</text>
+<text x="320" y="462" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">a、f、g、c、d 段点亮</text>
+<text x="560" y="510" font-size="15" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">译码器把“编码”翻译成“哪些段亮”，本质是组合逻辑映射</text>
+</svg>
