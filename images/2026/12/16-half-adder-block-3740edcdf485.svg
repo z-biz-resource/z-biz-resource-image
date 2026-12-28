@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+<rect width="840" height="420" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">半加器方框符号</text>
+<rect x="270" y="130" width="300" height="160" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.4"/>
+<text x="420.0" y="206.0" font-size="21" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">半加器</text>
+<text x="420.0" y="230.0" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">Half Adder</text>
+<polyline points="345,130 345,88" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="345" y="74" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">A0</text>
+<circle cx="345" cy="118" r="4.2" fill="#2563eb"/>
+<polyline points="495,130 495,88" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="495" y="74" font-size="17" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">B0</text>
+<circle cx="495" cy="118" r="4.2" fill="#2563eb"/>
+<line x1="355" y1="290" x2="355" y2="345" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="355" y="372" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">C</text>
+<line x1="485" y1="290" x2="485" y2="345" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-green)"/>
+<text x="485" y="372" font-size="18" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">S</text>
+<text x="420" y="405" font-size="15" font-weight="400" fill="#64748b" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">C = A0 · B0，S = A0 ⊕ B0</text>
+</svg>
