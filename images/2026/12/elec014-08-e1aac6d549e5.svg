@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">8 位加法器：两块 4 位加法器首尾相连</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">低 4 位块算出 C4，接到高 4 位块的 CI；进位仍然逐级穿过两块，延迟翻倍到 16 级</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用两个 4 位块拼成 8 位加法器</text>
+<rect x="150" y="190" width="360" height="200" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="330.0" y="280.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位加法器（低 4 位）</text>
+<text x="330.0" y="303.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">A0~A3、B0~B3 进；S0~S3、C4 出</text>
+<rect x="680" y="190" width="360" height="200" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="860.0" y="280.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">4 位加法器（高 4 位）</text>
+<text x="860.0" y="303.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">A4~A7、B4~B7、CI 进；S4~S7、C8 出</text>
+<text x="174" y="236" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入 A[3:0]、B[3:0]</text>
+<text x="704" y="236" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输入 A[7:4]、B[7:4]</text>
+<text x="190" y="428" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S[3:0]</text>
+<text x="720" y="428" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">S[7:4]</text>
+<line x1="510" y1="300" x2="680" y2="300" stroke="#dc2626" stroke-width="3.0" stroke-linecap="round"/>
+<polygon points="680.0,300.0 669.0,305.2 669.0,294.8" fill="#dc2626"/>
+<text x="560" y="284" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C4</text>
+<line x1="1040" y1="300" x2="1080" y2="300" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="1080.0,300.0 1069.0,305.2 1069.0,294.8" fill="#dc2626"/>
+<text x="1088" y="306" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">C8</text>
+<line x1="330" y1="390" x2="330" y2="410" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="860" y1="390" x2="860" y2="410" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="88" y="472" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">拼接规则：位宽翻倍，只需把低位块的进位输出接到高位块的进位输入</text>
+<text x="88" y="502" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">成本：8 位最坏延迟 ≈ 2 × 4 位 = 16 级；位宽越宽，行波越慢</text>
+<text x="88" y="534" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">这就是后文“行波进位延迟灾难”的起点，也是超前进位要解决的问题</text>
+</svg>
