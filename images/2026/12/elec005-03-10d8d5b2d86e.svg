@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect x="0" y="0" width="1200" height="610" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="586" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">74HC148：8 线-3 线优先编码器，输入输出均低有效</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">优先级 Ī7 最高 → Ī0 最低；只编码当前最高优先级的有效输入</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="660" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">74HC148 引脚与功能块</text>
+<text x="74" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">低有效：输入为 0 表示“有请求”；输出为 0 表示该位为 1</text>
+<rect x="260" y="210" width="190" height="240" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="355.0" y="330.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">优先编码器
+74HC148</text>
+<line x1="150" y1="238" x2="260" y2="238" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="136" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī7</text>
+<line x1="150" y1="264" x2="260" y2="264" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="136" y="264" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī6</text>
+<line x1="150" y1="290" x2="260" y2="290" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="136" y="290" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī5</text>
+<line x1="150" y1="316" x2="260" y2="316" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="136" y="316" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī4</text>
+<line x1="150" y1="342" x2="260" y2="342" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="136" y="342" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī3</text>
+<line x1="150" y1="368" x2="260" y2="368" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="136" y="368" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī2</text>
+<line x1="150" y1="394" x2="260" y2="394" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="136" y="394" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī1</text>
+<line x1="150" y1="420" x2="260" y2="420" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="136" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī0</text>
+<circle cx="150" cy="290" r="4.5" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="96" y="290" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī5=0</text>
+<line x1="90" y1="220" x2="260" y2="220" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="78" y="220" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EI</text>
+<line x1="450" y1="270" x2="540" y2="270" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="552" y="270" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ȳ2</text>
+<line x1="450" y1="300" x2="540" y2="300" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="552" y="300" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ȳ1</text>
+<line x1="450" y1="330" x2="540" y2="330" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="552" y="330" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ȳ0</text>
+<line x1="450" y1="380" x2="540" y2="380" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="552" y="380" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">GS</text>
+<line x1="450" y1="410" x2="540" y2="410" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<text x="552" y="410" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EO</text>
+<rect x="470" y="257.0" width="26.82" height="26" rx="13.0" fill="#ecfdf5" stroke="#ecfdf5" stroke-width="1.5"/>
+<text x="483.41" y="270.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="600" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="470" y="287.0" width="26.82" height="26" rx="13.0" fill="#f1f5f9" stroke="#f1f5f9" stroke-width="1.5"/>
+<text x="483.41" y="300.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="600" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">1</text>
+<rect x="470" y="317.0" width="26.82" height="26" rx="13.0" fill="#ecfdf5" stroke="#ecfdf5" stroke-width="1.5"/>
+<text x="483.41" y="330.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="600" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<rect x="470" y="367.0" width="26.82" height="26" rx="13.0" fill="#ecfdf5" stroke="#ecfdf5" stroke-width="1.5"/>
+<text x="483.41" y="380.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="600" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">0</text>
+<text x="74" y="502" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">例：Ī7~Ī6=1，Ī5=0（最低有效位为 5）</text>
+<text x="74" y="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.2" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出 Ȳ2Ȳ1Ȳ0 = 010（低有效编码，反相后为 101=5）</text>
+<rect x="724" y="118" width="432" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="738" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="754" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">优先规则与关键引脚</text>
+<text x="748" y="174" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.2" font-weight="650" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">有效输入（最高优先级） → 输出 Ȳ2Ȳ1Ȳ0</text>
+<rect x="748" y="195" width="382" height="27" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="762" y="209" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī7=0</text>
+<text x="1114" y="209" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">000</text>
+<rect x="748" y="225" width="382" height="27" rx="6" fill="#fbfdff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="762" y="239" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī6=0（Ī7=1）</text>
+<text x="1114" y="239" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">001</text>
+<rect x="748" y="255" width="382" height="27" rx="6" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="762" y="269" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī5=0</text>
+<text x="1114" y="269" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#059669" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">010</text>
+<rect x="748" y="285" width="382" height="27" rx="6" fill="#fbfdff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="762" y="299" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī4=0</text>
+<text x="1114" y="299" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">011</text>
+<rect x="748" y="315" width="382" height="27" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="762" y="329" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī3=0</text>
+<text x="1114" y="329" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">100</text>
+<rect x="748" y="345" width="382" height="27" rx="6" fill="#fbfdff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="762" y="359" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī2=0</text>
+<text x="1114" y="359" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">101</text>
+<rect x="748" y="375" width="382" height="27" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="762" y="389" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī1=0</text>
+<text x="1114" y="389" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">110</text>
+<rect x="748" y="405" width="382" height="27" rx="6" fill="#fbfdff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="762" y="419" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Ī0=0</text>
+<text x="1114" y="419" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">111</text>
+<text x="748" y="470" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">EI=1：禁止编码，所有输出为 1</text>
+<text x="748" y="498" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">GS=0：有有效输入；EO=0：无有效输入</text>
+<text x="748" y="526" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">用途：中断请求排序、键盘扫描等</text>
+<rect x="44" y="586" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：优先编码器不管有多少请求，只输出优先级最高的那个编号</text>
+</svg>
