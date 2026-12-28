@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="606" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 映射策略：直接映射、全相联、组相联</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主存块（Cache Line，通常 64B）怎样放到缓存行：三种方式在命中率、硬件复杂度和冲突之间取舍</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="350" height="360" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">① 直接映射 Direct</text>
+<rect x="410" y="118" width="350" height="360" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="424" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="440" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">② 全相联 Fully Associative</text>
+<rect x="776" y="118" width="380" height="360" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="790" y="136" width="5" height="22" rx="2.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="806" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">③ 组相联 Set-Associative</text>
+<rect x="66" y="188" width="90" height="34" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="111" y="205" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主存块 0</text>
+<line x1="156" y1="205" x2="196" y2="205" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="196.0,205.0 185.0,210.2 185.0,199.8" fill="#2563eb"/>
+<rect x="200" y="188" width="160" height="34" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="280" y="205" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 行 0</text>
+<rect x="66" y="236" width="90" height="34" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="111" y="253" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主存块 1</text>
+<line x1="156" y1="253" x2="196" y2="253" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="196.0,253.0 185.0,258.2 185.0,247.8" fill="#2563eb"/>
+<rect x="200" y="236" width="160" height="34" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="280" y="253" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 行 1</text>
+<rect x="66" y="284" width="90" height="34" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="111" y="301" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主存块 2</text>
+<line x1="156" y1="301" x2="196" y2="301" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="196.0,301.0 185.0,306.2 185.0,295.8" fill="#2563eb"/>
+<rect x="200" y="284" width="160" height="34" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="280" y="301" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 行 2</text>
+<rect x="66" y="332" width="90" height="34" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="111" y="349" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主存块 3</text>
+<line x1="156" y1="349" x2="196" y2="349" stroke="#2563eb" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="196.0,349.0 185.0,354.2 185.0,343.8" fill="#2563eb"/>
+<rect x="200" y="332" width="160" height="34" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="280" y="349" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 行 3</text>
+<text x="66" y="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主存块 i → 只能放缓存行 i mod N</text>
+<text x="66" y="422" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">优点：硬件最简单、查找最快</text>
+<text x="66" y="446" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">缺点：多个块争同一行 → 冲突未命中</text>
+<rect x="430" y="188" width="80" height="34" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="470" y="205" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 0</text>
+<line x1="512" y1="205" x2="560" y2="205" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="560.0,205.0 549.0,210.2 549.0,199.8" fill="#059669"/>
+<rect x="430" y="236" width="80" height="34" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="470" y="253" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 1</text>
+<line x1="512" y1="253" x2="560" y2="253" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="560.0,253.0 549.0,258.2 549.0,247.8" fill="#059669"/>
+<rect x="430" y="284" width="80" height="34" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="470" y="301" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 2</text>
+<line x1="512" y1="301" x2="560" y2="301" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="560.0,301.0 549.0,306.2 549.0,295.8" fill="#059669"/>
+<rect x="430" y="332" width="80" height="34" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="470" y="349" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.2" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">块 3</text>
+<line x1="512" y1="349" x2="560" y2="349" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+<polygon points="560.0,349.0 549.0,354.2 549.0,343.8" fill="#059669"/>
+<rect x="566" y="188" width="170" height="176" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="651" y="214" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 行 0（任意）</text>
+<text x="651" y="258" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 行 1（任意）</text>
+<text x="651" y="302" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 行 2（任意）</text>
+<text x="651" y="346" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Cache 行 3（任意）</text>
+<text x="430" y="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.2" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">主存块可放任意缓存行</text>
+<text x="430" y="422" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">优点：无冲突未命中，命中率高</text>
+<text x="430" y="446" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="400" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">缺点：每次要并行比较所有 tag，成本高</text>
+<text x="900" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">按组划分：块号 mod S → 组号</text>
+<rect x="800" y="206" width="84" height="68" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="842" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">组 0</text>
+<line x1="886" y1="240" x2="916" y2="240" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="916.0,240.0 905.0,245.2 905.0,234.8" fill="#7c3aed"/>
+<rect x="920" y="214" width="44" height="52" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="942" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路</text>
+<rect x="974" y="214" width="44" height="52" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="996" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路</text>
+<rect x="1028" y="214" width="44" height="52" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="1050" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路</text>
+<rect x="1082" y="214" width="44" height="52" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="1104" y="240" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路</text>
+<rect x="800" y="294" width="84" height="68" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="842" y="328" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">组 1</text>
+<line x1="886" y1="328" x2="916" y2="328" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="916.0,328.0 905.0,333.2 905.0,322.8" fill="#7c3aed"/>
+<rect x="920" y="302" width="44" height="52" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="942" y="328" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路</text>
+<rect x="974" y="302" width="44" height="52" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="996" y="328" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路</text>
+<rect x="1028" y="302" width="44" height="52" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="1050" y="328" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路</text>
+<rect x="1082" y="302" width="44" height="52" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="1104" y="328" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">路</text>
+<text x="800" y="404" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="650" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">组内任意放（4 路），组间固定</text>
+<text x="800" y="430" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.4" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">权衡：复杂度可控 + 冲突少；L1常用 4/8 路</text>
+<text x="88" y="510" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.8" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">地址拆分：</text>
+<text x="78" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">直接：</text>
+<rect x="126" y="526" width="140.0" height="34" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/>
+<text x="196.0" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Tag</text>
+<rect x="266.0" y="526" width="84.0" height="34" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/>
+<text x="308.0" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Index</text>
+<rect x="350.0" y="526" width="56.0" height="34" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.4"/>
+<text x="378.0" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Offset</text>
+<text x="450" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">全相联：</text>
+<rect x="520" y="526" width="187.5" height="34" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.4"/>
+<text x="613.75" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Tag</text>
+<rect x="707.5" y="526" width="62.5" height="34" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.4"/>
+<text x="738.75" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Offset</text>
+<text x="806" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.6" font-weight="400" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">组相联：</text>
+<rect x="876" y="526" width="126.3157894736842" height="34" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="939.1578947368421" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Tag</text>
+<rect x="1002.3157894736842" y="526" width="63.1578947368421" height="34" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="1033.8947368421052" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Set</text>
+<rect x="1065.4736842105262" y="526" width="50.526315789473685" height="34" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="1090.7368421052631" y="543" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.8" font-weight="400" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Offset</text>
+<rect x="44" y="590" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="604" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.4" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：直接=固定行；全相联=任意行；组相联=先定组再组内任意</text>
+</svg>
