@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect x="0" y="0" width="1200" height="610" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="586" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">扇入与扇出：连接数量的代价</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">扇入看一个门能接几个输入；扇出看一个输出能带几个下级门</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="600" height="440" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">扇入（Fan-in）</text>
+<text x="74" y="171" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一个逻辑门拥有的输入端数量；CMOS 中对应串联晶体管数量</text>
+<rect x="250" y="210" width="200" height="150" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="350.0" y="275.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND</text>
+<text x="350.0" y="298.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="0.8" letter-spacing="0">4 输入</text>
+<line x1="110" y1="238" x2="250" y2="238" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="90" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A0</text>
+<line x1="110" y1="270" x2="250" y2="270" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="90" y="270" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A1</text>
+<line x1="110" y1="302" x2="250" y2="302" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="90" y="302" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A2</text>
+<line x1="110" y1="334" x2="250" y2="334" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<text x="90" y="334" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">A3</text>
+<line x1="450" y1="285" x2="560" y2="285" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="560" cy="285" r="5" fill="#0f172a" stroke="#0f172a" stroke-width="0"/>
+<text x="586" y="285" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Y</text>
+<text x="74" y="404" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">NAND 下拉网络：输入越多 → 串联 NMOS 越多</text>
+<rect x="120" y="420" width="420" height="52" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="330" y="446" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">电阻↑  面积↑  延迟↑  → 最佳扇入 2~4</text>
+<rect x="668" y="118" width="488" height="210" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="682" y="136" width="5" height="22" rx="2.5" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="698" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">扇入的影响</text>
+<circle cx="696" cy="174" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="708" y="174" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.2" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">串联晶体管增多，导通电阻线性增大</text>
+<circle cx="696" cy="208" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="708" y="208" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.2" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">为保持驱动能力，管子宽度 W 需要增大</text>
+<circle cx="696" cy="242" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="708" y="242" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.2" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">寄生电容与 RC 延迟增大，速度下降</text>
+<text x="692" y="288" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">→ 高扇入功能用多级 2~4 输入门组合</text>
+<rect x="668" y="346" width="488" height="212" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="682" y="364" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="698" y="376" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">扇出（Fan-out）</text>
+<text x="698" y="399" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">一个输出能驱动多少同类门的输入</text>
+<rect x="688" y="454" width="76" height="42" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="726.0" y="475.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">驱动</text>
+<line x1="764" y1="475" x2="786" y2="475" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="786" y1="432" x2="786" y2="514" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="786" y1="432" x2="806" y2="432" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="806" y="421" width="46" height="22" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="829" y="433" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">门</text>
+<line x1="786" y1="459" x2="806" y2="459" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="806" y="448" width="46" height="22" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="829" y="460" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">门</text>
+<line x1="786" y1="486" x2="806" y2="486" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="806" y="475" width="46" height="22" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="829" y="487" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">门</text>
+<line x1="786" y1="513" x2="806" y2="513" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="806" y="502" width="46" height="22" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="829" y="514" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">门</text>
+<text x="688" y="536" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">每个输入 ≈ 一个电容负载 C_in</text>
+<circle cx="888" cy="426" r="3.3" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="900" y="426" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.2" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">CMOS 栅极几乎不取直流电流</text>
+<circle cx="888" cy="460" r="3.3" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="900" y="460" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.2" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">扇出典型 &gt; 50</text>
+<circle cx="888" cy="494" r="3.3" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="900" y="494" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.8" font-weight="450" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">限制因素：负载电容 ↑ → 延迟 ↑</text>
+<text x="884" y="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">t_pd ∝ R_on · (C_out + N·C_in)</text>
+<rect x="44" y="576" width="1112" height="28" rx="9" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="600" y="590" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.8" font-weight="650" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">记忆：扇入看“门内串几管”，扇出看“门外带几级”；两者过大都会变慢</text>
+</svg>
