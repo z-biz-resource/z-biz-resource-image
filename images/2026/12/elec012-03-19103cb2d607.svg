@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="28" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">耗尽型上拉：用“常开”晶体管代替电阻，省面积但没省电</text>
+<text x="44" y="80" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">耗尽型 NMOS 的 Vth&lt;0，栅极接源极（Vgs=0）时仍导通，等效大电阻电流源；面积小了，但输出低时电流依然存在</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="452" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="17" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">耗尽型负载 NMOS 反相器（中间站）</text>
+<rect x="70" y="162" width="500" height="310" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<line x1="310" y1="194" x2="310" y2="222" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round"/>
+<text x="310" y="188" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="11" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">VDD</text>
+<rect x="250" y="222" width="120" height="58" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<text x="310" y="246" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">耗尽型 N 管</text>
+<text x="310" y="266" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">Vth&lt;0，栅接源</text>
+<line x1="310" y1="280" x2="310" y2="326" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="310" cy="326" r="4" fill="#2563eb" stroke="#0f172a" stroke-width="2.2"/>
+<line x1="310" y1="326" x2="440" y2="326" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="454" y="332" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">OUT</text>
+<rect x="250" y="326" width="120" height="58" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="310" y="352" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.8" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">增强型 N 管</text>
+<text x="310" y="372" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.4" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0" letter-spacing="0">下拉开关</text>
+<line x1="310" y1="384" x2="310" y2="420" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="310" y1="420" x2="310" y2="430" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="296" y1="430" x2="324" y2="430" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="301" y1="437" x2="319" y2="437" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="306" y1="444" x2="314" y2="444" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+<line x1="250" y1="356" x2="206" y2="356" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+<text x="192" y="362" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.5" font-weight="750" fill="#0f172a" text-anchor="end" dominant-baseline="middle" opacity="1.0" letter-spacing="0">IN</text>
+<line x1="250" y1="252" x2="210" y2="252" stroke="#059669" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="210" y1="252" x2="210" y2="326" stroke="#059669" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="210" y1="326" x2="310" y2="326" stroke="#059669" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="316" y="218" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">栅源短接：Vgs=0 仍导通</text>
+<line x1="334" y1="292" x2="334" y2="312" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="334.0,312.0 328.8,301.0 339.2,301.0" fill="#dc2626"/>
+<text x="350" y="304" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="8.6" font-weight="650" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">始终导通</text>
+<rect x="600" y="162" width="560" height="310" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="622" y="192" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">为什么是“中间站”</text>
+<rect x="622" y="214" width="516" height="62" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.3"/>
+<text x="640" y="238" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">面积更小</text>
+<text x="640" y="260" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">等效电阻大：用一颗小管子代替大电阻，面积省约两个数量级</text>
+<rect x="622" y="294" width="516" height="62" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.3"/>
+<text x="640" y="318" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">静态电流更小</text>
+<text x="640" y="340" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">从 ~mW/门 降到 ~0.1mW/门（教学量级）</text>
+<rect x="622" y="374" width="516" height="62" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="1.3"/>
+<text x="640" y="398" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">但本质没变</text>
+<text x="640" y="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">输出低时 VDD→负载管→下拉管→GND 仍然导通；没有消灭静态功耗</text>
+<text x="88" y="492" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.6" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">历史：Intel 8080 / 8086 / 80286 都使用耗尽型上拉 NMOS（HMOS 工艺）</text>
+<text x="88" y="520" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.4" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">8086 约 2.9 万晶体管、5MHz 时约 1.7W —— 已是 NMOS 路线的最好水平，再堆规模就撞功耗墙</text>
+<text x="88" y="548" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="10.3" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0" letter-spacing="0">规律：稳态“要么上通、要么下通，绝不能上下都通”；耗尽型上拉输出 0 时上下都通 → 违背同一条规律</text>
+</svg>
