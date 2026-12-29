@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">A* 搜索：在 Dijkstra 上再加一个“到终点的估计距离”</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">优先级 f(n) = g(n) + h(n)：g 是已走代价，h 是启发式估计；h 可采纳（不高估）时保证最优解</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">A* 如何在网格里选下一个格子</text>
+<rect x="90" y="180" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="118" y="206" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">f=10</text>
+<rect x="152" y="180" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="180" y="206" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">f=12</text>
+<rect x="214" y="180" width="56" height="52" rx="5" fill="#334155" stroke="#334155" stroke-width="1.0"/>
+<rect x="276" y="180" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="338" y="180" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="400" y="180" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="90" y="234" width="56" height="52" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+<text x="118" y="260" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">S</text>
+<rect x="152" y="234" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="180" y="260" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">f=7</text>
+<rect x="214" y="234" width="56" height="52" rx="5" fill="#334155" stroke="#334155" stroke-width="1.0"/>
+<rect x="276" y="234" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="304" y="260" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">f=7</text>
+<rect x="338" y="234" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="366" y="260" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">f=8</text>
+<rect x="400" y="234" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="90" y="288" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="152" y="288" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="180" y="314" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">f=9</text>
+<rect x="214" y="288" width="56" height="52" rx="5" fill="#334155" stroke="#334155" stroke-width="1.0"/>
+<rect x="276" y="288" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="338" y="288" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+<text x="366" y="314" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">f=9</text>
+<rect x="400" y="288" width="56" height="52" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+<text x="428" y="314" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">G</text>
+<rect x="90" y="342" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="152" y="342" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="214" y="342" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="276" y="342" width="56" height="52" rx="5" fill="#334155" stroke="#334155" stroke-width="1.0"/>
+<rect x="338" y="342" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<rect x="400" y="342" width="56" height="52" rx="5" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="90" y="448" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">深灰 = 障碍物；每格标 f=g+h</text>
+<text x="90" y="476" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">曼哈顿距离 h = |Δx|+|Δy|</text>
+<text x="90" y="502" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">每次从 open 表取 f 最小者扩展</text>
+<rect x="560" y="160" width="570" height="350" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="584" y="188" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.9" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">三种“最短路”搜索的区别</text>
+<rect x="584" y="206" width="520" height="54" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="600" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">BFS</text>
+<text x="690" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">f = 步数（无权重图）</text>
+<text x="690" y="244" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">队列，保证最少步</text>
+<rect x="584" y="272" width="520" height="54" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="600" y="290" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">Dijkstra</text>
+<text x="690" y="290" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">f = g（已走代价）</text>
+<text x="690" y="310" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">优先队列，无启发式</text>
+<rect x="584" y="338" width="520" height="54" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="600" y="356" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">A*</text>
+<text x="690" y="356" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">f = g + h</text>
+<text x="690" y="376" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">优先队列，朝目标偏置</text>
+<rect x="584" y="404" width="520" height="54" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="600" y="422" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">IDA*</text>
+<text x="690" y="422" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">深度限制 + f 阈值</text>
+<text x="690" y="442" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">省内存，可重复搜索</text>
+<text x="584" y="486" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">h 可采纳（h ≤ 真实距离）→ 最优；h 越大越贪心，h=0 退化为 Dijkstra</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：A* = Dijkstra + 启发式 h；f=g+h 选最小；h 不高估才最优，h 设计决定快慢</text>
+</svg>
