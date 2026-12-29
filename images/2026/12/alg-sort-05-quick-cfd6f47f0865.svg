@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">快速排序：选一个基准 pivot，把小的甩到左边、大的甩到右边</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">分区（partition）后 pivot 落到最终位置；递归左右两段。平均 O(n log n)，最坏退化 O(n²)</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#dc2626" stroke="#dc2626" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">以末尾元素为基准的 Lomuto 分区</text>
+<text x="72" y="176" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0">pivot = 5（最后一个）</text>
+<rect x="72" y="194" width="42" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+<text x="93.0" y="212.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="93.0" y="242" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="118" y="194" width="42" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+<text x="139.0" y="212.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">7</text>
+<text x="139.0" y="242" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="164" y="194" width="42" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+<text x="185.0" y="212.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">8</text>
+<text x="185.0" y="242" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="210" y="194" width="42" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+<text x="231.0" y="212.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<text x="231.0" y="242" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="256" y="194" width="42" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+<text x="277.0" y="212.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="277.0" y="242" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="302" y="194" width="42" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+<text x="323.0" y="212.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="323.0" y="242" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<rect x="348" y="194" width="42" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+<text x="369.0" y="212.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">9</text>
+<text x="369.0" y="242" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">6</text>
+<text x="72" y="262" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">从左扫：&lt;5 的换到左边，i 记录边界</text>
+<rect x="72" y="282" width="42" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="93.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="118" y="282" width="42" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="139.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="164" y="282" width="42" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="185.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="210" y="282" width="42" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.4"/>
+<text x="231.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#dc2626" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<rect x="256" y="282" width="42" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="277.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">8</text>
+<rect x="302" y="282" width="42" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="323.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">7</text>
+<rect x="348" y="282" width="42" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="369.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">9</text>
+<text x="72" y="344" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">pivot 归位：左段 [3,2,1] 全 &lt; 5，右段 [8,7,9] 全 &gt; 5</text>
+<text x="420" y="282" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="19.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">→</text>
+<rect x="490" y="282" width="42" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="511.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="536" y="282" width="42" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="557.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="582" y="282" width="42" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="603.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="630" y="282" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.1" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0">5</text>
+<rect x="670" y="282" width="42" height="36" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.4"/>
+<text x="691.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">7</text>
+<rect x="716" y="282" width="42" height="36" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.4"/>
+<text x="737.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">8</text>
+<rect x="762" y="282" width="42" height="36" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.4"/>
+<text x="783.0" y="300.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">9</text>
+<rect x="560" y="160" width="570" height="340" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="584" y="188" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.9" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0">复杂度与优化</text>
+<text x="584" y="216" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 分区：O(n) 时间、O(1) 空间（原地）</text>
+<text x="584" y="244" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 平均 T(n)=2T(n/2)+O(n) → O(n log n)</text>
+<text x="584" y="272" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 最坏（已排序 + 固定末尾 pivot）→ O(n²)</text>
+<text x="584" y="300" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 随机 pivot / 三数取中 可避免退化</text>
+<text x="584" y="328" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 小区间（≤16）改用插入排序</text>
+<text x="584" y="356" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 三路划分：应对大量重复元素</text>
+<text x="584" y="384" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 不稳定；递归栈 O(log n) 平均</text>
+<rect x="584" y="424" width="520" height="54" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.1"/>
+<text x="604" y="442" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0">partition 循环：</text>
+<text x="604" y="462" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">for j in [lo,hi): if a[j] &lt; pivot: swap(a[i++], a[j]); 最后 swap(a[i], a[hi])</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：快排 = 选 pivot + 分区 + 递归；平均 O(n log n) 原地，最坏 O(n²)，随机化 pivot 与三路划分是工程关键</text>
+</svg>
