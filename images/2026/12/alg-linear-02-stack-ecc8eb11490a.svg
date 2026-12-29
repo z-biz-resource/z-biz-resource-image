@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">栈：后进先出（LIFO），用来“记住最近的未完成”</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">只在一端（栈顶）push/pop；括号匹配、函数调用栈、表达式求值、撤销操作都是它的典型应用</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">栈的压入/弹出与括号匹配</text>
+<rect x="80" y="160" width="260" height="320" rx="10" fill="#ffffff" stroke="#fcd34d" stroke-width="1.4"/>
+<text x="210" y="184" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">栈容器（只开顶部）</text>
+<rect x="120" y="376" width="160" height="40" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="200" y="396" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="120" y="328" width="160" height="40" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="200" y="348" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="120" y="280" width="160" height="40" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="200" y="300" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="120" y="232" width="160" height="40" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="200" y="252" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="300" y="252" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0">← top</text>
+<text x="210" y="462" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">push(2) 后 top=2；pop() 拿走 2，top 回到 4</text>
+<text x="400" y="184" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">括号匹配：遇到左括号入栈，右括号看栈顶</text>
+<rect x="420" y="214" width="46" height="46" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="443" y="237" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="14.6" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">{</text>
+<rect x="474" y="214" width="46" height="46" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="497" y="237" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="14.6" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[</text>
+<rect x="528" y="214" width="46" height="46" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="551" y="237" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="14.6" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">(</text>
+<rect x="582" y="214" width="46" height="46" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="605" y="237" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="14.6" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">)</text>
+<rect x="636" y="214" width="46" height="46" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="659" y="237" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="14.6" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">]</text>
+<rect x="690" y="214" width="46" height="46" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="713" y="237" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="14.6" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">}</text>
+<text x="420" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• {[()]}</text>
+<text x="420" y="328" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 读到 {、[、( 依次入栈</text>
+<text x="420" y="358" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 读到 ) → 弹出 ( 匹配</text>
+<text x="420" y="388" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 读到 ] → 弹出 [；读到 } → 弹出 {</text>
+<rect x="400" y="410" width="420" height="76" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="420" y="432" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">判空：最后栈为空才合法</text>
+<text x="420" y="456" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">单次 O(1)；总时间 O(n)</text>
+<rect x="850" y="160" width="280" height="320" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="874" y="188" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.9" font-weight="750" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">典型应用</text>
+<text x="874" y="220" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 函数调用栈 / 递归</text>
+<text x="874" y="254" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 表达式求值与中缀转后缀</text>
+<text x="874" y="288" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 浏览器后退、编辑器撤销</text>
+<text x="874" y="322" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 单调栈：下一个更大元素</text>
+<text x="874" y="356" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• DFS 非递归遍历</text>
+<text x="874" y="390" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 最小栈（辅助栈同步）</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：栈 = 只在一端进出、后进先出；用在需要最先处理“最近状态”的场景：括号、递归、撤销、单调栈</text>
+</svg>
