@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">BM 与 RK：一个从右往左比，一个用哈希一次比一整段</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">BM 用坏字符规则一次跳很多格，实际文本搜索最快之一；Rabin-Karp 用滚动哈希 O(1) 更新窗口</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">两种加速思路</text>
+<rect x="60" y="156" width="500" height="360" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="310" y="184" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">A. BM 坏字符规则：模式串从右向左比</text>
+<text x="84" y="226" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">T：HERE IS A SIMPLE EXAMPLE</text>
+<text x="84" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0">P：EXAMPLE</text>
+<rect x="84" y="282" width="500" height="58" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="104" y="300" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">从右向左比较：先看末尾 E 与当前字符是否相等</text>
+<text x="104" y="322" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">不相等时，查坏字符在 P 中最右出现位置，整段右移（可跳远）</text>
+<text x="84" y="372" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 坏字符 + 好后缀 两条规则取较大跳距</text>
+<text x="84" y="398" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 平均 O(n/m)，最坏 O(n·m)</text>
+<text x="84" y="424" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• grep、编辑器查找、Boyer-Moore 系算法</text>
+<text x="84" y="460" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">为什么快：失配点越靠右，能跳的距离越大</text>
+<rect x="590" y="156" width="540" height="360" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="850" y="184" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">B. Rabin-Karp：滚动哈希窗口</text>
+<text x="616" y="226" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">窗口长度 m=4：hash('abc') → 新窗口 'bcd'</text>
+<text x="630" y="272" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="700" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">abcd</text>
+<text x="760" y="272" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">H(abc)</text>
+<text x="630" y="316" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="700" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">bcde</text>
+<text x="760" y="316" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">(H(abc)−a·B³)·B + e</text>
+<rect x="616" y="360" width="480" height="92" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="636" y="382" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">滚动公式：h' = (h − a·base^(m−1))·base + new</text>
+<text x="636" y="406" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">先比哈希，相等再逐字符确认（防哈希冲突）</text>
+<text x="636" y="428" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">平均 O(n+m)，最坏 O(n·m)</text>
+<text x="850" y="490" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="650" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">适合多模式串一起匹配（同一文本哈希比对）</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：BM 从右往左比、靠坏字符/好后缀大幅跳跃；RK 用滚动哈希 O(1) 滑动窗口，哈希相等再核对</text>
+</svg>
