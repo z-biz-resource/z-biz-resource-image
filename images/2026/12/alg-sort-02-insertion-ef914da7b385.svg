@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">插入排序：像整理扑克牌，把新牌插进已排好的序列</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">维护 [0..i-1] 有序，把 a[i] 取出向前比较，比它大的元素依次后移，空位插入</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">插入过程（升序）</text>
+<rect x="80" y="176" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="102.0" y="194.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="102.0" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="128" y="176" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="150.0" y="194.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="150.0" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="176" y="176" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="198.0" y="194.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="198.0" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="224" y="176" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="246.0" y="194.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<text x="246.0" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="272" y="176" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="294.0" y="194.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="294.0" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="400" y="194" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">取 a[1]=1，向左找到第一个 ≤ 它的位置插入</text>
+<rect x="80" y="248" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="102.0" y="266.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="102.0" y="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="128" y="248" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="150.0" y="266.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="150.0" y="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="176" y="248" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="198.0" y="266.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="198.0" y="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="224" y="248" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="246.0" y="266.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<text x="246.0" y="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="272" y="248" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="294.0" y="266.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="294.0" y="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="400" y="266" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">取 a[2]=2，向左找到第一个 ≤ 它的位置插入</text>
+<rect x="80" y="320" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="102.0" y="338.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="102.0" y="368" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="128" y="320" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="150.0" y="338.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="150.0" y="368" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="176" y="320" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="198.0" y="338.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="198.0" y="368" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="224" y="320" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="246.0" y="338.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<text x="246.0" y="368" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="272" y="320" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="294.0" y="338.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="294.0" y="368" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="400" y="338" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">取 a[3]=5，向左找到第一个 ≤ 它的位置插入</text>
+<rect x="80" y="392" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="102.0" y="410.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="102.0" y="440" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="128" y="392" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="150.0" y="410.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="150.0" y="440" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="176" y="392" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="198.0" y="410.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="198.0" y="440" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="224" y="392" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="246.0" y="410.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<text x="246.0" y="440" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="272" y="392" width="44" height="36" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4"/>
+<text x="294.0" y="410.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="294.0" y="440" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="400" y="410" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">取 a[4]=4，向左找到第一个 ≤ 它的位置插入</text>
+<rect x="80" y="464" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="102.0" y="482.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="102.0" y="512" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="128" y="464" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="150.0" y="482.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="150.0" y="512" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="176" y="464" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="198.0" y="482.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="198.0" y="512" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="224" y="464" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="246.0" y="482.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="246.0" y="512" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="272" y="464" width="44" height="36" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="294.0" y="482.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<text x="294.0" y="512" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<text x="400" y="482" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">全部有序</text>
+<text x="700" y="180" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.9" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">复杂度与性质</text>
+<text x="700" y="214" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 最好 O(n)：数组已有序，只比较不移动</text>
+<text x="700" y="246" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 最坏 O(n²)：逆序，每次要移动整个前缀</text>
+<text x="700" y="278" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 平均 O(n²)，空间 O(1)，稳定</text>
+<text x="700" y="310" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 移动次数 = 逆序对数量（重要结论）</text>
+<text x="700" y="342" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 近乎有序时极快，是 TimSort 的小区间基础</text>
+<rect x="700" y="388" width="410" height="70" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="720" y="410" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">伪代码</text>
+<text x="720" y="434" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">for i=1..n-1: key=a[i]; j=i-1; while j≥0 &amp;&amp; a[j]&gt;key: a[j+1]=a[j]; j--; a[j+1]=key</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：插入排序 = 把新元素插进已排好的前缀；稳定、空间 O(1)，最好 O(n)，近乎有序时最快</text>
+</svg>
