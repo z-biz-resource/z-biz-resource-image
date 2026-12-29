@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">非比较排序：计数、桶、基数，用“空间换时间”突破 O(n log n)</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">不比较元素大小，而是按值/位分配到桶或计数数组；适合整数、范围有限或有固定位数 key</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">三种线性时间排序</text>
+<rect x="60" y="156" width="330" height="360" rx="12" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="225.0" y="176" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">A. 计数排序</text>
+<text x="78" y="202" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">输入 a = [2,5,3,0,2,3,0,3]</text>
+<text x="78" y="226" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">计数 count[v] 累加出现次数</text>
+<rect x="90" y="246" width="36" height="42" rx="5" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="108" y="267" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="108" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="136" y="246" width="36" height="42" rx="5" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="154" y="267" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<text x="154" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="182" y="246" width="36" height="42" rx="5" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="200" y="267" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="200" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="228" y="246" width="36" height="42" rx="5" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="246" y="267" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="246" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="274" y="246" width="36" height="42" rx="5" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="292" y="267" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<text x="292" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="320" y="246" width="36" height="42" rx="5" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="338" y="267" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="338" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<text x="78" y="336" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">→ 输出 [0,0,2,2,3,3,3,5]</text>
+<text x="78" y="372" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• O(n+k)，k 为值的范围</text>
+<text x="78" y="398" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• k 太大（如 1e9）就浪费空间</text>
+<text x="78" y="424" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 稳定版需从后向前放回</text>
+<text x="78" y="458" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">适合年龄、分数等小范围整数</text>
+<rect x="402" y="156" width="350" height="360" rx="12" fill="#fffbeb" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="577.0" y="176" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">B. 桶排序</text>
+<text x="420" y="202" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">把 [0,1) 均匀分到 k 个桶</text>
+<rect x="420" y="228" width="52" height="118" rx="6" fill="#ffffff" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="446" y="244" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶0</text>
+<rect x="425" y="262" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="446" y="272" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.12</text>
+<rect x="425" y="286" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="446" y="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.18</text>
+<rect x="482" y="228" width="52" height="118" rx="6" fill="#ffffff" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="508" y="244" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶1</text>
+<rect x="487" y="262" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="508" y="272" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.25</text>
+<rect x="544" y="228" width="52" height="118" rx="6" fill="#ffffff" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="570" y="244" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶2</text>
+<rect x="549" y="262" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="570" y="272" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.42</text>
+<rect x="549" y="286" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="570" y="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.47</text>
+<rect x="549" y="310" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="570" y="320" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.49</text>
+<rect x="606" y="228" width="52" height="118" rx="6" fill="#ffffff" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="632" y="244" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶3</text>
+<rect x="611" y="262" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="632" y="272" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.71</text>
+<rect x="668" y="228" width="52" height="118" rx="6" fill="#ffffff" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="694" y="244" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶4</text>
+<rect x="673" y="262" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="694" y="272" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.88</text>
+<rect x="673" y="286" width="42" height="19" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="694" y="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0.95</text>
+<text x="420" y="376" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">桶内各自排序后按桶号拼接</text>
+<text x="420" y="404" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 平均 O(n+k)，最坏 O(n²)</text>
+<text x="420" y="430" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">• 要求数据分布较均匀</text>
+<text x="420" y="458" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">适合浮点数、均匀分布区间</text>
+<rect x="764" y="156" width="376" height="360" rx="12" fill="#f5f3ff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="952.0" y="176" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">C. 基数排序（LSD）</text>
+<text x="782" y="202" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">按个位 → 十位 → 百位，稳定地分 10 桶</text>
+<text x="782" y="232" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">原数：  [170, 45, 75, 90, 802, 24, 2, 66]</text>
+<rect x="782" y="252" width="340" height="46" rx="7" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="794" y="266" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">个位排序</text>
+<text x="794" y="284" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">[170,90,802,24,45,75,66,2]</text>
+<rect x="782" y="318" width="340" height="46" rx="7" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="794" y="332" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">十位排序</text>
+<text x="794" y="350" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">[2,802,24,45,66,170,75,90]</text>
+<rect x="782" y="384" width="340" height="46" rx="7" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="794" y="398" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">百位排序</text>
+<text x="794" y="416" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">[2,24,45,66,75,90,170,802]</text>
+<text x="782" y="474" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">O(d·(n+b))，d 为位数，b 为进制；稳定</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：计数按值开数组、桶按区间分桶、基数按位稳定分配；都靠“不比较”换线性时间，但吃空间、依赖 key 分布</text>
+</svg>
