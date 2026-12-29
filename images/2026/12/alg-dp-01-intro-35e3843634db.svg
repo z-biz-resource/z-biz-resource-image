@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">动态规划：把重叠子问题存成表，按顺序填表推答案</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">三步：定义状态 dp[i] → 写转移方程 → 确定初始值与遍历顺序；核心是“记住之前算过的结果”</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">两个入门模型</text>
+<rect x="60" y="156" width="500" height="360" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="310" y="184" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">A. 爬楼梯：dp[i] = dp[i−1] + dp[i−2]</text>
+<rect x="100" y="220" width="46" height="36" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="123.0" y="238.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<text x="123.0" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="150" y="220" width="46" height="36" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="173.0" y="238.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="173.0" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="200" y="220" width="46" height="36" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="223.0" y="238.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<text x="223.0" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<rect x="250" y="220" width="46" height="36" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="273.0" y="238.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">2</text>
+<text x="273.0" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="300" y="220" width="46" height="36" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="323.0" y="238.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="323.0" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="350" y="220" width="46" height="36" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="373.0" y="238.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<text x="373.0" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<rect x="400" y="220" width="46" height="36" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="423.0" y="238.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">8</text>
+<text x="423.0" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">6</text>
+<rect x="450" y="220" width="46" height="36" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="473.0" y="238.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">13</text>
+<text x="473.0" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">7</text>
+<text x="310" y="320" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">dp[0]=0，dp[1]=1；到第 i 阶只能从 i−1 或 i−2 上来</text>
+<text x="310" y="350" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">时间 O(n)，空间可优化到 O(1)（只留前两项）</text>
+<text x="310" y="390" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="middle" dominant-baseline="middle" opacity="1.0">递归会重复计算 → 记忆化搜索 / 递推填表</text>
+<rect x="100" y="420" width="400" height="58" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="120" y="440" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">for i=2..n: dp[i]=dp[i-1]+dp[i-2]</text>
+<text x="120" y="462" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">return dp[n]</text>
+<rect x="590" y="156" width="540" height="360" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="860" y="184" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="750" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">B. 0-1 背包：容量 5，物品 (重,值): (2,3)(3,4)(4,5)</text>
+<text x="616" y="222" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">dp[i][j] = 前 i 件物品、容量 j 时的最大价值</text>
+<rect x="700" y="244" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="728" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="762" y="244" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="790" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="824" y="244" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="852" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="886" y="244" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="914" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="948" y="244" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="976" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="1010" y="244" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="1038" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<text x="690" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0">i=0</text>
+<rect x="700" y="288" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="728" y="307" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="762" y="288" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="790" y="307" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="824" y="288" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="852" y="307" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="886" y="288" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="914" y="307" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="948" y="288" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="976" y="307" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="1010" y="288" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="1038" y="307" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<text x="690" y="307" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0">i=1</text>
+<rect x="700" y="332" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="728" y="351" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="762" y="332" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="790" y="351" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="824" y="332" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="852" y="351" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="886" y="332" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="914" y="351" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="948" y="332" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="976" y="351" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="1010" y="332" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="1038" y="351" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">7</text>
+<text x="690" y="351" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0">i=2</text>
+<rect x="700" y="376" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="728" y="395" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="762" y="376" width="56" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="790" y="395" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="400" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="824" y="376" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="852" y="395" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="886" y="376" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="914" y="395" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="948" y="376" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="976" y="395" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<rect x="1010" y="376" width="56" height="38" rx="5" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="1038" y="395" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">7</text>
+<text x="690" y="395" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="end" dominant-baseline="middle" opacity="1.0">i=3</text>
+<text x="616" y="430" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">转移：不选第 i 件 dp[i−1][j]；选它 dp[i−1][j−w]+v，取较大</text>
+<text x="616" y="454" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">最终 dp[3][5] = 7</text>
+<text x="616" y="486" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.5" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">时间 O(n·W)，空间可压成一维（倒序枚举容量）</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：DP = 状态 + 转移 + 边界 + 顺序；斐波那契/爬楼梯是一维递推，背包是二维表格，先想清楚 dp[i] 代表什么</text>
+</svg>
