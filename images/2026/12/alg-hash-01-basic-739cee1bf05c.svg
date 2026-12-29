@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">哈希表：把 key 映射到桶，冲突用拉链或开放寻址解决</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">理想情况 O(1) 查找；实际性能由哈希函数均匀性 + 负载因子 + 冲突解决策略决定</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">哈希映射与两种冲突解决</text>
+<text x="80" y="178" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">key → hash(key) % capacity → 桶下标</text>
+<rect x="90" y="204.0" width="42.04" height="24" rx="12.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="111.02" y="216.5" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">apple</text>
+<text x="200" y="216" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">hash→5</text>
+<line x1="270" y1="216" x2="330" y2="216" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="90" y="246.0" width="47.248000000000005" height="24" rx="12.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="113.624" y="258.5" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">banana</text>
+<text x="200" y="258" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">hash→1</text>
+<line x1="270" y1="258" x2="330" y2="258" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="90" y="288.0" width="47.248000000000005" height="24" rx="12.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="113.624" y="300.5" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">cherry</text>
+<text x="200" y="300" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">hash→5</text>
+<line x1="270" y1="300" x2="330" y2="300" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="90" y="330.0" width="36.832" height="24" rx="12.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="108.416" y="342.5" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">date</text>
+<text x="200" y="342" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">hash→2</text>
+<line x1="270" y1="342" x2="330" y2="342" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="90" y="372.0" width="31.624000000000002" height="24" rx="12.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="105.812" y="384.5" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">egg</text>
+<text x="200" y="384" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">hash→0</text>
+<line x1="270" y1="384" x2="330" y2="384" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="90" y="414.0" width="31.624000000000002" height="24" rx="12.0" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="105.812" y="426.5" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">fig</text>
+<text x="200" y="426" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">hash→3</text>
+<line x1="270" y1="426" x2="330" y2="426" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="330" y="196" width="130" height="36" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="348" y="214" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">桶 0</text>
+<rect x="330" y="240" width="130" height="36" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="348" y="258" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">桶 1</text>
+<rect x="330" y="284" width="130" height="36" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="348" y="302" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">桶 2</text>
+<rect x="330" y="328" width="130" height="36" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="348" y="346" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">桶 3</text>
+<rect x="330" y="372" width="130" height="36" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="348" y="390" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">桶 4</text>
+<rect x="330" y="416" width="130" height="36" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="348" y="434" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">桶 5</text>
+<rect x="330" y="460" width="130" height="36" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="348" y="478" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">桶 6</text>
+<text x="330" y="514" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">拉链法：同桶挂链表（Java 8 长链转红黑树）</text>
+<rect x="560" y="160" width="560" height="340" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="584" y="188" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.9" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">A. 拉链法 vs B. 开放寻址</text>
+<text x="584" y="226" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">拉链法</text>
+<rect x="584" y="246" width="94" height="34" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="631" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">apple</text>
+<line x1="678" y1="263" x2="692" y2="263" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="692.0,263.0 681.0,268.2 681.0,257.8" fill="#059669"/>
+<rect x="692" y="246" width="94" height="34" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="739" y="263" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.3" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">cherry</text>
+<text x="584" y="304" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">每个桶存链表头，冲突就追加；装填因子可 &gt;1</text>
+<text x="584" y="344" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">开放寻址（线性探测）</text>
+<rect x="584" y="366" width="42" height="38" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="605" y="385" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">a</text>
+<rect x="630" y="366" width="42" height="38" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="651" y="385" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">c</text>
+<rect x="676" y="366" width="42" height="38" rx="5" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="697" y="385" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">d</text>
+<rect x="722" y="366" width="42" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="743" y="385" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0"></text>
+<rect x="768" y="366" width="42" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="789" y="385" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.5" font-weight="650" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0"></text>
+<text x="584" y="420" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">冲突就往后找空位；删除要留墓碑，负载因子必须 &lt;1</text>
+<rect x="584" y="446" width="510" height="38" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="604" y="465" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">负载因子 α = 元素数 / 桶数；α 越高冲突越多，超阈值就扩容</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：哈希把 key 变桶号；冲突用拉链（桶挂链表/红黑树）或开放寻址（找下一个空位）；α 决定性能，超阈值要扩容</text>
+</svg>
