@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">海量数据 Top-K：分桶缩小规模，再在桶内用堆取前 K</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">一亿个整数找最大 100 个：不能全放内存；哈希/范围分桶 → 每桶独立求 Top-K → 合并堆</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">分治 + 堆</text>
+<rect x="70" y="200" width="160" height="70" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="150.0" y="225.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">海量数据</text>
+<text x="150.0" y="248.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.85">1 亿条，超出内存</text>
+<line x1="230" y1="235" x2="300" y2="235" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+<polygon points="300.0,235.0 289.0,240.2 289.0,229.8" fill="#2563eb"/>
+<rect x="300" y="200" width="170" height="70" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+<text x="385.0" y="225.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">哈希分桶</text>
+<text x="385.0" y="248.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.85">hash(x) % M → 文件</text>
+<line x1="470" y1="235" x2="540" y2="210" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="540.0,210.0 531.4,218.6 527.9,208.8" fill="#64748b"/>
+<rect x="540" y="180" width="120" height="54" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="600" y="207" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶 0</text>
+<line x1="470" y1="235" x2="540" y2="270" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="540.0,270.0 527.8,269.7 532.5,260.4" fill="#64748b"/>
+<rect x="540" y="240" width="120" height="54" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="600" y="267" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶 1</text>
+<line x1="470" y1="235" x2="540" y2="330" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="540.0,330.0 529.3,324.2 537.7,318.1" fill="#64748b"/>
+<rect x="540" y="300" width="120" height="54" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="600" y="327" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶 2</text>
+<line x1="470" y1="235" x2="540" y2="390" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="540.0,390.0 530.7,382.1 540.2,377.8" fill="#64748b"/>
+<rect x="540" y="360" width="120" height="54" rx="8" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="600" y="387" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">桶 3</text>
+<line x1="660" y1="235" x2="730" y2="235" stroke="#059669" stroke-width="2" stroke-linecap="round"/>
+<polygon points="730.0,235.0 719.0,240.2 719.0,229.8" fill="#059669"/>
+<rect x="730" y="184" width="130" height="104" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+<text x="795" y="210" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">每个桶维护</text>
+<text x="795" y="234" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">大小为 K 的</text>
+<text x="795" y="258" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.0" font-weight="750" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">小顶堆</text>
+<line x1="860" y1="235" x2="930" y2="235" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+<polygon points="930.0,235.0 919.0,240.2 919.0,229.8" fill="#d97706"/>
+<rect x="930" y="184" width="210" height="104" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="1035" y="214" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">合并 M 个堆的</text>
+<text x="1035" y="238" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">Top-K 候选</text>
+<text x="1035" y="264" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">再取最终前 K</text>
+<text x="88" y="340" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="650" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">为什么用小顶堆：堆顶是当前 K 个里最小的；来新数只和堆顶比，O(log K) 维护，总 O(n log K)</text>
+<text x="88" y="372" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">如果按值范围分桶（桶间有序），可以从大桶往小桶扫，只算需要的桶</text>
+<rect x="88" y="400" width="1050" height="80" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+<text x="108" y="422" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">变形：求 Top-K 大 → 小顶堆；求 Top-K 小 → 大顶堆；求出现频率 Top-K → 先哈希计数再用堆</text>
+<text x="108" y="448" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">数据量再大：MapReduce 思路——Map 阶段局部 Top-K，Reduce 阶段合并</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：海量 Top-K = 分桶降规模 + 每桶小顶堆 O(n log K) + 合并；核心是把“内存装不下”拆成可独立处理的小块</text>
+</svg>
