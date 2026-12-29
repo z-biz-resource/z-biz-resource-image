@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">数据结构与算法怎么选：先看操作，再谈实现</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">没有“最好的结构”，只有“最适合当前操作组合”的结构；选型前先回答：查/插/删/有序/范围分别多不多</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">一页选型决策图</text>
+<rect x="470" y="176" width="260" height="58" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="600.0" y="195.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.4" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">你的主要操作是什么？</text>
+<text x="600.0" y="218.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.85">先统计读写比与数据规模</text>
+<rect x="70" y="280" width="330" height="104" rx="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.3"/>
+<rect x="82" y="292" width="6" height="28" rx="3" fill="#059669" stroke="#059669" stroke-width="0"/>
+<text x="98" y="306" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">数组 / 动态数组</text>
+<text x="86" y="340" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">复杂度：O(1) 下标访问，插删 O(n)</text>
+<text x="86" y="364" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">典型场景：查多写少、连续内存</text>
+<rect x="428" y="280" width="330" height="104" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="440" y="292" width="6" height="28" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<text x="456" y="306" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">链表 / 栈 / 队列</text>
+<text x="444" y="340" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">复杂度：插删 O(1)，查找 O(n)</text>
+<text x="444" y="364" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">典型场景：头尾操作、撤销、BFS</text>
+<rect x="786" y="280" width="330" height="104" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3"/>
+<rect x="798" y="292" width="6" height="28" rx="3" fill="#7c3aed" stroke="#7c3aed" stroke-width="0"/>
+<text x="814" y="306" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">哈希表</text>
+<text x="802" y="340" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">复杂度：平均 O(1) 查 key，无序</text>
+<text x="802" y="364" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">典型场景：计数、去重、缓存</text>
+<rect x="70" y="410" width="330" height="104" rx="10" fill="#ffffff" stroke="#fcd34d" stroke-width="1.3"/>
+<rect x="82" y="422" width="6" height="28" rx="3" fill="#d97706" stroke="#d97706" stroke-width="0"/>
+<text x="98" y="436" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="750" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">平衡树 / B+ 树</text>
+<text x="86" y="470" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">复杂度：O(log n) 有序、范围查询</text>
+<text x="86" y="494" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">典型场景：排行榜、数据库索引</text>
+<rect x="428" y="410" width="330" height="104" rx="10" fill="#ffffff" stroke="#fca5a5" stroke-width="1.3"/>
+<rect x="440" y="422" width="6" height="28" rx="3" fill="#dc2626" stroke="#dc2626" stroke-width="0"/>
+<text x="456" y="436" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="750" fill="#dc2626" text-anchor="start" dominant-baseline="middle" opacity="1.0">堆</text>
+<text x="444" y="470" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">复杂度：O(1) 取极值，O(log n) 插入</text>
+<text x="444" y="494" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">典型场景：Top-K、优先调度</text>
+<rect x="786" y="410" width="330" height="104" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.3"/>
+<rect x="798" y="422" width="6" height="28" rx="3" fill="#2563eb" stroke="#2563eb" stroke-width="0"/>
+<text x="814" y="436" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.4" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">图</text>
+<text x="802" y="470" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">复杂度：表示关系，遍历/最短路</text>
+<text x="802" y="494" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">典型场景：社交、地图、依赖拓扑</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：数组查快、链表改快、哈希查 key、平衡树有序、堆取极值、图管关系；先列操作频次，再选结构</text>
+</svg>
