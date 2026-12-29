@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">顺序表 vs 链表：连续内存的“快”与链式结构的“灵活”</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">数组支持 O(1) 随机访问但插入删除要搬移；链表插入删除 O(1) 但访问要 O(n)，还要存指针</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#059669" stroke="#059669" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">内存布局对比</text>
+<text x="80" y="176" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">数组：一整块连续内存</text>
+<rect x="80" y="198" width="78" height="46" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="119" y="221" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="166" y="198" width="78" height="46" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="205" y="221" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="252" y="198" width="78" height="46" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="291" y="221" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="338" y="198" width="78" height="46" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="377" y="221" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="424" y="198" width="78" height="46" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="463" y="221" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">5</text>
+<rect x="510" y="198" width="78" height="46" rx="6" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+<text x="549" y="221" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">9</text>
+<text x="80" y="262" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">首地址 + i × 元素大小 → 一步定位 a[i]；插入/删除要搬移后面所有元素</text>
+<text x="80" y="322" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">链表：节点分散，靠 next 指针串起来</text>
+<rect x="80" y="346" width="94" height="48" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="102" y="370" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">3</text>
+<rect x="130" y="352" width="38" height="36" rx="4" fill="#ffffff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="149" y="370" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">next</text>
+<line x1="174" y1="370" x2="242" y2="370" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="242.0,370.0 231.0,375.2 231.0,364.8" fill="#2563eb"/>
+<rect x="252" y="346" width="94" height="48" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="274" y="370" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="302" y="352" width="38" height="36" rx="4" fill="#ffffff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="321" y="370" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">next</text>
+<line x1="346" y1="370" x2="414" y2="370" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="414.0,370.0 403.0,375.2 403.0,364.8" fill="#2563eb"/>
+<rect x="424" y="346" width="94" height="48" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="446" y="370" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">4</text>
+<rect x="474" y="352" width="38" height="36" rx="4" fill="#ffffff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="493" y="370" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">next</text>
+<line x1="518" y1="370" x2="586" y2="370" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="586.0,370.0 575.0,375.2 575.0,364.8" fill="#2563eb"/>
+<rect x="596" y="346" width="94" height="48" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+<text x="618" y="370" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="646" y="352" width="38" height="36" rx="4" fill="#ffffff" stroke="#93c5fd" stroke-width="1.0"/>
+<text x="665" y="370" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.8" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">next</text>
+<text x="80" y="418" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">插入：改两个指针 O(1)（已拿到前驱）；查找第 k 个必须从头走 O(n)</text>
+<text x="80" y="450" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">每个节点额外存指针；CPU 缓存不友好（随机访存）</text>
+<rect x="730" y="160" width="420" height="350" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="754" y="188" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.9" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">操作复杂度对比</text>
+<rect x="754" y="206" width="372" height="36" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="768" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">按索引访问</text>
+<text x="944" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">O(1)</text>
+<text x="1064" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">O(n)</text>
+<rect x="754" y="250" width="372" height="36" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="768" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">头部插/删</text>
+<text x="944" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">O(n)</text>
+<text x="1064" y="268" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">O(1)</text>
+<rect x="754" y="294" width="372" height="36" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="768" y="312" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">已知节点后插入</text>
+<text x="944" y="312" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">O(n)</text>
+<text x="1064" y="312" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">O(1)</text>
+<rect x="754" y="338" width="372" height="36" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="768" y="356" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">尾部插入</text>
+<text x="944" y="356" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">均摊 O(1)</text>
+<text x="1064" y="356" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">有尾指针 O(1)</text>
+<rect x="754" y="382" width="372" height="36" rx="5" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="768" y="400" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">缓存局部性</text>
+<text x="944" y="400" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">好</text>
+<text x="1064" y="400" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">差</text>
+<rect x="754" y="426" width="372" height="36" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+<text x="768" y="444" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="600" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">额外空间</text>
+<text x="944" y="444" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">无</text>
+<text x="1064" y="444" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="700" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">每节点 +指针</text>
+<text x="754" y="486" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="650" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">选型：查多 → 数组；频繁头尾插删 → 链表</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：数组连续、O(1) 下标但搬移慢；链表分散、插删快但访问慢且占指针；多数业务先选动态数组</text>
+</svg>
