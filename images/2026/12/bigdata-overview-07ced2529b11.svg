@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/></marker></defs>
+<rect x="0" y="0" width="1400" height="780" fill="#f8fafc"/>
+<rect x="16" y="16" width="1368" height="748" rx="24" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="52" y="56" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">005 大数据领域知识体系全景</text>
+<text x="52" y="94" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle">一条主线：数据从产生到产生价值 —— 采集 → 传输 → 计算 → 存储 → 建模分析 → 调度治理 → 平台落地</text>
+<line x1="52" y1="120" x2="1348" y2="120" stroke="#eef2f7" stroke-width="1.4" stroke-linecap="round"/>
+<text x="52" y="146" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="750" fill="#1e293b" text-anchor="start" dominant-baseline="middle">数据链路全景</text>
+<text x="1348" y="146" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="end" dominant-baseline="middle">模块编号 = 目录编号</text>
+<rect x="52" y="170" width="186" height="156" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="68" y="184" width="44" height="28" rx="14" fill="#e2e8f0"/>
+<text x="90.0" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#475569" text-anchor="middle" dominant-baseline="middle">DAT</text>
+<text x="122" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">数据源</text>
+<line x1="68" y1="224" x2="222" y2="224" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="68" y="248" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">业务数据库 · 日志文件</text>
+<text x="68" y="273" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">IoT 设备 · 外部 API</text>
+<text x="68" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">点击流 · 消息事件</text>
+<line x1="244" y1="248" x2="274" y2="248" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="280" y="170" width="216" height="156" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<rect x="296" y="184" width="44" height="28" rx="14" fill="#dbeafe"/>
+<text x="318.0" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#1d4ed8" text-anchor="middle" dominant-baseline="middle">002</text>
+<text x="350" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">数据采集</text>
+<line x1="296" y1="224" x2="480" y2="224" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="296" y="248" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Flume · Logstash</text>
+<text x="296" y="273" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">DataX · SeaTunnel</text>
+<text x="296" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Debezium · Flink CDC · NiFi</text>
+<line x1="502" y1="248" x2="532" y2="248" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="538" y="170" width="172" height="156" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.4"/>
+<rect x="554" y="184" width="44" height="28" rx="14" fill="#e0e7ff"/>
+<text x="576.0" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#4338ca" text-anchor="middle" dominant-baseline="middle">003</text>
+<text x="608" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">消息传输</text>
+<line x1="554" y1="224" x2="694" y2="224" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="554" y="248" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Kafka 架构 · 分区副本</text>
+<text x="554" y="273" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">高性能 · 高可用</text>
+<text x="554" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Exactly-Once · Streams</text>
+<line x1="716" y1="248" x2="746" y2="248" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="752" y="170" width="262" height="156" rx="14" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.4"/>
+<rect x="768" y="184" width="104" height="28" rx="14" fill="#cffafe"/>
+<text x="820.0" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#0e7490" text-anchor="middle" dominant-baseline="middle">004·005·006</text>
+<text x="882" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">批流计算</text>
+<line x1="768" y1="224" x2="998" y2="224" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="768" y="248" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Flink：状态 / Checkpoint / 窗口</text>
+<text x="768" y="273" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Spark：RDD / DAG / Shuffle</text>
+<text x="768" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Hadoop：HDFS / YARN / MR</text>
+<line x1="1020" y1="248" x2="1050" y2="248" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1056" y="170" width="292" height="156" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<rect x="1072" y="184" width="92" height="28" rx="14" fill="#d1fae5"/>
+<text x="1118.0" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#047857" text-anchor="middle" dominant-baseline="middle">006·007</text>
+<text x="1174" y="198" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">存储底座</text>
+<line x1="1072" y1="224" x2="1332" y2="224" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1072" y="248" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">HDFS · HBase · Hive</text>
+<text x="1072" y="273" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Iceberg · Hudi · Paimon</text>
+<text x="1072" y="298" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Delta Lake · 对象存储 / NAS</text>
+<rect x="52" y="378" width="330" height="150" rx="14" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.4"/>
+<rect x="68" y="392" width="44" height="28" rx="14" fill="#ede9fe"/>
+<text x="90.0" y="406" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#6d28d9" text-anchor="middle" dominant-baseline="middle">009</text>
+<text x="122" y="406" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">数据仓库</text>
+<line x1="68" y1="432" x2="366" y2="432" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="68" y="456" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">架构设计 · 维度建模 · 数据分层</text>
+<text x="68" y="481" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">ETL 开发 · 实时数仓</text>
+<text x="68" y="506" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">数据质量保障</text>
+<line x1="390" y1="453" x2="420" y2="453" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="430" y="378" width="400" height="150" rx="14" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.4"/>
+<rect x="446" y="392" width="44" height="28" rx="14" fill="#f3e8ff"/>
+<text x="468.0" y="406" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#7e22ce" text-anchor="middle" dominant-baseline="middle">008</text>
+<text x="500" y="406" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">OLAP 分析引擎</text>
+<line x1="446" y1="432" x2="814" y2="432" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="446" y="456" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">ClickHouse · StarRocks · Doris</text>
+<text x="446" y="481" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Trino · Presto · Kylin</text>
+<text x="446" y="506" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Druid · Elasticsearch</text>
+<line x1="838" y1="453" x2="868" y2="453" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="878" y="378" width="466" height="150" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<rect x="894" y="392" width="44" height="28" rx="14" fill="#ffe4e6"/>
+<text x="916.0" y="406" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#be123c" text-anchor="middle" dominant-baseline="middle">012</text>
+<text x="948" y="406" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">应用场景</text>
+<line x1="894" y1="432" x2="1328" y2="432" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="894" y="456" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">实时推荐 · 实时风控 · 用户画像</text>
+<text x="894" y="481" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">IoT 大数据 · 金融大数据</text>
+<line x1="760" y1="338" x2="760" y2="373" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="744" y="356" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="500" fill="#64748b" text-anchor="end" dominant-baseline="middle">落仓 / 落湖后进入分析</text>
+<text x="52" y="552" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="750" fill="#1e293b" text-anchor="start" dominant-baseline="middle">支撑全链路</text>
+<line x1="172" y1="552" x2="1348" y2="552" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="52" y="574" width="286" height="154" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<rect x="68" y="588" width="44" height="28" rx="14" fill="#dbeafe"/>
+<text x="90.0" y="602" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#1d4ed8" text-anchor="middle" dominant-baseline="middle">001</text>
+<text x="122" y="602" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">基础理论</text>
+<line x1="68" y1="628" x2="322" y2="628" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="68" y="652" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">分布式系统 · CAP / BASE</text>
+<text x="68" y="677" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">一致性算法 · 数据模型</text>
+<text x="68" y="702" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">大数据架构模式</text>
+<rect x="354" y="574" width="302" height="154" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+<rect x="370" y="588" width="44" height="28" rx="14" fill="#fef3c7"/>
+<text x="392.0" y="602" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#b45309" text-anchor="middle" dominant-baseline="middle">010</text>
+<text x="424" y="602" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">调度与编排</text>
+<line x1="370" y1="628" x2="640" y2="628" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="370" y="652" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Airflow · DolphinScheduler</text>
+<text x="370" y="677" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Azkaban · Oozie</text>
+<text x="370" y="702" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">按依赖定时编排任务</text>
+<rect x="672" y="574" width="326" height="154" rx="14" fill="#fef2f2" stroke="#fecaca" stroke-width="1.4"/>
+<rect x="688" y="588" width="44" height="28" rx="14" fill="#fee2e2"/>
+<text x="710.0" y="602" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#b91c1c" text-anchor="middle" dominant-baseline="middle">011</text>
+<text x="742" y="602" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">治理与安全</text>
+<line x1="688" y1="628" x2="982" y2="628" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="688" y="652" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">Apache Atlas · DataHub</text>
+<text x="688" y="677" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">数据血缘分析 · 大数据安全</text>
+<text x="688" y="702" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">生命周期管理</text>
+<rect x="1014" y="574" width="334" height="154" rx="14" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.4"/>
+<rect x="1030" y="588" width="44" height="28" rx="14" fill="#dcfce7"/>
+<text x="1052.0" y="602" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="750" fill="#15803d" text-anchor="middle" dominant-baseline="middle">013</text>
+<text x="1084" y="602" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle">平台搭建实战</text>
+<line x1="1030" y1="628" x2="1332" y2="628" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+<text x="1030" y="652" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">服务器规划 · 组件部署</text>
+<text x="1030" y="677" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">监控告警 · 性能测试</text>
+<text x="1030" y="702" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="450" fill="#475569" text-anchor="start" dominant-baseline="middle">集群运维与调优</text>
+</svg>
