@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">Bitmap 与布隆过滤器：用位和哈希，极省空间地判存在</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">Bitmap：1 个 bit 表示一个整数是否存在；布隆过滤器：k 个哈希映射到位数组，判断“可能存在 / 一定不存在”，有假阳性无假阴性</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">位级去重与存在性判断</text>
+<text x="72" y="176" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.2" font-weight="750" fill="#7c3aed" text-anchor="start" dominant-baseline="middle" opacity="1.0">A. Bitmap：40 亿个数→ 512MB 位数组</text>
+<rect x="80" y="198" width="48" height="42" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="104" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="134" y="198" width="48" height="42" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="158" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="188" y="198" width="48" height="42" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="212" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="242" y="198" width="48" height="42" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="266" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="296" y="198" width="48" height="42" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="320" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="350" y="198" width="48" height="42" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="374" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="404" y="198" width="48" height="42" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="428" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="458" y="198" width="48" height="42" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="482" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="512" y="198" width="48" height="42" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="536" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="566" y="198" width="48" height="42" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="590" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="620" y="198" width="48" height="42" rx="5" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="644" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#7c3aed" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="674" y="198" width="48" height="42" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="698" y="219" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<text x="72" y="258" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">bit[i]=1 表示数字 i 出现过；查询/去重 O(1)，空间 = 范围/8 字节</text>
+<text x="72" y="286" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">用户 ID 去重、签到、权限位图、海量整数排序</text>
+<text x="72" y="334" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.0" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">B. 布隆过滤器：插入 key 把 k 个位置 1；查询时 k 位全 1 才“可能”存在</text>
+<rect x="72" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="95" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="126" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="149" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="180" y="356" width="46" height="38" rx="5" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="203" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="234" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="257" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="288" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="311" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="342" y="356" width="46" height="38" rx="5" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="365" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="396" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="419" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="450" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="473" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="504" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="527" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="558" y="356" width="46" height="38" rx="5" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="581" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="612" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="635" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="666" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="689" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="720" y="356" width="46" height="38" rx="5" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2"/>
+<text x="743" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">1</text>
+<rect x="774" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="797" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="828" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="851" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="882" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="905" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="936" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="959" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<rect x="990" y="356" width="46" height="38" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="1013" y="375" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="1.0">0</text>
+<text x="72" y="420" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.0" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">“x” 的 3 个哈希位置都=1 → 可能已存在；任一位=0 → 一定不存在</text>
+<rect x="760" y="160" width="370" height="340" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="784" y="188" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.9" font-weight="750" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">怎么选</text>
+<rect x="784" y="206" width="340" height="60" rx="7" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="798" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">Bitmap</text>
+<text x="798" y="246" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">精确，无假阳性 · 范围有限的整数</text>
+<rect x="784" y="282" width="340" height="60" rx="7" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="798" y="300" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">布隆过滤器</text>
+<text x="798" y="322" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">有假阳性、无假阴性 · 缓存穿透、URL 判重</text>
+<rect x="784" y="358" width="340" height="60" rx="7" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="798" y="376" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#059669" text-anchor="start" dominant-baseline="middle" opacity="1.0">HyperLogLog</text>
+<text x="798" y="398" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.0" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">只估基数，内存极小 · UV 统计</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：Bitmap 一 bit 对一数，精确但受值域限制；布隆用 k 个哈希位判断，省内存但会误判（假阳性）</text>
+</svg>
