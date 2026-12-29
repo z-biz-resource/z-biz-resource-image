@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect x="0" y="0" width="1200" height="620" fill="#f8fafc"/>
+<rect x="12" y="12" width="1176" height="596" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+<text x="44" y="48" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="28.0" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">B 树与 B+ 树：为磁盘/数据库而生的多路平衡树</text>
+<text x="44" y="80" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17.7" font-weight="400" fill="#64748b" text-anchor="start" dominant-baseline="middle" opacity="1.0">节点存多个 key、多路分支，树高很低（如 3 层撑千万数据）；B+ 树把数据全放叶子，叶子用链表串起来</text>
+<line x1="44" y1="98" x2="1156" y2="98" stroke="#eef2f7" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="44" y="118" width="1112" height="478" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="136" width="5" height="22" rx="2.5" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="74" y="148" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20.7" font-weight="750" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">B+ 树结构（阶 m=4 示例）</text>
+<rect x="380" y="178" width="180" height="44" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+<text x="470.0" y="190.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="700" fill="#d97706" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[ 20 ｜ 50 ]</text>
+<text x="470.0" y="213.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15.2" font-weight="400" fill="#64748b" text-anchor="middle" dominant-baseline="middle" opacity="0.85">根：2 个 key，3 个孩子</text>
+<rect x="100" y="260" width="140" height="40" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="170.0" y="280.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[ 10 ]</text>
+<rect x="350" y="260" width="150" height="40" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="425.0" y="280.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[ 30 ｜ 40 ]</text>
+<rect x="560" y="260" width="150" height="40" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="635.0" y="280.0" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.7" font-weight="700" fill="#2563eb" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[ 60 ｜ 70 ]</text>
+<line x1="470" y1="222" x2="170" y2="260" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="470" y1="222" x2="425" y2="260" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="470" y1="222" x2="635" y2="260" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="60" y="358" width="96" height="44" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="108" y="380" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[5,8]</text>
+<line x1="156" y1="380" x2="164" y2="380" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="164.0,380.0 153.0,385.2 153.0,374.8" fill="#059669"/>
+<rect x="165" y="358" width="96" height="44" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="213" y="380" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[10,15]</text>
+<line x1="261" y1="380" x2="269" y2="380" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="269.0,380.0 258.0,385.2 258.0,374.8" fill="#059669"/>
+<rect x="270" y="358" width="96" height="44" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="318" y="380" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[20,25]</text>
+<line x1="366" y1="380" x2="374" y2="380" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="374.0,380.0 363.0,385.2 363.0,374.8" fill="#059669"/>
+<rect x="375" y="358" width="96" height="44" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="423" y="380" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[30,35]</text>
+<line x1="471" y1="380" x2="479" y2="380" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="479.0,380.0 468.0,385.2 468.0,374.8" fill="#059669"/>
+<rect x="480" y="358" width="96" height="44" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="528" y="380" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[40,45]</text>
+<line x1="576" y1="380" x2="584" y2="380" stroke="#059669" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="584.0,380.0 573.0,385.2 573.0,374.8" fill="#059669"/>
+<rect x="585" y="358" width="96" height="44" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.4"/>
+<text x="633" y="380" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="9.8" font-weight="700" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">[50,55,70]</text>
+<text x="380" y="424" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="650" fill="#059669" text-anchor="middle" dominant-baseline="middle" opacity="1.0">叶子层：所有数据按 key 有序，用链表相连（范围查询沿链表扫）</text>
+<rect x="726" y="156" width="410" height="350" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="744" y="184" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="12.9" font-weight="750" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">B 树 vs B+ 树</text>
+<text x="744" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">数据位置</text>
+<text x="830" y="224" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">B 树：所有节点都存数据 / B+ 树：数据只在叶子</text>
+<text x="744" y="274" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">查询路径</text>
+<text x="830" y="274" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">B 树：可能在中间层命中 / B+ 树：一定走到叶子</text>
+<text x="744" y="324" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">范围查询</text>
+<text x="830" y="324" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">B 树：中序遍历回溯 / B+ 树：叶子链表直接扫</text>
+<text x="744" y="374" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">扇出与高度</text>
+<text x="830" y="374" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">B+ 树内部只存 key，扇出更大</text>
+<text x="744" y="424" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="10.2" font-weight="700" fill="#d97706" text-anchor="start" dominant-baseline="middle" opacity="1.0">用途</text>
+<text x="830" y="424" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="8.3" font-weight="400" fill="#0f172a" text-anchor="start" dominant-baseline="middle" opacity="1.0">B+ 树：MySQL InnoDB 索引 / B 树：文件系统、部分内存索引</text>
+<text x="88" y="566" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="11.2" font-weight="650" fill="#2563eb" text-anchor="start" dominant-baseline="middle" opacity="1.0">记忆：B 树每节点多 key 多孩子降高度；B+ 树数据全在叶子 + 叶子链表，最适合数据库范围扫描与排序</text>
+</svg>
